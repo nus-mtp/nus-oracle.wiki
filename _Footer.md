@@ -1,4 +1,4 @@
-Made with love from **Team RainbowHeadStudios**:   
+Made with love from **Team RainbowHead Studios**:   
 > Adrian Chan Ee Ray   
 > Antonius Satrio Triatmoko   
 > Brandon Swee Yee   
