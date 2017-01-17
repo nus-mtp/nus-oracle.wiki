@@ -3,7 +3,7 @@
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
 * Provide decision support for students in module selection for upcoming semesters, based on required module prerequisites and module recommendations.
-* Allow students to have more ease of mind and convenience in the planning process.
+* Allow students to have more ease of mind and convenience in the study planning process.
 
 # Requirements Gathering Process
 * (The methodology of how we managed to come up with these requirements, e.g. group discussion, user survey/interviews).
@@ -16,14 +16,16 @@
 
 ## Functional Requirements
 ### Login
-* Login with username/personal email (e.g. gmail, facebook)
+* Students can sign up with a custom username
+* Students can sign up with existing personal email account (e.g. gmail, facebook)
+* Students can login with username/personal email account.
 
-### Initial Setup
-*
+### Initial Setup of required user information before using the web app
+* Students can key in their current academic year, current focus area, if they 
  
 ### User Dashboard (_or homepage_)
-*
- 
+* 
+
 ### Study Plan Organisation
 * 
 
