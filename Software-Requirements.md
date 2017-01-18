@@ -1,4 +1,4 @@
-** _Note these are just placeholder lists - Will be updated as team finalizes the list of NFR and FR_
+** _Note: These lists will be updated as we finalize the list of NFR and FR_
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
@@ -28,14 +28,35 @@ Students need to provide the following:
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
  
 ### User Dashboard (_or homepage_)
-* Students will be directed to their desired study plan immediately when they login to NUS Oracle.
+* Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
+* Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
+* Students can view recommended modules when they start planning based on his/her current academic year and focus area(s).
+* Students can check what is their progress of completing their focus area when deciding what recommended modules to pick.
+* Students can view recommended modules when they start planning based on his/her seniors' study plan corresponding to his/her focus area(s).
+* Students can add modules of choice to their study plan.
+* Students can delete modules of choice to their study plan.
+* Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
+* Students can verify if their current study plan allows them to graduate successfully.
+* Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
+* Students' study plans can be saved so that they do not need to worry about loss of information.
 
 ### Study Plan Organisation
-* 
-
+Students should be able to:
+* Create a new study plan.
+* Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so students who only need to make minor adjustments do not need to choose a set of modules all over again.
+* Duplicate a study plan by preserving previously passed/cleared modules and making subsequent uncompleted semesters a clean slate.
+* Delete a study plan.
+* Rename study plan titles.
+* Rename study plan descriptions.
+* Edit focus area(s) subscribed by any particular study so that they have the flexibility to experiment with study plans for differing focus areas.
+* Bulk shift a one semester's worth of modules to another semester within a study plan.
+* View modules as either available/unavailable in a particular semester within a study plan.
+  
 ### Saves/Imports/Exports
-* 
-
-
-
+Students should be able to:
+* Import their study plan from someone else's study plan on NUS Oracle and edit it as if it were their own without changing the other person's study plan.
+* Export their study plan for others to view, as long as they have access.
+* Export their study plan for others to edit, as long as they have access.
+* Download their study plan onto their computer for offline-use.
+* Print their study plan from their web browser in their favourite file formats (e.g. .pdf or .png).
 
