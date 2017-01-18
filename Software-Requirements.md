@@ -8,6 +8,8 @@
 # Requirements Gathering Process
 * (The methodology of how we managed to come up with these requirements, e.g. group discussion, user survey/interviews).
 
+
+***
 # Requirements
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.
 
@@ -16,6 +18,7 @@
 * Login should allow any user at least 3 popular email accounts to log in, e.g. yahoo, gmail or facebook.
 * One user account should only be allowed to log in once at a time.
 * User accounts should never be allowed administrative privileges to manipulate other users' data.
+* Login should only allow at most 5 username or password guesses before prompting if user forgot username/password.
 * Forget-username-system should not allow unauthorised people from retrieving a valid user's username or email address.
 * Forget-password-system should not allow unauthorised people from retrieving a valid user's password.
 * Forget-password-system and Forget-username-system should have 2-factor-authentication so that student user's private information will not be illegally accessed by unauthorised people.
@@ -23,23 +26,34 @@
 ### Database
 * NUS Oracle should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. SQL injection attacks.
 * NUS Oracle should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.
-* NUS Oracle should save users' personal information in the database using a salt.
-* NUS Oracle should save users' personal information in the database using a 1-way algorithm so that no text-based representation of the users' personal information is ever stored in the database.
+* NUS Oracle should save users' personal information in the database using a salted, 1-way encryption algorithm (e,g, SHA256) so that no text-based representation of the users' personal information is ever stored in the database.
 
 ### Initial Setup of required user information before using NUS Oracle
 Students should be able to:
-* Input required setup data in less than 7 clicks.
-* Input required setup data within 5 minutes on average.
+* Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.
+* Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes on average.
 
 ### User Dashboard (_or homepage_)
+* A study plan should allow for the planning of at least 6 semesters of a student's candidature.
+* When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.
 * Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
 * Unavailable modules should be indicated clearly to the user using striking colours or indicative elements, e.g. red font or exclamation mark icons. 
 * The system should not prevent the user from adding unavailable modules into any semester of the user's study plan so as to not give the user annoying restrictions.
+* Recommended modules should not be a module that is precluded. 
+* Recommended modules should not be a module that is already taken by a student. 
+* Recommended modules that have prerequisites which are not yet met by students should be indicated on the immediate user interface for him/her to take note of.
+* The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
+
+### Study Plan Organisation
+* Creating/duplicating/deleting a study plan should have a total lag time of at most 100ms before the result of the action appears on the user interface.
+* Renaming/editing the description/editing the focus area(s) of a study plan should have a total lag time of at most 50ms before the result of the edit appears on the user interface.
 
 ### Other requirements for system reliability
 * After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login.
-* Module information and degree requirements should be updated once every semester for the current  semester, to ensure information is reliable and up-to-date.
+* Module information and degree requirements should be updated once every semester for the current semester, to ensure information is reliable and up-to-date.
 
+
+***
 ## Functional Requirements
 ### Login
 Students can: 
@@ -57,18 +71,22 @@ Students need to provide the following:
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
  
 ### User Dashboard (_or homepage_)
+* Students should be able to view the modules they have taken/have already taken in the semesters of their candidature. 
 * Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students can view recommended modules when they start planning based on his/her current academic year and focus area(s).
 * Students can check what is their progress of completing their focus area(s) when deciding what recommended modules to pick.
 * Students can view recommended modules when they start planning based on his/her seniors' study plan corresponding to his/her focus area(s).
+* Students can view the popularity of recommended modules by looking at how many students are planning to take that module in this current semester. 
 * Students can add modules of choice to their study plan.
 * Students can delete modules of choice to their study plan.
+* Students can rearrange modules on their study plan to other semesters of their choice.
 * Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
 * Students can verify if their current study plan allows them to graduate successfully.
 * Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
 * Students should be able to see whether a module is not offered anymore in any particular semester.
 * Students should still be able to add modules of choice to past semesters where the module was available.
+* Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students' study plans can be saved so that they do not need to worry about loss of information.
 
 ### Study Plan Organisation
