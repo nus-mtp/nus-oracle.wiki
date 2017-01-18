@@ -13,7 +13,18 @@
 
 ## Non-functional Requirements
 ### Login
-* Students should be able to use familiar email accounts to sign in, e.g. gmail or facebook.
+* Login should allow any user at least 3 popular email accounts to log in, e.g. yahoo, gmail or facebook.
+* One user account should only be allowed to log in once at a time.
+* User accounts should never be allowed administrative privileges to manipulate other users' data.
+* Forget-username-system should not allow unauthorised people from retrieving a valid user's username or email address.
+* Forget-password-system should not allow unauthorised people from retrieving a valid user's password.
+* Forget-password-system and Forget-username-system should have 2-factor-authentication so that student user's private information will not be illegally accessed by unauthorised people.
+
+### Database
+* NUS Oracle should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. SQL injection attacks.
+* NUS Oracle should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.
+* NUS Oracle should save users' personal information in the database using a salt.
+* NUS Oracle should save users' personal information in the database using a 1-way algorithm so that no text-based representation of the users' personal information is ever stored in the database.
 
 ### Initial Setup of required user information before using NUS Oracle
 Students should be able to:
@@ -21,16 +32,22 @@ Students should be able to:
 * Input required setup data within 5 minutes on average.
 
 ### User Dashboard (_or homepage_)
-* 
+* Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
+* Unavailable modules should be indicated clearly to the user using striking colours or indicative elements, e.g. red font or exclamation mark icons. 
+* The system should not prevent the user from adding unavailable modules into any semester of the user's study plan so as to not give the user annoying restrictions.
 
 ### Other requirements for system reliability
-* 
+* After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login.
+* Module information and degree requirements should be updated once every semester for the current  semester, to ensure information is reliable and up-to-date.
 
 ## Functional Requirements
 ### Login
-* Students can sign up with a custom username
-* Students can sign up with existing personal email account (e.g. gmail, facebook)
-* Students can login with username/personal email account.
+Students can: 
+* Sign up with a custom username
+* Sign up with existing personal email account (e.g. gmail, facebook)
+* Login with username/personal email account.
+* Retrieve his/her email/username if he/she forgot it.
+* Retrieve his/her password if he/she forgot it. 
 
 ### Initial Setup of required user information before using NUS Oracle
 Students need to provide the following:
