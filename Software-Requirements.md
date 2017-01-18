@@ -12,7 +12,19 @@
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.
 
 ## Non-functional Requirements
-* System should be as robust as Iron Man
+### Login
+* Students should be able to use familiar email accounts to sign in, e.g. gmail or facebook.
+
+### Initial Setup of required user information before using NUS Oracle
+Students should be able to:
+* Input required setup data in less than 7 clicks.
+* Input required setup data within 5 minutes on average.
+
+### User Dashboard (_or homepage_)
+* 
+
+### Other requirements for system reliability
+* 
 
 ## Functional Requirements
 ### Login
@@ -31,13 +43,15 @@ Students need to provide the following:
 * Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students can view recommended modules when they start planning based on his/her current academic year and focus area(s).
-* Students can check what is their progress of completing their focus area when deciding what recommended modules to pick.
+* Students can check what is their progress of completing their focus area(s) when deciding what recommended modules to pick.
 * Students can view recommended modules when they start planning based on his/her seniors' study plan corresponding to his/her focus area(s).
 * Students can add modules of choice to their study plan.
 * Students can delete modules of choice to their study plan.
 * Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
 * Students can verify if their current study plan allows them to graduate successfully.
 * Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
+* Students should be able to see whether a module is not offered anymore in any particular semester.
+* Students should still be able to add modules of choice to past semesters where the module was available.
 * Students' study plans can be saved so that they do not need to worry about loss of information.
 
 ### Study Plan Organisation
