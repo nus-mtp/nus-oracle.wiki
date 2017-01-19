@@ -1,5 +1,5 @@
-# Welcome to the wiki of **CS Oracle**!
-> A CS Study Planner web application
+# Welcome to the wiki of **NUS Oracle**!
+> A NUS Study Planner web application
 
 ### What we do
 We're students from the NUS School of Computing working on our CS3283/4 Media Technology Project.   
