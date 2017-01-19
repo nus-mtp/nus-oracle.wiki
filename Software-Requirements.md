@@ -19,7 +19,7 @@ Students can:
 * Sign up with a custom username
 * Sign up with existing personal email account (e.g. gmail, facebook)
 * Login with username/personal email account.
-* Retrieve his/her email/username if he/she forgot it.
+* Retrieve his/her username if he/she forgot it.
 * Retrieve his/her password if he/she forgot it. 
 
 ### Initial Setup of required user information before using NUS Oracle
