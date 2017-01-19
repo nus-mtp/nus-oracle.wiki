@@ -38,13 +38,13 @@ Students need to provide the following:
 * Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students can delete modules of choice to their study plan.
 * Students can rearrange modules on their study plan to other semesters of their choice.
-* Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. *(B)*
+* Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. **(B)**
 
 #### User Dashboard | Viewing module details and graduation requirements
 * Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
 * Students should be able to view the modules they have taken/have already taken in the semesters of their candidature. 
 * Students can verify if their current study plan allows them to graduate successfully.
-* Students should be able to check which year will they graduate given the current study plan. *(B)*
+* Students should be able to check which year will they graduate given the current study plan. **(B)**
 * Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
 * Students should be able to see whether a module is not offered anymore in any particular semester.
 * Students' study plans should be able to be saved automatically so that they do not need to worry about loss of information.
@@ -101,13 +101,13 @@ Students should be able to:
 * A study plan should allow for the planning of at least 6 semesters of a student's candidature.
 * When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.
 * The system should not prevent the user from adding unavailable modules into any semester of the user's study plan so as to not give the user annoying restrictions.
-* System should prompt to shift any modules that do not fulfil the requirements given the current study plan to the earliest semester available.*(B)*
+* System should prompt to shift any modules that do not fulfil the requirements given the current study plan to the earliest semester available.**(B)**
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
 
 #### User Dashboard | Viewing module details and graduation requirements
 * Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
 * Unavailable modules should be indicated clearly to the user using striking colours or indicative elements, e.g. red font or exclamation mark icons. 
-* System should show a warning that pinpoints the module that will cause a delay in graduation.*(B)*
+* System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**
 
 #### User Dashboard | Recommended Modules
 * Recommended modules should not be a module that is precluded. 
