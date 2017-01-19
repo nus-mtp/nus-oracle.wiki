@@ -29,7 +29,8 @@ Students need to provide the following:
 * Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
  
-### User Dashboard (_or homepage_) | Basic functions
+### User Dashboard (_or homepage_)
+#### User Dashboard | Basic functions
 * Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students can add modules of choice to their study plan.
