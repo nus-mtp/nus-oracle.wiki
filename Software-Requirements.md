@@ -45,7 +45,8 @@ Students need to provide the following:
 * Students should be able to view the modules they have taken/have already taken in the semesters of their candidature. 
 * Students can verify if their current study plan allows them to graduate successfully.
 * Students should be able to check which year will they graduate given the current study plan. **(B)**
-* Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
+* Students should be able to check a list of requirements that are currently unfulfilled, if they are unable to graduate with their current study plan.
+* Students should be able to check if they exceeded 60 MCs for Level-1000 modules in their current study plan.
 * Students should be able to see whether a module is not offered anymore in any particular semester.
 * Students' study plans should be able to be saved automatically so that they do not need to worry about loss of information.
 
