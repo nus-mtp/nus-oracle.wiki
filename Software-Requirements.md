@@ -24,7 +24,7 @@ Students can:
 
 ### Initial Setup of required user information before using NUS Oracle
 Students need to provide the following:
-* Their current academic year
+* Their current cohort
 * Their focus area if they have one. If not, they need not provide focus area information right now.
 * Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
