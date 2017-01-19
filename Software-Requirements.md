@@ -1,6 +1,6 @@
 ** _Note: These lists will be updated as we finalize the list of NFR and FR_
 # Table Of Content 
-1 [Project Goal](#Project Goal)
+1 [Project Goal](#project-goal)
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
