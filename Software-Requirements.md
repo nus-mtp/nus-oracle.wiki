@@ -43,6 +43,8 @@ Students should be able to:
 * Recommended modules should not be a module that is already taken by a student. 
 * Recommended modules that have prerequisites which are not yet met by students should be indicated on the immediate user interface for him/her to take note of.
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
+* System should prompt to shift any modules that do not fulfil the requirements given the current study plan to the earliest semester available.(B)
+* System should show a warning that pinpoints the module that will cause a delay in graduation. (B)
 
 ### Study Plan Organisation
 * Creating/duplicating/deleting a study plan should have a total lag time of at most 100ms before the result of the action appears on the user interface.
@@ -83,11 +85,13 @@ Students need to provide the following:
 * Students can rearrange modules on their study plan to other semesters of their choice.
 * Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
 * Students can verify if their current study plan allows them to graduate successfully.
+* Students should be able to check which year will they graduate given the current study plan. (B)
 * Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
 * Students should be able to see whether a module is not offered anymore in any particular semester.
 * Students should still be able to add modules of choice to past semesters where the module was available.
 * Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students' study plans can be saved so that they do not need to worry about loss of information.
+* Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. (B)
 
 ### Study Plan Organisation
 Students should be able to:
@@ -108,4 +112,3 @@ Students should be able to:
 * Export their study plan for others to edit, as long as they have access.
 * Download their study plan onto their computer for offline-use.
 * Print their study plan from their web browser in their favourite file formats (e.g. .pdf or .png).
-
