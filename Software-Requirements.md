@@ -30,25 +30,27 @@ Students need to provide the following:
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
  
 ### User Dashboard (_or homepage_)
-* Students should be able to view the modules they have taken/have already taken in the semesters of their candidature. 
 * Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
-* Students can view recommended modules when they start planning based on his/her current academic year and focus area(s).
-* Students can check what is their progress of completing their focus area(s) when deciding what recommended modules to pick.
-* Students can view recommended modules when they start planning based on his/her seniors' study plan corresponding to his/her focus area(s).
-* Students can view the popularity of recommended modules by looking at how many students are planning to take that module in this current semester. 
 * Students can add modules of choice to their study plan.
+* Students should still be able to add modules of choice to past semesters where the module was available.
 * Students can delete modules of choice to their study plan.
 * Students can rearrange modules on their study plan to other semesters of their choice.
 * Students can view modules details of any selected module, e.g. description, number of MCs, prerequisites.
+* Students should be able to view the modules they have taken/have already taken in the semesters of their candidature. 
 * Students can verify if their current study plan allows them to graduate successfully.
 * Students should be able to check which year will they graduate given the current study plan. (B)
 * Students should be able to check what requirements are currently unfulfilled, if they are unable to graduate with their current study plan.
 * Students should be able to see whether a module is not offered anymore in any particular semester.
-* Students should still be able to add modules of choice to past semesters where the module was available.
 * Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
-* Students' study plans can be saved so that they do not need to worry about loss of information.
+* Students' study plans should be able to be saved automatically so that they do not need to worry about loss of information.
 * Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. (B)
+
+## User Dashboard (_or homepage_) - Recommended Modules
+* Students can view recommended modules when they start planning based on his/her current academic year and focus area(s).
+* Students can check what is their progress of completing their focus area(s) when deciding what recommended modules to pick.
+* Students can view recommended modules when they start planning based on his/her seniors' study plan corresponding to his/her focus area(s).
+* Students can view the popularity of recommended modules by looking at how many students are planning to take that module in this current semester. 
 
 ### Study Plan Organisation
 Students should be able to:
