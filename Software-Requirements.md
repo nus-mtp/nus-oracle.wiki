@@ -33,7 +33,7 @@ Students need to provide the following:
 #### User Dashboard | Basic functions
 * Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
-* Students can add modules of choice to their study plan.
+* Students can add modules of choice to their study plan in specific semesters
 * Students should still be able to add modules of choice to past semesters where the module was available.
 * Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students can delete modules of choice to their study plan.
