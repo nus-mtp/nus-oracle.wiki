@@ -12,7 +12,7 @@
 
 ***
 # Glossary
-**Cohort:** Defined as the current 
+**Cohort:** Defined as the year in which a student first matriculates into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements)
 
 ***
 # Requirements
