@@ -40,7 +40,7 @@ Students need to provide the following:
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).  
   
 System should be able to do the following:
-* Calculate correct number of MCs to graduate based on modules in the exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on own requirements. (B)  
+* Calibrate graduation requirements based on exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on their provided requirements. (B)  
  
 ### User Dashboard (_or homepage_)
 #### User Dashboard | Basic functions
