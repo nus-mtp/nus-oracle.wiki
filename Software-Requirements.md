@@ -12,7 +12,7 @@
 
 ***
 # Glossary
-> Cohort: Defined as the current
+**Cohort:** Defined as the current 
 
 ***
 # Requirements
