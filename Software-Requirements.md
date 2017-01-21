@@ -26,21 +26,21 @@ Defined as a list that contains all modules which a student is exempted from.
 Students can:   
 1. Sign up with NUS email account only  
 2. Login with username(REMOVE?)/NUS email account.  
-3. Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email.   
+3. Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. (B)     
 
 ### Initial Setup of required user information before using NUS Oracle
-Students need to provide the following:
-* Their current cohort.
-* Select up to 3 focus areas from a list of focus areas given their cohort (B)
-* Select if they are from JC, Polytechnic or an international student (B)
-* If they are from JC, select from a list of JC subjects all the JC subjects he or she has taken so the system can automatically place modules into the exempted list. (B)
-* If they are from Polytechnic, automatically place exempted modules into the exempted list based on the current cohort's requirements (B)
-* If they are international students, select from a list of all NUS modules to be placed into the exempted list (B)
-* Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.
-* Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).  
+Students need to provide the following:  
+1. Their current cohort.  
+2. Select up to 3 focus areas from a list of focus areas given their cohort (B)  
+3. Select if they are from JC, Polytechnic or an international student (B)  
+4. If they are from JC, select from a list of JC subjects all the JC subjects he or she has taken so the system can automatically place modules into the exempted list. (B)  
+5. If they are from Polytechnic, automatically place exempted modules into the exempted list based on the current cohort's requirements (B)  
+6. If they are international students, select from a list of all NUS modules to be placed into the exempted list (B)  
+7. Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.  
+8. Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).(B)    
   
 System should be able to do the following:
-* Calculate correct number of MCs to graduate based on modules in the exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to required  (B)
+* Calculate correct number of MCs to graduate based on modules in the exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on own requirements. (B)  
  
 ### User Dashboard (_or homepage_)
 #### User Dashboard | Basic functions
