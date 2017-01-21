@@ -14,7 +14,7 @@
 # Glossary
 **Cohort:**  
 Defined as the year in which a student first matriculates into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements)  
-**Exemption Container:**  
+**Exemption list:**  
 Defined as a list that contains all modules which a student is exempted from.
 
 ***
@@ -24,8 +24,8 @@ Defined as a list that contains all modules which a student is exempted from.
 ## Functional Requirements
 ### Login
 Students can:   
-* Sign up with NUS email account only  
-* Login with username(REMOVE?)/NUS email account.  
+* Sign up with NUS email account and a password  
+* Login with username(REMOVE?)/NUS email account and password.  
 * Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. **(B)**     
 
 ### Initial Setup of required user information before using NUS Oracle
@@ -40,7 +40,7 @@ Students need to provide the following:
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).  
   
 System should be able to do the following:
-* Calibrate graduation requirements based on exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on their provided requirements. **(B)**  
+* Calibrate graduation requirements based on exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the instructions given by the university. **(B)**  
   
 ### User Dashboard (_or homepage_)
 #### User Dashboard | Basic functions
@@ -48,7 +48,9 @@ System should be able to do the following:
 * Students can delete modules of choice to their study plan.
 * Students can rearrange modules on their study plan to other semesters of their choice.
   
-* Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
+* Students will be able to mark which study plan is their desired study plan
+* Students will be directed to their desired study plan immediately when they login to NUS Oracle after initial setup.
+  
 * Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students should still be able to add modules of choice to past semesters where the module was available.
 * Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
