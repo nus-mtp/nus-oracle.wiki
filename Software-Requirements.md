@@ -26,31 +26,32 @@ Defined as a list that contains all modules which a student is exempted from.
 Students can:   
 * Sign up with NUS email account only  
 * Login with username(REMOVE?)/NUS email account.  
-* Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. (B)     
+* Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. **(B)**     
 
 ### Initial Setup of required user information before using NUS Oracle
 Students need to provide the following:  
 * Their current cohort.  
-* Select up to 3 focus areas from a list of focus areas given their cohort (B)  
-* Select if they are from JC, Polytechnic or an international student (B)  
-* If they are from JC, select from a list of JC subjects all the JC subjects he or she has taken so the system can automatically place modules into the exempted list. (B)  
-* If they are from Polytechnic, automatically place exempted modules into the exempted list based on the current cohort's requirements (B)  
-* If they are international students, select from a list of all NUS modules to be placed into the exempted list (B)  
+* Select up to 3 focus areas from a list of focus areas given their cohort **(B)**  
+* Select if they are from JC, Polytechnic or an international student **(B)**  
+* If they are from JC, select from a list of JC subjects all the JC subjects he or she has taken so the system can automatically place modules into the exempted list. **(B)** 
+* If they are from Polytechnic, automatically place exempted modules into the exempted list based on the current cohort's requirements **(B)**  
+* If they are international students, select from a list of all NUS modules to be placed into the exempted list **(B)**  
 * Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.  
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).  
   
 System should be able to do the following:
-* Calibrate graduation requirements based on exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on their provided requirements. (B)  
- 
+* Calibrate graduation requirements based on exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on their provided requirements. **(B)**  
+  
 ### User Dashboard (_or homepage_)
 #### User Dashboard | Basic functions
-* Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
-* Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students can add modules of choice to their study plan in specific semesters
-* Students should still be able to add modules of choice to past semesters where the module was available.
-* Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students can delete modules of choice to their study plan.
 * Students can rearrange modules on their study plan to other semesters of their choice.
+  
+* Students will be directed to their desired study plan immediately when they login to NUS Oracle subsequent times after setup.
+* Students will be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
+* Students should still be able to add modules of choice to past semesters where the module was available.
+* Students can be given an option to add a module to their wishlist so that even if that module cannot be added to their current study plan, it can help them decide whether or not to add that module into another study plan in the future.
 * Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. **(B)**
 
 #### User Dashboard | Viewing module details and graduation requirements
