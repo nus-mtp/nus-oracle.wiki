@@ -24,11 +24,11 @@ Defined as a list that contains all modules which a student is exempted from.
 ## Functional Requirements
 ### Login
 Students can: 
-* Sign up with a custom username (REMOVE?)
-1) Sign up with NUS email account only
-2) Login with username(REMOVE?)/NUS email account.
-* Retrieve his/her username if he/she forgot it. (REMOVE?)
-3) Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. 
+* Sign up with a custom username (REMOVE?)  
+1) Sign up with NUS email account only  
+2) Login with username(REMOVE?)/NUS email account.  
+* Retrieve his/her username if he/she forgot it. (REMOVE?)  
+3) Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email.   
 
 ### Initial Setup of required user information before using NUS Oracle
 Students need to provide the following:
