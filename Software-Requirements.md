@@ -10,6 +10,9 @@
 # Requirements Gathering Process
 * (The methodology of how we managed to come up with these requirements, e.g. group discussion, user survey/interviews).
 
+***
+# Glossary
+> Cohort: Defined as the current
 
 ***
 # Requirements
@@ -18,15 +21,15 @@
 ## Functional Requirements
 ### Login
 Students can: 
-* Sign up with a custom username
-* Sign up with existing personal email account (e.g. gmail, facebook)
-* Login with username/personal email account.
-* Retrieve his/her username if he/she forgot it.
-* Retrieve his/her password if he/she forgot it. 
+* Sign up with a custom username (REMOVE?)
+* Sign up with NUS email account only
+* Login with username(REMOVE?)/NUS email account.
+* Retrieve his/her username if he/she forgot it. (REMOVE?)
+* Retrieve his/her password if he/she forgot by sending a recovery password email to their NUS email. 
 
 ### Initial Setup of required user information before using NUS Oracle
 Students need to provide the following:
-* Their current cohort
+* Their current cohort.
 * Their focus area if they have one. If not, they need not provide focus area information right now.
 * Whether they are JC/Polytechnic/international(others) students, so that the application will not recommend modules that they do not need to take.
 * Any other known exemptable modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
