@@ -13,7 +13,7 @@
 ***
 # Glossary
 **Cohort:**  
-Defined as the year in which a student first matriculates into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements)
+Defined as the year in which a student first matriculates into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements)  
 **Exemption Container:**  
 Defined as a list that contains all modules which a student is exempted from.
 
