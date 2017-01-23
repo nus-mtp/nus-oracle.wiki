@@ -1,6 +1,21 @@
 ** _Note: These lists will be updated as we finalize the list of FR and NFR_
 # Table Of Contents
-[Project Goal](#project-goal)
+[Project Goal](#project-goal)       
+[Requirements Gathering Process](#requirements-gathering-process)       
+[Glossary](#glossary)       
+
+*Functional Requirements*      
+1. [For New Users](#1-for-new-users)      
+2. [User Dashboard](#2-user-dashboard)      
+3. [Study Plan Dashboard](#3-study-plan-dashboard)        
+4. [Downloads/Imports/Exports](#4-savesimportsexports)       
+
+*Non-Functional Requirements*     
+5. [For New Users](#5-for-new-users)       
+6. [Database](#6-database)       
+7. [Initial Setup](#7-initial-setup-of-required-user-information-before-using-nus-oracle)       
+8. [User Dashboard](#8-user-dashboard)       
+9. [Other requirements for system reliability](#9-other-requirements-for-system-reliability)       
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
