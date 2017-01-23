@@ -120,8 +120,6 @@ Students should be able to:
 * Rename a study plan's description.
 * Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.
 
-
- 
 ### Saves/Imports/Exports
 Students should be able to:
 * Share their study plan for another valid user to view by sending them a direct code to that study plan.
@@ -132,43 +130,45 @@ Students should be able to:
 * Download their study plan as PNG format onto their computer for offline-use.
 ***
 
+
+
+
 ## Non-functional Requirements
 ### For New Users
 #### Signing Up
 * Password creation should prompt students to use at least 1 digit, 1 symbol, 1 lowercase letter and 1 uppercase letter.
-* Password creation should indicate whether student’s current password is strong or weak.
+* If user inputs a password that does not have the required type of symbols (as listed above), an error should be shown to the user telling him/her what symbol is still needed.
 
 #### Logging In
 * One student account should only be allowed to log in once at a time.
-* Student accounts should never be allowed administrative privileges to manipulate other students' data.
+* Student accounts should not be allowed administrative privileges to manipulate other students' data.
 * Login should only allow at most 5 password guesses before prompting if student forgot password.
 
 #### Forgetting a password
 * 6-digit verification code that is sent to student’s NUS email address should be voided after resetting his/her password using the verification code.
-* 6-digit verification code should be voided after 60 minutes.
+* 6-digit verification code should be voided after 15 minutes.
 
 ### Database
 * NUS Oracle should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. SQL injection attacks.
 * NUS Oracle should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.
 * NUS Oracle should save students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.
-* Study plans should save after every change made so that there is no loss of information.
 
 ### Initial Setup of required user information before using NUS Oracle
 Students should be able to:
 * Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.
-* Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes on average.
+* Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.
 
 ### User Dashboard (_or homepage_)
 #### User Dashboard | Basic functions
-* A study plan should allow for the planning of at least 6 semesters of a student's candidature.
+* A study plan should allow for the planning of at least 6 semesters of a student's candidature in the CS degree programme.
 * When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.
-* The system should not prevent the student from adding unavailable modules into any semester of the student’s study plan so as to not give the student annoying restrictions.
+* The system should not prevent the student from adding unavailable modules into any semester of a study plan so that it is clear to the student user that the module is an invalid entry into the study plan.
 * System should prompt to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available.**(B)**
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
 
 #### User Dashboard | Viewing module details and graduation requirements
 * Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
-* Unavailable modules should be indicated clearly to the student on the immediate user interface.
+* Unavailable modules should be indicated clearly with a font or colour distinct from all other text on the page on the user dashboard containing the user's study plan.
 * System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**
 
 #### User Dashboard | Recommended Modules
@@ -181,7 +181,7 @@ Students should be able to:
 * Recommended modules should not be a module that is precluded. 
 * Recommended modules should not be a module that is already taken by a student. 
 
-### Study Plan Organisation
+#### Study Plan Dashboard | Management of all Study Plans
 * Creating/duplicating/deleting a study plan should have a total lag time of at most 100ms before the result of the action appears on the user interface.
 * Renaming/editing the description/editing the focus area(s) of a study plan should have a total lag time of at most 50ms before the result of the edit appears on the user interface.
 
