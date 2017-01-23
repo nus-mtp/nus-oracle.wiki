@@ -69,7 +69,7 @@
 1.14.  Save the list of modules that students have taken before and exempted from as list of modules the student has completed.     
 1.15.  Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**     
 
-*[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*           
+#### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:          
 1.16.  Select if they are a JC, Polytechnic or an international student **(B)**      
 1.17.  If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**    
 1.18.  If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**      
