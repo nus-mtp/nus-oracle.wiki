@@ -52,8 +52,7 @@ Students should be able to:
 * Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.
 
 *System should be able to do the following:*
-* Save the list of modules that students have taken before.
-* Save the list of modules that students are exempted from.
+* Save the list of modules that students have taken before and exempted from as list of modules the student has completed.
 * Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**
 
 *[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*
@@ -76,7 +75,7 @@ Students should be able to:
 #### User Dashboard | Advanced functions
 * Students should be able to mark which study plan is to be their default study plan.
 * Students should still be able to add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**
-* Students should be prompted by the system to add any pre-requisite module when they attempt to add a module with unfulfilled pre-requisites. **(B)**
+* Students should be prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**
 * Students should be able to add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.
 
 #### User Dashboard | Viewing module details  
@@ -88,9 +87,17 @@ Students should be able to:
 #### User Dashboard | Recommended Modules
 Students should be able to:
 * View the list of recommended modules on their user dashboard.
-* View modules that other students in the same focus area chose in the list of recommended modules.
-* View ...(**what kind of recommendations**)
-* Select a recommended module which will be added to their current active study plan displayed in their user dashboard.
+* View the module code and title of recommended modules in the list.
+* View the Academic Year and Semester a recommended module is offered in. **(B)** 
+* View more advanced modules based on the prerequisite modules they have already taken (E.g. A student who took CS1010 in the previous semester should see CS1020 on his/her list of recommended modules).
+* View modules that other students in the same focus area chose in the list of recommended modules. **(B)**
+* Select a recommended module for a particular semester. This module will be added to their current active study plan displayed in their user dashboard.
+
+The system should be able to:
+* Identify modules which are prerequisites of other modules based on university requirements.
+* Identify modules which are a part of a particular focus area based on CS focus area requirements.
+* Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen from that group of students.
+* Indicate modules that have prerequisite modules which are still uncompleted by the student on the immediate user interface.
 
 #### User Dashboard | Graduation requirements
 Students should be able to:
@@ -171,22 +178,17 @@ Students should be able to:
 * Unavailable modules should be indicated clearly with a font or colour distinct from all other text on the page on the user dashboard containing the user's study plan.
 * System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**
 
-#### User Dashboard | Recommended Modules
-* Recommended modules should indicate which Year and Semester it should be taken in **(B)** 
-* Recommended modules should recommend based on students from the same academic cohort with similar study plans.**(B)** 
-* Recommended modules should be based on which modules are popular amongst students who have also selected another module.**(B)** 
-* Recommended modules that have prerequisites which are not yet completed by students should be indicated on the immediate user interface for him/her to take note of.
-* Recommended modules should prioritise modules from selected focus areas **(B)**   
-
+#### User Dashboard | Recommended Modules 
 * Recommended modules should not be a module that is precluded. 
 * Recommended modules should not be a module that is already taken by a student. 
+* List of recommended modules should not exceed 8 items in the list to avoid visual clutter on the interface.
 
 #### Study Plan Dashboard | Management of all Study Plans
 * Creating/duplicating/deleting a study plan should have a total lag time of at most 100ms before the result of the action appears on the user interface.
 * Renaming/editing the description/editing the focus area(s) of a study plan should have a total lag time of at most 50ms before the result of the edit appears on the user interface.
 
 ### Other requirements for system reliability
-* After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login.
-* Module information and degree requirements should be updated once every semester for the current semester, to ensure information is reliable and up-to-date.
+* After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.
+* Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.
 
 
