@@ -71,6 +71,7 @@ Students should be able to:
 * Students can add modules to any semester in their study plan
 * Students can delete modules in any semester in their study plan
 * Students can  rearrange modules in from one semester to another in their study plan
+* Students can select a particular semester and shift all the modules in that semester to another semester within a study plan.
 
 #### User Dashboard | Advanced functions
 * Students should be able to mark which study plan is to be their default study plan.
@@ -103,32 +104,30 @@ Criteria for recommended modules are shown here:
 * Students should be able to view a list of recommended modules on their user dashboard.
 * Students should be able to select a recommended module which will be added to their current active study plan displayed in their user dashboard.
 
-#### User Dashboard | Technical Assistance 
-*[Not required in MVP. Low Priority.]*
+#### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance 
 * Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**
 * Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**
 
-
-
-### Study Plan Organisation 
+#### Study Plan Dashboard | Management of all Study Plans
 Students should be able to:
 * Create a new study plan.
-* Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so students who only need to make minor adjustments do not need to choose a set of modules all over again.
-* Duplicate a study plan by preserving previously passed/cleared modules and making subsequent uncompleted semesters a clean slate.
+* Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so students who only need to make minor adjustments do not need to choose from a list of modules all over again.
+* Duplicate a study plan by preserving modules they have taken before and making subsequent uncompleted semesters a blank slate.
 * Delete a study plan.
-* Rename study plan titles.
-* Rename study plan descriptions.
-* Edit focus area(s) subscribed by any particular study so that they have the flexibility to experiment with study plans for differing focus areas.
-* Shift all modules from one semester to another semester within a study plan.
-* View modules as either available/unavailable in a particular semester within a study plan.
-  
+* Rename a study's plan title.
+* Rename a study plan's description.
+* Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.
+
+
+ 
 ### Saves/Imports/Exports
 Students should be able to:
-* Import their study plan from someone else's study plan on NUS Oracle and edit it as if it were their own without changing the other person's study plan.
-* Export their study plan for others to view, as long as they have access.
-* Export their study plan for others to edit, as long as they have access.
-* Download their study plan onto their computer for offline-use.
-* Print their study plan from their web browser in their favourite file formats (e.g. .pdf or .png).
+* Share their study plan for another valid user to view by sending them a direct code to that study plan.
+* Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system. 
+* Edit imported study plans as if it were their own without changing the study plan of the user they imported it from.
+* Download their study plan as PDF format onto their computer for offline-use.
+* Download their study plan as JPG format onto their computer for offline-use.
+* Download their study plan as PNG format onto their computer for offline-use.
 ***
 
 ## Non-functional Requirements
