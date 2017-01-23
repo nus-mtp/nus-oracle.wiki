@@ -148,7 +148,6 @@ Students should be able to:
 
 #### Logging In
 * One student account should only be allowed to log in once at a time.
-* Student accounts should not be allowed administrative privileges to manipulate other students' data.
 * Login should only allow at most 5 password guesses before prompting if student forgot password.
 
 #### Forgetting a password
@@ -156,16 +155,17 @@ Students should be able to:
 * 6-digit verification code should be voided after 15 minutes.
 
 ### Database
-* NUS Oracle should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. SQL injection attacks.
-* NUS Oracle should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.
-* NUS Oracle should save students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.
+* Student accounts should not be allowed administrative privileges to manipulate any part of the database.
+* The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.
+* The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.
+* The system should save students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.
 
 ### Initial Setup of required user information before using NUS Oracle
 Students should be able to:
 * Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.
 * Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.
 
-### User Dashboard (_or homepage_)
+### User Dashboard
 #### User Dashboard | Basic functions
 * A study plan should allow for the planning of at least 6 semesters of a student's candidature in the CS degree programme.
 * When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.
@@ -173,9 +173,11 @@ Students should be able to:
 * System should prompt to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available.**(B)**
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
 
-#### User Dashboard | Viewing module details and graduation requirements
-* Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
+#### User Dashboard | Viewing module details
 * Unavailable modules should be indicated clearly with a font or colour distinct from all other text on the page on the user dashboard containing the user's study plan.
+
+#### User Dashboard | Graduation requirements
+* Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
 * System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**
 
 #### User Dashboard | Recommended Modules 
