@@ -35,8 +35,8 @@
  
 ***
 # Requirements
-> **Key user:** Any student from the NUS School of Computing Computer Science curriculum.
-> **The system: NUS Oracle web application**
+> **Key user:** Any student from the NUS School of Computing Computer Science curriculum.       
+> **The system:** NUS Oracle web application.       
 
 ## Functional Requirements
 ### 1. For New Users
