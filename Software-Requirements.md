@@ -1,4 +1,3 @@
-** _Note: These lists will be updated as we finalize the list of FR and NFR_
 # Table Of Contents
 [Project Goal](#project-goal)       
 [Requirements Gathering Process](#requirements-gathering-process)       
