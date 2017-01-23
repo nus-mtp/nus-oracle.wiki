@@ -1,6 +1,6 @@
 ** _Note: These lists will be updated as we finalize the list of FR and NFR_
 # Table Of Contents
-1 [Project Goal](#project-goal)
+[Project Goal](#project-goal)
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
@@ -24,65 +24,65 @@
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.
 > **The system: NUS Oracle web application**
 
-## Functional Requirements
+## 1. Functional Requirements
 ### For New Users
 #### Signing Up
-*Students should be able to:*  
-* Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).   
-* Sign up with a custom password.   
+*Students should be able to:*     
+1.1 Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).     
+1.2 Sign up with a custom password.   
 
 #### Logging In
-*Students should be able to:*
-* Login with their NUS email account and password.
+*Students should be able to:*     
+1.3 Login with their NUS email account and password.     
 
 #### Forgetting a password
-*Students should be able to:*
-* Prompt the system to reset their lost password by entering their NUS email account.
-* Receive an email containing a 6-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.
-* Give the system the 6-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.
-* Confirm to set a new password after verification with the 6-digit alphanumeric code.
+*Students should be able to:*     
+1.4 Prompt the system to reset their lost password by entering their NUS email account.     
+1.5 Receive an email containing a 6-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.     
+1.6 Give the system the 6-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.     
+1.7 Confirm to set a new password after verification with the 6-digit alphanumeric code.     
 
 ### Initial Setup of required user information before using NUS Oracle
-*Students should be able to:*
-* Select their current academic cohort.
-* Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**  
-* Select multiple modules they have taken before from a list of NUS modules.
-* Select any other known exempt-able modules due to special NUS programmes from a list of NUS modules (e.g. early-NS or for students transferring from other universities).
-* Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.
-* Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.
+*Students should be able to:*     
+1.8 Select their current academic cohort.     
+1.9 Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**       
+1.10 Select multiple modules they have taken before from a list of NUS modules.     
+1.11 Select any other known exempt-able modules due to special NUS programmes from a list of NUS modules (e.g. early-NS or for students transferring from other universities).     
+1.12 Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.     
+1.13 Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.     
 
-*System should be able to do the following:*
-* Save the list of modules that students have taken before and exempted from as list of modules the student has completed.
-* Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**
+*System should be able to do the following:*      
+1.14 Save the list of modules that students have taken before and exempted from as list of modules the student has completed.     
+1.15 Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**     
 
 *[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*
-* Select if they are a JC, Polytechnic or an international student **(B)**  
-* If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**
-* If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**  
-* If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**  
+1.16 Select if they are a JC, Polytechnic or an international student **(B)**      
+1.17 If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**    
+1.18 If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**      
+1.19 If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**      
 
 
 
-### User Dashboard
+### 2. User Dashboard
 #### User Dashboard | Basic functions
-* Students will be directed to their default study plan immediately when they login.
-* Students should be able to see all the modules they have taken (based on whether they are a JC/Poly/International student) in their study plan. **(T)**
-* Students can add modules to any semester in their study plan
-* Students can delete modules in any semester in their study plan
-* Students can  rearrange modules in from one semester to another in their study plan
-* Students can select a particular semester and shift all the modules in that semester to another semester within a study plan.
+2.1 Students will be directed to their default study plan immediately when they login.    
+2.2 Students should be able to see all the modules they have taken (based on whether they are a JC/Poly/International student) in their study plan. **(T)**    
+2.3 Students can add modules to any semester in their study plan.      
+2.4 Students can delete modules in any semester in their study plan.       
+2.5 Students can  rearrange modules in from one semester to another in their study plan.       
+2.6 Students can select a particular semester and shift all the modules in that semester to another semester within a study plan.      
 
 #### User Dashboard | Advanced functions
-* Students should be able to mark which study plan is to be their default study plan.
-* Students should still be able to add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**
-* Students should be prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**
-* Students should be able to add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.
+2.7 Students should be able to mark which study plan is to be their default study plan.     
+2.8 Students should still be able to add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**      
+2.9 Students should be prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**      
+2.10 Students should be able to add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.      
 
 #### User Dashboard | Viewing module details  
-* Students should be able to view module details of any selected module, e.g. description, number of MCs, prerequisites, which professor is teaching.
-* Students should be able to view whether a module is not offered anymore in any particular semester.
-* Students should be able to view the popularity of modules by looking at how many students are planning to take that module (see below for details) in the current semester.
-* The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.
+2.11 Students should be able to view module details of any selected module, e.g. description, number of MCs, prerequisites, which professor is teaching.      
+2.12 Students should be able to view whether a module is not offered anymore in any particular semester.      
+2.13 Students should be able to view the popularity of modules by looking at how many students are planning to take that module (see below for details) in the current semester.     
+2.14 The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.     
 
 #### User Dashboard | Recommended Modules
 *Students should be able to:*
