@@ -27,16 +27,16 @@
 ## Functional Requirements
 ### For New Users
 #### Signing Up
-Students should be able to:   
+*Students should be able to:*  
 * Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).   
 * Sign up with a custom password.   
 
 #### Logging In
-Students should be able to:
+*Students should be able to:*
 * Login with their NUS email account and password.
 
 #### Forgetting a password
-Students should be able to:
+*Students should be able to:*
 * Prompt the system to reset their lost password by entering their NUS email account.
 * Receive an email containing a 6-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.
 * Give the system the 6-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.
@@ -85,7 +85,7 @@ Students should be able to:
 * The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.
 
 #### User Dashboard | Recommended Modules
-Students should be able to:
+*Students should be able to:*
 * View the list of recommended modules on their user dashboard.
 * View the module code and title of recommended modules in the list.
 * View the Academic Year and Semester a recommended module is offered in. **(B)** 
@@ -100,7 +100,7 @@ The system should be able to:
 * Indicate modules that have prerequisite modules which are still uncompleted by the student on the immediate user interface.
 
 #### User Dashboard | Graduation requirements
-Students should be able to:
+*Students should be able to:*
 * See the number of MCs that they still require to graduate in any study plan.**(T)**
 * See the amount of MCs they have accumulated from any study plan. **(T)**
 * See which requirements that they have completed.**(T)**
@@ -118,7 +118,7 @@ Students should be able to:
 * Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**
 
 #### Study Plan Dashboard | Management of all Study Plans
-Students should be able to:
+*Students should be able to:*
 * Create a new study plan.
 * Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so students who only need to make minor adjustments do not need to choose from a list of modules all over again.
 * Duplicate a study plan by preserving modules they have taken before and making subsequent uncompleted semesters a blank slate.
@@ -128,7 +128,7 @@ Students should be able to:
 * Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.
 
 ### Saves/Imports/Exports
-Students should be able to:
+*Students should be able to:*
 * Share their study plan for another valid user to view by sending them a direct code to that study plan.
 * Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system. 
 * Edit imported study plans as if it were their own without changing the study plan of the user they imported it from.
@@ -174,7 +174,7 @@ Students should be able to:
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.
 
 #### User Dashboard | Viewing module details
-* Unavailable modules should be indicated clearly with a font or colour distinct from all other text on the page on the user dashboard containing the user's study plan.
+* Unavailable modules should be indicated clearly with a font/colour styling distinct from all other text on the page on the user dashboard containing the user's study plan.
 
 #### User Dashboard | Graduation requirements
 * Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
