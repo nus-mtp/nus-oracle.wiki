@@ -119,11 +119,11 @@ The system should be able to:
 2.26. See the amount of MCs they have accumulated from any study plan. **(T)**      
 2.27. See which requirements that they have completed.**(T)**       
 2.28. See which year and month they will they graduate in given the current study plan. **(B)**       
-2.29. Check what modules are left to complete their Core Requirements. **(B)**         
-2.30. Check what modules are left to complete their Science Requirements. **(B)**         
-2.31. Check what modules are left to complete their University Requirements. **(B)**        
-2.32. Check what modules are left to complete their focus area(s). **(B)**       
-2.33. Check how many modules are left to complete their UEs. **(B)**        
+2.29. Check how many MCs are left to complete their Core Requirements. **(B)**         
+2.30. Check how many MCs are left to complete their Science Requirements. **(B)**         
+2.31. Check how many MCs are left to complete their University Requirements. **(B)**        
+2.32. Check how many MCs are left to complete their focus area(s). **(B)**       
+2.33. Check how many MCs are left to complete their UEs. **(B)**        
 2.34. Check from a single list, the requirements that are not yet completed and, if applicable, show the module, if they are unable to graduate with their current study plan. **(B)**         
 2.35. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.         
 
@@ -205,4 +205,3 @@ The system should be able to:
 ### 9. Other requirements for system reliability
 9.1. After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.     
 9.2. Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
-
