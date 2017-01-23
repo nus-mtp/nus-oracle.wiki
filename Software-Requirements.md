@@ -51,35 +51,32 @@ Students should be able to:
 * Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.
 * Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.
 
-*From the student's selection above, the system saves:*
-* The list of modules that students have taken before.
-* The list of modules that students are exempted from.
-  
+*System should be able to do the following:*
+* Save the list of modules that students have taken before.
+* Save the list of modules that students are exempted from.
+* Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**
+
 [Not required in MVP. Low Priority.] 
 * Select if they are a JC, Polytechnic or an international student **(B)**  
 * If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**
 * If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**  
 * If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**  
 
-*System should be able to do the following:*
-* Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**  
- 
-### User Dashboard (_or homepage_)
+
+
+### User Dashboard
 #### User Dashboard | Basic functions
+* Students will be directed to their default study plan immediately when they login.
+* Students should be able to see all the modules they have taken (based on whether they are a JC/Poly/International student) in their study plan. **(T)**
 * Students can add modules to any semester in their study plan
 * Students can delete modules in any semester in their study plan
 * Students can  rearrange modules in from one semester to another in their study plan
-  
+
+#### User Dashboard | Advanced functions
 * Students should be able to mark which study plan is to be their default study plan.
-* Students will be directed to their default study plan immediately when they login.
-* Students should be able to see all the modules they have taken (based on whether they are a JC/Poly/International student) in their study plan.
-* Students should be able to quickly select completed semesters' modules and populate their first study plan based on their current academic year.
 * Students should still be able to add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**
-* Students should be able to view the modules in their planner that they have already taken in the past semesters  **(T)**
+* Students should be prompted by the system to add any pre-requisite module when they attempt to add a module with unfulfilled pre-requisites. **(B)**
 * Students should be able to add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.
-* Students should be prompted to add any pre-requisite modules when they try to add a module where the pre-requisites are not fulfilled. **(B)**
-*Students should be able to prompt the system and ask for guidance and tips in utilizing NUS Oracle functions **(T)**
-*Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**
 
 #### User Dashboard | Viewing module details  
 * Students should be able to view module details of any selected module, e.g. description, number of MCs, prerequisites, which professor is teaching.
@@ -105,6 +102,12 @@ Criteria for recommended modules are shown here
   
 * Students should be able to view recommended modules on their planner screen when they start planning.
 * Students should be able to select if they want the recommended modules function
+
+#### User Dashboard | Technical Assistance
+*Students should be able to prompt the system and ask for guidance and tips in utilizing NUS Oracle functions **(T)**
+*Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**
+
+
 
 ### Study Plan Organisation 
 Students should be able to:
