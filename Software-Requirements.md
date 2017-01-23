@@ -55,7 +55,7 @@
 1.14.  Save the list of modules that students have taken before and exempted from as list of modules the student has completed.     
 1.15.  Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**     
 
-*[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*
+*[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*           
 1.16.  Select if they are a JC, Polytechnic or an international student **(B)**      
 1.17.  If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**    
 1.18.  If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**      
@@ -85,7 +85,7 @@
 2.14.  The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.     
 
 #### User Dashboard | Recommended Modules
-*Students should be able to:*
+*Students should be able to:*                
 2.15.  View the list of recommended modules on their user dashboard.
 2.16.  View the module code and title of recommended modules in the list.      
 2.17.  View the Academic Year and Semester a recommended module is offered in. **(B)**       
@@ -93,14 +93,14 @@
 2.19.  View modules that other students in the same focus area chose in the list of recommended modules. **(B)**      
 2.20.  Select a recommended module for a particular semester. This module will be added to their current active study plan displayed in their user dashboard.      
 
-The system should be able to:
+The system should be able to:            
 2.21.  Identify modules which are prerequisites of other modules based on university requirements.      
 2.22. Identify modules which are a part of a particular focus area based on CS focus area requirements.     
 2.23. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen from that group of students.      
 2.24. Indicate modules that have prerequisite modules which are still uncompleted by the student on the immediate user interface.      
 
 #### User Dashboard | Graduation requirements
-*Students should be able to:*
+*Students should be able to:*             
 2.25. See the number of MCs that they still require to graduate in any study plan.**(T)**        
 2.26. See the amount of MCs they have accumulated from any study plan. **(T)**      
 2.27. See which requirements that they have completed.**(T)**       
@@ -113,13 +113,13 @@ The system should be able to:
 2.34. Check from a single list, the requirements that are not yet completed and, if applicable, show the module, if they are unable to graduate with their current study plan. **(B)**         
 2.35. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.         
 
-#### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance 
+#### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance
 2.36. Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**       
 2.37. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the   current developers of NUS Oracle. **(T)**        
 
 ### 3. Study Plan Dashboard
 #### Study Plan Dashboard | Management of all Study Plans
-*Students should be able to:*
+*Students should be able to:*          
 3.1. Create a new study plan.      
 3.2. Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so students who only need to make minor adjustments do not need to choose from a list of modules all over again.      
 3.3. Duplicate a study plan by preserving modules they have taken before and making subsequent uncompleted semesters a blank slate.         
@@ -129,7 +129,7 @@ The system should be able to:
 3.7. Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.         
 
 ### 4. Saves/Imports/Exports
-*Students should be able to:*
+*Students should be able to:*         
 4.1. Share their study plan for another valid user to view by sending them a direct code to that study plan.     
 4.2. Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system.     
 4.3. Edit imported study plans as if it were their own without changing the study plan of the user they imported it from.      
@@ -137,8 +137,6 @@ The system should be able to:
 4.5. Download their study plan as JPG format onto their computer for offline-use.     
 4.6. Download their study plan as PNG format onto their computer for offline-use.     
 ***
-
-
 
 
 ## Non-functional Requirements
@@ -162,7 +160,7 @@ The system should be able to:
 6.4. The system should save students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
 
 ### 7. Initial Setup of required user information before using NUS Oracle
-*Students should be able to:*
+*Students should be able to:*        
 7.1. Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.     
 7.2. Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
 
