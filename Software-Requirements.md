@@ -10,11 +10,11 @@
 # Requirements Gathering Process
 * (The methodology of how we managed to come up with these requirements, e.g. group discussion, user survey/interviews).
 
-***
 # Glossary
 | Term                  | Meaning       |
 | --------------------- | ------------- |
-| User/Student          | CS student interacting with our NUS Oracle       |
+| User/Student          | CS student interacting with our NUS Oracle  |
+| The system            | NUS Oracle web application  |
 | Academic cohort       | Defined as the year in which a student first matriculated into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements) **(B)** |
 | Exemption list        | Defined as a list that contains all modules a student is exempted from **(B)**  |
 | Default study plan    | Refers to a student’s current active study plan - the one that he/she is following and contains the most updated enrolled modules  |
@@ -22,13 +22,14 @@
 ***
 # Requirements
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.
+> **The system: NUS Oracle web application**
 
 ## Functional Requirements
 ### For New Users
 #### Signing Up
-Students should be able to: 
-* Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).
-* Sign up with a custom password.
+Students should be able to:   
+* Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).   
+* Sign up with a custom password.   
 
 #### Logging In
 Students should be able to:
@@ -37,20 +38,26 @@ Students should be able to:
 #### Forgetting a password
 Students should be able to:
 * Prompt the system to reset their lost password by entering their NUS email account.
-* Receive an email containing a 6-digit alphanumeric code in their NUS email account.
-* Give the web application the 6-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.
-* Set a new password after verification with the 6-digit alphanumeric code.
+* Receive an email containing a 6-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.
+* Give the system the 6-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.
+* Confirm to set a new password after verification with the 6-digit alphanumeric code.
 
 ### Initial Setup of required user information before using NUS Oracle
-*Students need to provide the following:*
-* Their current academic cohort
-* Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort **(B)**  
-* Any other known exempt-able modules due to special NUS programmes (e.g. early-NS or for students transferring from other universities).
-* Select a default study plan. List of study plans include an empty plan and all default study planners provided by Undergraduate Office.
+*Students should be able to:*
+* Select their current academic cohort.
+* Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**  
+* Select multiple modules they have taken before from a list of NUS modules.
+* Select any other known exempt-able modules due to special NUS programmes from a list of NUS modules (e.g. early-NS or for students transferring from other universities).
+* Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.
+* Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.
+
+*From the student's selection above, the system saves:*
+* The list of modules that students have taken before.
+* The list of modules that students are exempted from.
   
 [Not required in MVP. Low Priority.] 
-* Select if they are from JC, Polytechnic or an international student **(B)**  
-* If they are from JC, students can select from a list of JC subjects - all the JC subjects he /she has taken so the system can automatically place modules into the exempted list. **(B)** 
+* Select if they are a JC, Polytechnic or an international student **(B)**  
+* If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**
 * If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**  
 * If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**  
 
