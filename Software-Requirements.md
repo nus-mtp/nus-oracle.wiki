@@ -56,7 +56,7 @@ Students should be able to:
 * Save the list of modules that students are exempted from.
 * Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**
 
-* [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*
+*[Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:*
 * Select if they are a JC, Polytechnic or an international student **(B)**  
 * If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**
 * If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**  
@@ -85,6 +85,13 @@ Students should be able to:
 * Students should be able to view the popularity of modules by looking at how many students are planning to take that module (see below for details) in the current semester.
 * The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.
 
+#### User Dashboard | Recommended Modules
+Students should be able to:
+* View the list of recommended modules on their user dashboard.
+* View modules that other students in the same focus area chose in the list of recommended modules.
+* View ...(**what kind of recommendations**)
+* Select a recommended module which will be added to their current active study plan displayed in their user dashboard.
+
 #### User Dashboard | Graduation requirements
 Students should be able to:
 * See the number of MCs that they still require to graduate in any study plan.**(T)**
@@ -98,11 +105,6 @@ Students should be able to:
 * Check how many modules are left to complete their UEs. **(B)**
 * Check from a single list, the requirements that are not yet completed and, if applicable, show the module, if they are unable to graduate with their current study plan. **(B)**
 * Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.
-
-#### User Dashboard | Recommended Modules
-Criteria for recommended modules are shown here:  
-* Students should be able to view a list of recommended modules on their user dashboard.
-* Students should be able to select a recommended module which will be added to their current active study plan displayed in their user dashboard.
 
 #### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance 
 * Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**
