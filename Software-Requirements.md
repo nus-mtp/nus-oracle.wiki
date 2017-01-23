@@ -60,20 +60,20 @@
 *Students should be able to:*     
 1.8.  Select their current academic cohort.     
 1.9.  Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**       
-1.10.  Select multiple modules they have taken before from a list of NUS modules.     
-1.11.  Select any other known exempt-able modules due to special NUS programmes from a list of NUS modules (e.g. early-NS or for students transferring from other universities).     
-1.12.  Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.     
-1.13.  Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by Undergraduate Office.     
+1.10.  Select modules that they are exempted from a list of all NUS modules     
+1.11.  Skip any of the selections if it does not apply to them (E.g. freshmen can choose not to select a focus area) except for their current academic cohort.     
+1.12.  Select a default study plan from a list which includes an empty plan and all of the study plans for the various focus area tracks provided by University.     
 
-*System should be able to do the following:*      
-1.14.  Save the list of modules that students have taken before and exempted from as list of modules the student has completed.     
-1.15.  Calibrate graduation requirements based on students’ exempted list. If JC, change exempted modules to UEs. If Poly, change exempted modules to lower number of MCs to graduate. If international student, change exempted modules to either UEs or lower MCs based on the university requirements. **(B)**     
+*System should be able to do the following:*    
+1.13.  If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**  
+1.14. If JC, change exempted modules to UEs.        
+1.15.  If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**             
+1.16.  If Poly, change exempted modules and increase the number of MCs they have currently.    
 
 #### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:          
-1.16.  Select if they are a JC, Polytechnic or an international student **(B)**      
-1.17.  If they are from JC, students can select from a list of JC subjects - all the JC subjects they have taken (E.g. H2 Physics, H2 Math). **(B)**    
-1.18.  If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**      
-1.19.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**      
+1.17.  Select if they are a JC, Polytechnic or an international student **(B)**      
+1.18.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**    
+1.19. If international student, change exempted modules to either UEs or lower MCs based on the university requirements.    
 
 
 
@@ -205,5 +205,4 @@ The system should be able to:
 ### 9. Other requirements for system reliability
 9.1. After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.     
 9.2. Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
-
 
