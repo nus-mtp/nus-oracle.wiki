@@ -44,6 +44,8 @@
 *Students should be able to:*     
 1.1.  Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).     
 1.2.  Sign up with a custom password.   
+5.1. Password creation should prompt students to use at least 1 digit, 1 symbol, 1 lowercase letter and 1 uppercase letter.       
+5.2. If user inputs a password that does not have the required type of symbols (as listed above), an error should be shown to the user telling him/her what symbol is still needed. 
 
 #### Logging In
 *Students should be able to:*     
@@ -52,9 +54,12 @@
 #### Forgetting a password
 *Students should be able to:*     
 1.4.  Prompt the system to reset their lost password by entering their NUS email account.     
+5.4. Login should only allow at most 5 password guesses before prompting if student forgot password.       
 1.5.  Receive an email containing a six-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.     
 1.6.  Give the system the six-digit alphanumeric code to verify that the they are the ones authorised for resetting the password.     
 1.7.  Confirm to set a new password after verification with the six-digit alphanumeric code.     
+5.5. Six-digit verification code that is sent to student’s NUS email address should be voided after resetting his/her password using the verification code.     
+5.6. Six-digit verification code should be voided after 15 minutes.     
 
 ### Initial Setup of required user information before using NUS Oracle
 *Students should be able to:*     
@@ -69,6 +74,7 @@
 1.14. If JC, change exempted modules to UEs.        
 1.15.  If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**             
 1.16.  If Poly, change exempted modules and increase the number of MCs they have currently.    
+7.1. Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.     
 
 #### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:          
 1.17.  Select if they are a JC, Polytechnic or an international student **(B)**      
@@ -79,12 +85,18 @@
 
 ### 2. User Dashboard
 #### User Dashboard | Basic functions
+*Students:*
 2.1.  Students will be directed to their default study plan immediately when they login.    
 2.2.  Students should be able to see all the modules they have taken (based on whether they are a JC/Poly/International student) in their study plan. **(T)**    
 2.3.  Students can add modules to any semester in their study plan.      
 2.4.  Students can delete modules in any semester in their study plan.       
 2.5.  Students can  rearrange modules in from one semester to another in their study plan.       
 2.6.  Students can select a particular semester and shift all the modules in that semester to another semester within a study plan.      
+
+*The system should be able to:*      
+8.1. A study plan should allow for the planning of at least 6 semesters of a student's candidature in the CS degree programme.      
+8.3. The system should not prevent the student from adding unavailable modules into any semester of a study plan so that it is clear to the student that the module is an invalid entry into the study plan.     
+8.4. System should prompt to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available.**(B)**     
 
 #### User Dashboard | Advanced functions
 2.7.  Students should be able to mark which study plan is to be their default study plan.     
@@ -98,6 +110,9 @@
 2.13.  Students should be able to view the popularity of modules by looking at how many students are planning to take that module (see below for details) in the current semester.     
 2.14.  The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.     
 
+*The system should be able to: *
+8.6. Indicate unavailable modules clearly with a font/colour styling distinct from all other text on the page on the user dashboard containing the user's study plan.       
+
 #### User Dashboard | Recommended Modules
 *Students should be able to:*                
 2.15.  View the list of recommended modules on their user dashboard.
@@ -107,7 +122,10 @@
 2.19.  View modules that other students in the same focus area chose in the list of recommended modules. **(B)**      
 2.20.  Select a recommended module for a particular semester. This module will be added to their current active study plan displayed in their user dashboard.      
 
-The system should be able to:            
+*The system should be able to:*   
+8.9. Recommended modules should not be a module that is precluded.      
+8.10. Recommended modules should not be a module that is already taken by a student.      
+8.11. List of recommended modules should not exceed 8 items in the list to avoid visual clutter on the interface.         
 2.21.  Identify modules which are prerequisites of other modules based on university requirements.      
 2.22. Identify modules which are a part of a particular focus area based on CS focus area requirements.     
 2.23. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen from that group of students.      
@@ -126,6 +144,10 @@ The system should be able to:
 2.33. Check how many MCs are left to complete their UEs. **(B)**        
 2.34. Check from a single list, the requirements that are not yet completed and, if applicable, show the module, if they are unable to graduate with their current study plan. **(B)**         
 2.35. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.         
+
+*The system should be able to:*
+8.7. Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.     
+8.8. System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**      
 
 #### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance
 2.36. Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**       
@@ -153,55 +175,21 @@ The system should be able to:
 ***
 
 
-## Non-functional Requirements
-### 5. For New Users
-#### Signing Up
-5.1. Password creation should prompt students to use at least 1 digit, 1 symbol, 1 lowercase letter and 1 uppercase letter.       
-5.2. If user inputs a password that does not have the required type of symbols (as listed above), an error should be shown to the user telling him/her what symbol is still needed.       
-
-#### Logging In
+## Non-functional Requirements (You may change this entire section...all FRs in this section have been moved up there!!)
+#### NFR Logging In
 5.3. One student account should only be allowed to log in once at a time.      
-5.4. Login should only allow at most 5 password guesses before prompting if student forgot password.         
 
-#### Forgetting a password
-5.5. Six-digit verification code that is sent to student’s NUS email address should be voided after resetting his/her password using the verification code.     
-5.6. Six-digit verification code should be voided after 15 minutes.     
-
-### 6. Database
+### NFR Database
 6.1. Student accounts should not be allowed administrative privileges to manipulate any part of the database.     
 6.2. The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.     
 6.3. The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.     
-6.4. The system should save students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
+6.4. The system should save all students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
 
-### 7. Initial Setup of required user information before using NUS Oracle
-*Students should be able to:*        
-7.1. Input required setup data (academic year, focus area [optional], and exempted modules) in less than 7 clicks.     
-7.2. Input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
-
-### 8. User Dashboard
-#### User Dashboard | Basic functions
-8.1. A study plan should allow for the planning of at least 6 semesters of a student's candidature in the CS degree programme.     
+### NFR Initial setup functions/User Dashboard functions
+7.2. Students should be able to input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
 8.2. When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
-8.3. The system should not prevent the student from adding unavailable modules into any semester of a study plan so that it is clear to the student user that the module is an invalid entry into the study plan.     
-8.4. System should prompt to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available.**(B)**     
 8.5. The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.     
 
-#### User Dashboard | Viewing module details
-8.6. Unavailable modules should be indicated clearly with a font/colour styling distinct from all other text on the page on the user dashboard containing the user's study plan.     
-
-#### User Dashboard | Graduation requirements
-8.7. Verification of whether a study plan can allow the student to graduate successfully should be done in real-time.
-8.8. System should show a warning that pinpoints the module that will cause a delay in graduation.**(B)**     
-
-#### User Dashboard | Recommended Modules 
-8.9. Recommended modules should not be a module that is precluded.      
-8.10. Recommended modules should not be a module that is already taken by a student.      
-8.11. List of recommended modules should not exceed 8 items in the list to avoid visual clutter on the interface.     
-
-#### Study Plan Dashboard | Management of all Study Plans
-8.12. Creating/duplicating/deleting a study plan should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
-8.13. Renaming/editing the description/editing the focus area(s) of a study plan should have a total lag time of at most 50ms before the result of the edit appears on the user interface.     
-
-### 9. Other requirements for system reliability
-9.1. After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.     
-9.2. Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
+### NFR Other requirements for system reliability
+9.1. After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.          
+(More for the admin guy?) 9.2. Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
