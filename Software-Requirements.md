@@ -10,11 +10,7 @@
 4. [Downloads/Imports/Exports](#4-savesimportsexports)       
 
 *Non-Functional Requirements*     
-5. [For New Users](#5-for-new-users)       
-6. [Database](#6-database)       
-7. [Initial Setup](#7-initial-setup-of-required-user-information-before-using-nus-oracle)       
-8. [User Dashboard](#8-user-dashboard)       
-9. [Other requirements for system reliability](#9-other-requirements-for-system-reliability)       
+
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
@@ -175,21 +171,17 @@
 ***
 
 
-## Non-functional Requirements (You may change this entire section...all FRs in this section have been moved up there!!)
-#### NFR Logging In
-5.3. One student account should only be allowed to log in once at a time.      
 
-### NFR Database
-6.1. Student accounts should not be allowed administrative privileges to manipulate any part of the database.     
-6.2. The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.     
-6.3. The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.     
-6.4. The system should save all students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
-
-### NFR Initial setup functions/User Dashboard functions
-7.2. Students should be able to input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
-8.2. When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
-8.5. The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.     
-
-### NFR Other requirements for system reliability
-9.1. After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.          
-(More for the admin guy?) 9.2. Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
+## Non-functional Requirements 
+#### (You may change this entire section...all FRs in this section have been moved up there!!)
+* One student account should only be allowed to log in once at a time.      
+* Student accounts should not be allowed administrative privileges to manipulate any part of the database.     
+* The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.     
+* The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.     
+* The system should save all students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
+* Students should be able to input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
+* When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
+* The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.     
+* After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.          
+(More for the admin guy?)        
+* Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
