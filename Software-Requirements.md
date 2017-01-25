@@ -5,12 +5,18 @@
 
 *Functional Requirements*      
 1. [For New Users](#1-for-new-users)      
-2. [User Dashboard](#2-user-dashboard)      
-3. [Study Plan Dashboard](#3-study-plan-dashboard)        
-4. [Downloads/Imports/Exports](#4-savesimportsexports)       
+2. [Initial Setup](#2-initial-setup-of-required-user-information-before-using-nus-oracle)      
+3. [User Dashboard - Basic and Advanced functions](#3-user-dashboard--basic-functions)        
+4. [User Dashboard - Viewing module details](#4-user-dashboard--viewing-module-details)       
+5. [User Dashboard - Recommended Modules](#5-user-dashboard--recommended-modules)
+6. [User Dashboard - Graduation Requirements](#6-user-dashboard--graduation-requirements)
+7. [Study Plan Dashboard - Management of all Study Plans](#7-study-plan-dashboard--management-of-all-study-plans)
+8. [Study Plan Dashboard - Viewing Study Plans](#8-study-plan-dashboard--viewing-study-plans)
+9. [Imports and Shares](#imports-and-shares)
+10. [System Administrators](#system-administrators)
 
 *Non-Functional Requirements*     
-
+11. []()
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
@@ -18,7 +24,10 @@
 * Allow students to have more ease of mind and convenience in the study planning process.
 
 # Requirements Gathering Process
-* (The methodology of how we managed to come up with these requirements, e.g. group discussion, user survey/interviews).
+These requirements were created through many rounds of discussion, user surveys and user interviews.
+User interviews were conducted on an approximately equal proportion of Year 1, 2, 3 and 4 students and sought to understand their pain points whenever they had to plan their modules. Each of us from RainbowHead Studios spent 10 minutes conversing with our interviewees to understand how they usually plan their modules and what we can do to make that process less painful. 
+
+You will find the summarized list of requirements we have for NUS Oracle down below. We're open for any sort of feedback, so please feel free to send us a comment or message for any suggestions! Thank you!
 
 # Glossary
 | Term                  | Meaning       |
@@ -170,8 +179,8 @@
 6.13. Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**    
 6.14. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**    
     
-### 7. Study Plan Dashboard    
-#### Study Plan Dashboard | Management of all Study Plans    
+### Study Plan Dashboard    
+#### 7. Study Plan Dashboard | Management of all Study Plans    
 *Students should be able to:*    
 7.1. Create a new study plan.    
 7.2. Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so that it is more convenient for those who only need to make minor adjustments.    
@@ -191,7 +200,7 @@
 *System should be able to:*    
 8.5. Display at least 6 of the user's study plans up front so that users can have a better comparison view of all their study plans.    
     
-### 9. Saves/Imports/Exports    
+### 9. Imports and Shares  
 *Students should be able to:*    
 9.1. Share their study plan for another valid user to view by sending them a direct code to that study plan.    
 9.2. Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system.    
