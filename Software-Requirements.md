@@ -34,6 +34,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 | --------------------- | ------------- |
 | User/Student          | CS student interacting with our NUS Oracle  |
 | The system            | NUS Oracle web application  |
+| The system  administrator          | NUS SoC official in-charge of ensuring module info and grad requirements are updated for all users/students   |
 | Academic cohort       | Defined as the year in which a student first matriculated into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements) **(B)** |
 | Exemption list        | Defined as a list that contains all modules a student is exempted from **(B)**  |
 | Default study plan    | Refers to a student’s current active study plan - the one that he/she is following and contains the most updated enrolled modules  |
@@ -42,6 +43,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 # Requirements
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.       
 > **The system:** NUS Oracle web application.       
+> **The system administrator:** System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up to date and checked by a school official.      
 
 ## Functional Requirements
 ### 1. For New Users    
