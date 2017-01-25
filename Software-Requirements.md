@@ -4,16 +4,16 @@
 [Glossary](#glossary)       
 
 *Functional Requirements*      
-1. [For New Users](#1-for-new-users)      
+1. [For New Users](#1-for-new-users)       
 2. [Initial Setup](#2-initial-setup-of-required-user-information-before-using-nus-oracle)      
 3. [User Dashboard - Basic and Advanced functions](#3-user-dashboard--basic-functions)        
 4. [User Dashboard - Viewing module details](#4-user-dashboard--viewing-module-details)       
-5. [User Dashboard - Recommended Modules](#5-user-dashboard--recommended-modules)
-6. [User Dashboard - Graduation Requirements](#6-user-dashboard--graduation-requirements)
-7. [Study Plan Dashboard - Management of all Study Plans](#7-study-plan-dashboard--management-of-all-study-plans)
-8. [Study Plan Dashboard - Viewing Study Plans](#8-study-plan-dashboard--viewing-study-plans)
-9. [Imports and Shares](#imports-and-shares)
-10. [System Administrators](#system-administrators)
+5. [User Dashboard - Recommended Modules](#5-user-dashboard--recommended-modules)       
+6. [User Dashboard - Graduation Requirements](#6-user-dashboard--graduation-requirements)       
+7. [Study Plan Dashboard - Management of all Study Plans](#7-study-plan-dashboard--management-of-all-study-plans)       
+8. [Study Plan Dashboard - Viewing Study Plans](#8-study-plan-dashboard--viewing-study-plans)       
+9. [Imports and Shares](#imports-and-shares)       
+10. [System Administrators](#system-administrators)       
 
 *Non-Functional Requirements*     
 11. []()
