@@ -43,7 +43,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 # Requirements
 > **Key user:** Any student from the NUS School of Computing Computer Science curriculum.       
 > **The system:** NUS Oracle web application.       
-> **The system administrator:** System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up to date and checked by a school official.      
+> **The system administrator:** System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up-to-date and checked by a school official.      
 
 ## Functional Requirements
 ### 1. For New Users    
@@ -214,7 +214,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 9.6 Ensure that the direct code that users need to type out is no more than 8 characters long to ensure that the sharing process is convenient.    
     
 ### 10. System Administrators    
-*System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up to date and checked by a school official.*    
+*System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up-to-date and checked by a school official.*    
     
 *System administrators should be able to:*    
 10.1. Log into NUS Oracle to download required service files.    
