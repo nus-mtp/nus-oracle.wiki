@@ -35,190 +35,191 @@
 > **The system:** NUS Oracle web application.       
 
 ## Functional Requirements
-### 1. For New Users
-#### Signing Up
-*Students should be able to:*
-1.1. Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).
-1.2. Sign up with a custom password.
+### 1. For New Users    
+#### Signing Up    
+*Students should be able to:*    
+1.1. Sign up with an NUS email account (e.g. A1234567B@u.nus.edu).    
+1.2. Sign up with a custom password.    
+    
+*System should be able to:*    
+1.3. Prompt users when they are typing in their passwords to use at least 1 digit, 1 symbol, 1 lowercase letter and 1 uppercase letter.    
+1.4. Show an error if user inputs a password that does not have the required type of symbols (as listed in 1.3), telling the user what symbols were not used in the password.    
+    
+#### Logging In    
+*Students should be able to:*    
+1.5. Login with their NUS email account and password.    
+1.6. Sign out of NUS Oracle.    
+    
+*System should be able to:*    
+1.7. Prompt user to recover password if they forgot their passwords after 5 guesses.    
+    
+#### Password Recovery (Forget Password)    
+*Students should be able to:*    
+1.8. Prompt the system to reset their lost password by entering their NUS email account.    
+1.9. Receive an email containing a six-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.    
+1.10. Give the system the six-digit alphanumeric code to verify that the they are the ones authorized for resetting the password.    
+1.11. Confirm to set a new password after verification with the six-digit alphanumeric code.    
+    
+*System should be able to:*    
+1.12. Void the six-digit verification code that is sent to student’s NUS email address after resetting his/her password.    
+1.13. Void the Six-digit verification code after 15 minutes.    
+    
+    
+### 2. Initial Setup of required user information before using NUS Oracle    
+*Students should be able to:*    
+2.1. Select their current academic cohort.    
+2.2. Select whether they are from Polytechnic or JC.   
+---- i. Skip selection if it does not apply to them (e.g. international students).    
+2.3. Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**    
+---- i. Skip selection if it does not apply to them (e.g. freshmen can choose not to select a focus area).    
+2.4 Select at least 1 JC subject from a list of all JC subjects (e.g. H2 Physics, H2 Math) which represents all the subjects that they completed during their A-levels.    
+2.5 View the NUS modules that they are exempted from based on their selected JC subjects.    
+2.6 Poly...    
+{How should we handle Poly students? 3 UEs, 1 breadth, 1 GEM exemptions...but what about new batch?}    
+    
+2.7. Select a starting study plan template from a list which includes:    
+---- i. A blank plan where the students can start from scratch.    
+---- ii. A partially filled plan with only CS core modules.    
+---- iii. Suggested study plans for the various focus area tracks provided by UG Office website.    
+    
+*System should be able to do the following:*    
+2.8 Give a warning if they:    
+---- i. Did not input their academic cohort.    
+---- ii. Did not input whether they were from JC or Poly.    
+2.9. If student is from JC, convert relevant NUS modules (e.g. PC1221, MA1301) to UEs.    
+    
+*[Unsure]*    
+2.10 If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**    
+2.11.  If student is from Poly, change exempted modules and increase the number of MCs they currently have.    
+    
+#### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:    
+2.12.  Select whether they are a JC, Polytechnic or an international student **(B)**    
+2.13.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**    
+2.14. If international student, change exempted modules to either UEs or lower MCs based on the university requirements.    
+    
+    
+###  User Dashboard    
+#### 3. User Dashboard | Basic functions    
+*Students should be able to:*    
+3.1. Be immediately directed to their starting study plan, if they are newly signed up users, chosen during initial setup.    
+3.2. Have their starting study plan set as the default study plan if they are newly signed up users.    
+3.3. Be directed to their default study plan, if they are return users, immediately when they login.    
+3.4. Add modules to any semester in their study plan.    
+3.5. Delete modules in any semester in their study plan.    
+3.6. Shift one module from one semester to another in their study plan.    
+3.7. Bulk shift all the modules in one semester to another semester within a study plan.    
+    
+*The system should be able to:*    
+3.8. Prevent students from adding unavailable modules into any semester of a study plan so it is clear that the module is an invalid entry into the study plan.    
+3.9. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.    
+3.10. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(B)**    
+    
+#### User Dashboard | Advanced functions    
+*Students should be able to:*    
+3.11. Mark any study plan to be their default study plan.    
+3.12. Add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**    
+3.13. Prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**    
+3.14. Add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.    
+    
+#### 4. User Dashboard | Viewing module details    
+*Students should be able to:*    
+4.1. View module details of any selected module, e.g. description, number of MCs, prerequisites, who the teaching professor is.    
+4.2. View whether a module is not offered anymore in any particular semester.    
+4.3. View the popularity of a module by looking at how many students are planning to take that module (see below for details) in the current semester.    
+    
+*The system should be able to: *    
+4.4. The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.    
+4.5 Indicate unavailable modules clearly with a font/color styling distinct from all other text in the study plan.    
+    
+#### 5. User Dashboard | Recommended Modules    
+*Students should be able to:*    
+5.1. View the list of recommended modules on their User Dashboard.    
+5.2. View the module code and title of recommended modules in the list of recommended modules.    
+5.3. View the Academic Year and Semester a recommended module is offered in. **(B)**    
+5.4. View more advanced modules based on the prerequisite modules they have already taken (E.g. A student who took CS1010 in the previous semester should see CS1020 on his/her list of recommended modules).    
+5.5. View popular modules that other students in the same focus area chose in the list of recommended modules. **(B)**    
+5.6. Add a recommended module to any semester on their current active study plan.    
+    
+*The system should be able to:*    
+5.7. Ensure precluded modules are not recommended.    
+5.8. Ensure modules that are already taken by a student are not recommended.    
+5.9. Ensure list of recommended modules will not exceed 8 items to avoid visual clutter.    
+5.10. Identify modules which are prerequisites of other modules based on university requirements.    
+5.11. Identify modules which are a part of a particular focus area based on CS focus area requirements.    
+5.12. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen by them.    
+5.13. Indicate modules that have prerequisite modules which are still uncompleted by the student on the study plan.    
+    
+#### 6. User Dashboard | Graduation requirements    
+*Students should be able to:*    
+6.1. See the total number of MCs they have accumulated from any study plan. **(T)**    
+6.2. See the total number of MCs that they still require to graduate in any study plan.**(T)**    
+6.3. See how many MCs are left to complete their Core Requirements. **(B)**    
+6.4. See how many MCs are left to complete their Science Requirements. **(B)**    
+6.5. See how many MCs are left to complete their University Requirements. **(B)**    
+6.6. See how many MCs are left to complete their Focus Area(s) Requirements. **(B)**    
+6.7. See how many MCs are left to complete their UEs. **(B)**    
+6.8. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirement that are not yet completed. **(B)**    
+6.9. See which year and month they will they graduate in given the current study plan. **(B)**    
+6.10. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.    
+    
+*The system should be able to:*    
+6.11. Verify whether a study plan can allow the student to graduate successfully in real-time.    
+6.12. Give a warning that pinpoints the module which will cause a delay in graduation.**(B)**    
+    
+#### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance    
+6.13. Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**    
+6.14. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**    
+    
+### 7. Study Plan Dashboard    
+#### Study Plan Dashboard | Management of all Study Plans    
+*Students should be able to:*    
+7.1. Create a new study plan.    
+7.2. Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so that it is more convenient for those who only need to make minor adjustments.    
+7.3. Duplicate a study plan by preserving modules they have taken before and making subsequent uncompleted semesters a blank slate.    
+7.4. Delete a study plan.    
+7.5. Rename a study's plan title.    
+7.6. Rename a study plan's description.    
+7.7. Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.    
+    
+#### 8. Study Plan Dashboard | Viewing Study Plans    
+*Students should be able to:*    
+8.1. View all the modules they have selected in their 4-year CS programme in a single study plan.    
+8.2. View all the past study plans they have made.    
+8.3. Pin any study plan in order to set it as their default study plan.    
+8.4. View the percentage of graduation criteria completed of every study plan.    
+    
+*System should be able to:*    
+8.5. Display at least 6 of the user's study plans up front so that users can have a better comparison view of all their study plans.    
+    
+### 9. Saves/Imports/Exports    
+*Students should be able to:*    
+9.1. Share their study plan for another valid user to view by sending them a direct code to that study plan.    
+9.2. Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system.    
+9.3. Edit imported study plans as if it were their own without changing the study plan of the user they imported it from.    
+9.4. Download their study plan as PDF format onto their computer for offline-use.    
+    
+*System should be able to:*    
+9.5 Ensure that the direct code that is used to share study plans between users is a unique hash to represent one unique study plan.    
+9.6 Ensure that the direct code that users need to type out is no more than 8 characters long to ensure that the sharing process is convenient.    
+    
+### 10. System Administrators    
+*System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up to date and checked by a school official.*    
+    
+*System administrators should be able to:*    
+10.1. Log into NUS Oracle to download required service files.    
+10.2. Download a .csv file that contains the graduation criteria needed for NUS Oracle to verify degree requirements for NUS Oracle to ensure that there is up-to-date graduation information.    
+10.3. Download a .csv file that contains the master list of CS modules and module information (e.g. prerequisites, corequisites and preclusions) for NUS Oracle to ensure that there is up-to-date module information.    
+10.4. Upload the required .csv files in 10.1 and 10.2 to NUS Oracle's specified server URL.    
+10.5. Sign out of NUS Oracle.    
+    
+*The system should be able to:*    
+10.6. Provide system administrators with a system admin account.    
+10.7. Allow system administrators to log in using the given system admin account.    
+10.8. Allow download of the needed .csv files (in 10.1 and 10.2) with pre-made attributes for system administrators fill in after they have logged in.    
+10.9. Allow upload of .csv files (in 10.1 and 10.2) to the database only by system administrators.    
+10.10. Provide a set of instructions for editing the .csv files for system administrators so that anyone without prior knowledge of the system can still contribute easily.    
+***    
 
-*System should be able to:*
-1.3. Prompt users when they are typing in their passwords to use at least 1 digit, 1 symbol, 1 lowercase letter and 1 uppercase letter.
-1.4. Show an error if user inputs a password that does not have the required type of symbols (as listed in 1.3), telling the user what symbols were not used in the password.
-
-#### Logging In
-*Students should be able to:*
-1.5. Login with their NUS email account and password.
-1.6. Sign out of NUS Oracle.
-
-*System should be able to:*
-1.7. Prompt user to recover password if they forgot their passwords after 5 guesses.
-
-#### Password Recovery (Forget Password)
-*Students should be able to:*
-1.8. Prompt the system to reset their lost password by entering their NUS email account.
-1.9. Receive an email containing a six-digit alphanumeric code in their NUS email account that would give them instructions to resetting their lost password.
-1.10. Give the system the six-digit alphanumeric code to verify that the they are the ones authorized for resetting the password.
-1.11. Confirm to set a new password after verification with the six-digit alphanumeric code.
-
-*System should be able to:*
-1.12. Void the six-digit verification code that is sent to student’s NUS email address after resetting his/her password.
-1.13. Void the Six-digit verification code after 15 minutes.
-
-
-### 2. Initial Setup of required user information before using NUS Oracle
-*Students should be able to:*
-2.1. Select their current academic cohort.
-2.2. Select whether they are from Polytechnic or JC.
-i. Skip selection if it does not apply to them (e.g. international students).
-2.3. Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**
-i. Skip selection if it does not apply to them (e.g. freshmen can choose not to select a focus area).
-2.4 Select at least 1 JC subject from a list of all JC subjects (e.g. H2 Physics, H2 Math) which represents all the subjects that they completed during their A-levels.
-2.5 View the NUS modules that they are exempted from based on their selected JC subjects.
-2.6 Poly...
-{How should we handle Poly students? 3 UEs, 1 breadth, 1 GEM exemptions...but what about new batch?}
-
-2.7. Select a starting study plan template from a list which includes:
-i. A blank plan where the students can start from scratch.
-ii. A partially filled plan with only CS core modules.
-iii. Suggested study plans for the various focus area tracks provided by UG Office website.
-
-*System should be able to do the following:*
-2.8 Give a warning if they:
-i. Did not input their academic cohort.
-ii. Did not input whether they were from JC or Poly.
-2.9. If student is from JC, convert relevant NUS modules (e.g. PC1221, MA1301) to UEs.
-
-*[Unsure]*
-2.10 If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**
-2.11.  If student is from Poly, change exempted modules and increase the number of MCs they currently have.
-
-#### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:
-2.12.  Select whether they are a JC, Polytechnic or an international student **(B)**
-2.13.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**
-2.14. If international student, change exempted modules to either UEs or lower MCs based on the university requirements.
-
-
-###  User Dashboard
-#### 3. User Dashboard | Basic functions
-*Students should be able to:*
-3.1. Be immediately directed to their starting study plan, if they are newly signed up users, chosen during initial setup.
-3.2. Have their starting study plan set as the default study plan if they are newly signed up users.
-3.3. Be directed to their default study plan, if they are return users, immediately when they login.
-3.4. Add modules to any semester in their study plan.
-3.5. Delete modules in any semester in their study plan.
-3.6. Shift one module from one semester to another in their study plan.
-3.7. Bulk shift all the modules in one semester to another semester within a study plan.
-
-*The system should be able to:*
-3.8. Prevent students from adding unavailable modules into any semester of a study plan so it is clear that the module is an invalid entry into the study plan.
-3.9. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.
-3.10. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(B)**
-
-#### User Dashboard | Advanced functions
-*Students should be able to:*
-3.11. Mark any study plan to be their default study plan.
-3.12. -~-~ ?? -~-~ Add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**
-3.13. Prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**
-3.14. Add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.
-
-#### 4. User Dashboard | Viewing module details
-*Students should be able to:*
-4.1. View module details of any selected module, e.g. description, number of MCs, prerequisites, who the teaching professor is.
-4.2. View whether a module is not offered anymore in any particular semester.
-4.3. View the popularity of a module by looking at how many students are planning to take that module (see below for details) in the current semester.
-
-*The system should be able to: *
-4.4. The system should be able to count how many students are planning to take a module based on the number of students who selected it in their default study plan.
-4.5 Indicate unavailable modules clearly with a font/color styling distinct from all other text in the study plan.
-
-#### 5. User Dashboard | Recommended Modules
-*Students should be able to:*
-5.1. View the list of recommended modules on their User Dashboard.
-5.2. View the module code and title of recommended modules in the list of recommended modules.
-5.3. View the Academic Year and Semester a recommended module is offered in. **(B)**
-5.4. View more advanced modules based on the prerequisite modules they have already taken (E.g. A student who took CS1010 in the previous semester should see CS1020 on his/her list of recommended modules).
-5.5. View popular modules that other students in the same focus area chose in the list of recommended modules. **(B)**
-5.6. Add a recommended module to any semester on their current active study plan.
-
-*The system should be able to:*
-5.7. Ensure precluded modules are not recommended.
-5.8. Ensure modules that are already taken by a student are not recommended.
-5.9. Ensure list of recommended modules will not exceed 8 items to avoid visual clutter.
-5.10. Identify modules which are prerequisites of other modules based on university requirements.
-5.11. Identify modules which are a part of a particular focus area based on CS focus area requirements.
-5.12. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen by them.
-5.13. Indicate modules that have prerequisite modules which are still uncompleted by the student on the study plan.
-
-#### 6. User Dashboard | Graduation requirements
-*Students should be able to:*
-6.1. See the total number of MCs they have accumulated from any study plan. **(T)**
-6.2. See the total number of MCs that they still require to graduate in any study plan.**(T)**
-6.3. See how many MCs are left to complete their Core Requirements. **(B)**
-6.4. See how many MCs are left to complete their Science Requirements. **(B)**
-6.5. See how many MCs are left to complete their University Requirements. **(B)**
-6.6. See how many MCs are left to complete their Focus Area(s) Requirements. **(B)**
-6.7. See how many MCs are left to complete their UEs. **(B)**
-6.8. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirement that are not yet completed. **(B)**
-6.9. See which year and month they will they graduate in given the current study plan. **(B)**
-6.10. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.
-
-*The system should be able to:*
-6.11. Verify whether a study plan can allow the student to graduate successfully in real-time.
-6.12. Give a warning that pinpoints the module which will cause a delay in graduation.**(B)**
-
-#### [Not required in MVP. Low Priority.] User Dashboard | Technical Assistance
-6.13. Students should be able to prompt the system and ask for guidance or tips in utilizing NUS Oracle functions. **(T)**
-6.14. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle. **(T)**
-
-### 7. Study Plan Dashboard
-#### Study Plan Dashboard | Management of all Study Plans
-*Students should be able to:*
-7.1. Create a new study plan.
-7.2. Duplicate a study plan by copying all of that study plan's modules over to the new study plan, so that it is more convenient for those who only need to make minor adjustments.
-7.3. Duplicate a study plan by preserving modules they have taken before and making subsequent uncompleted semesters a blank slate.
-7.4. Delete a study plan.
-7.5. Rename a study's plan title.
-7.6. Rename a study plan's description.
-7.7. Edit focus area(s) subscribed by any particular study plan so that they have the flexibility to experiment with study plans for the different CS focus areas.
-
-#### 8. Study Plan Dashboard | Viewing Study Plans
-*Students should be able to:*
-8.1. View all the modules they have selected in their 4-year CS programme in a single study plan.
-8.2. View all the past study plans they have made.
-8.3. Pin any study plan in order to set it as their default study plan.
-8.4. View the percentage of graduation criteria completed of every study plan.
-
-*System should be able to:*
-8.5. Display at least 6 of the user's study plans up front so that users can have a better comparison view of all their study plans.
-
-### 9. Saves/Imports/Exports
-*Students should be able to:*
-9.1. Share their study plan for another valid user to view by sending them a direct code to that study plan.
-9.2. Import their study plan from a valid user's study plan on NUS Oracle by inputting the direct code to that study plan into the system.
-9.3. Edit imported study plans as if it were their own without changing the study plan of the user they imported it from.
-9.4. Download their study plan as PDF format onto their computer for offline-use.
-
-*System should be able to:*
-9.5 Ensure that the direct code that is used to share study plans between users is a unique hash to represent one unique study plan.
-9.6 Ensure that the direct code that users need to type out is no more than 8 characters long to ensure that the sharing process is convenient.
-
-### 10. System Administrators
-*System administrators are the people who ensure NUS Oracle's module information and graduation requirements are up to date and checked by a school official.*
-
-*System administrators should be able to:*
-10.1. Log into NUS Oracle to download required service files.
-10.2. Download a .csv file that contains the graduation criteria needed for NUS Oracle to verify degree requirements for NUS Oracle to ensure that there is up-to-date graduation information.
-10.3. Download a .csv file that contains the master list of CS modules and module information (e.g. prerequisites, corequisites and preclusions) for NUS Oracle to ensure that there is up-to-date module information.
-10.4. Upload the required .csv files in 10.1 and 10.2 to NUS Oracle's specified server URL.
-10.5. Sign out of NUS Oracle.
-
-*The system should be able to:*
-10.6. Provide system administrators with a system admin account.
-10.7. Allow system administrators to log in using the given system admin account.
-10.8. Allow download of the needed .csv files (in 10.1 and 10.2) with pre-made attributes for system administrators fill in after they have logged in.
-10.9. Allow upload of .csv files (in 10.1 and 10.2) to the database only by system administrators.
-10.10. Provide a set of instructions for editing the .csv files for system administrators so that anyone without prior knowledge of the system can still contribute easily.
-***
 
 
 ## Non-functional Requirements 
