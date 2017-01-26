@@ -135,6 +135,9 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 3.12. Add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**    
 3.13. Prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**    
 3.14. Add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.    
+3.15. Toggle a module active/inactive in their study plan so they can add "temporary" modules they wish to consider. (e.g. placing CS1020 and CS2020 in the same semester but toggle one of them inactive) **(W)**
+3.16. Drag and drop modules to move them between semester module lists **(W)**
+3.17. Select multiple modules to drag and drop
     
 #### 4. User Dashboard | Viewing module details    
 *Students should be able to:*    
