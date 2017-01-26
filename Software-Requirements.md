@@ -15,8 +15,12 @@
 9. [Imports and Shares](#imports-and-shares)       
 10. [System Administrators](#system-administrators)       
 
-*Non-Functional Requirements*     
-11. []()
+*Non-Functional Requirements*    
+1. [Usability](#usability)    
+2. [Validity](#validity)    
+3. [Reliability](#reliability)   
+4. [Performance](#performance)   
+5. [Security](#security)   
 
 # Project Goal
 * To assist any CS student with planning their 4-year study in the NUS School of Computing (Computer Science).
@@ -235,14 +239,25 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 
 ## Non-functional Requirements 
 #### (You may change this entire section...all FRs in this section have been moved up there!!)
-* One student account should only be allowed to log in once at a time.      
-* Student accounts should not be allowed administrative privileges to manipulate any part of the database.     
-* The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.     
-* The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.     
-* The system should save all students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.     
+
+
+#### Usability
 * Students should be able to input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
-* When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
-* The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.     
+* The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.   
+
+#### Validity
+* Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date. 
+
+#### Reliability
+* One student account should only be allowed to log in once at a time.     
 * After every user action that changes his/her study plan, the user's progress should be saved to the database, so that the user can simply continue from where he/she left off in another login session.          
-(More for the admin guy?)        
-* Module information and degree requirements should be updated once every semester, for the present academic semester, to ensure information is reliable and up-to-date.     
+(More for the admin guy?)
+
+#### Performance
+* When students add/delete/shift a module to/from their study plan, the action should have a total lag time of at most 100ms before the result of the action appears on the user interface.     
+
+#### Security    
+* Student accounts should not be allowed administrative privileges to manipulate any part of the database.
+* The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.   
+* The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.     
+* The system should save all students’ personal information in the database using a salted, 1-way encryption algorithm with SHA-256 so that no text-based representation of the students’ personal information is ever stored in the database.      
