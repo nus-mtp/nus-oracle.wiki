@@ -241,9 +241,6 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 
 
 ## Non-functional Requirements 
-#### (You may change this entire section...all FRs in this section have been moved up there!!)
-
-
 #### Usability
 * Students should be able to input required setup data (academic year, focus area [optional], and exempted modules) within 5 minutes.     
 * The User Dashboard should be viewable on a mobile device, but functionality involving editing of a study plan need not be supported.   
