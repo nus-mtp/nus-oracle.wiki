@@ -40,7 +40,9 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 | The system            | NUS Oracle web application  |
 | The system  administrator          | NUS SoC official in-charge of ensuring module info and grad requirements are updated for all users/students   |
 | Academic cohort       | Defined as the year in which a student first matriculated into NUS (eg. AY14/15 would mean he or she follows the AY14/15 graduation requirements) **(B)** |
-| Exemption list        | Defined as a list that contains all modules a student is exempted from **(B)**  |
+| Exemption list        | Defined as a list that contains all modules a student is not required to take and not converted to UEs. **(B)**  |
+| Waived list        | Defined as a list that contains all modules a student is not required to take but have to be converted to UEs. **(B)**  |
+| Completed list        | Defined as a list that contains all modules a student have completed before entering NUS in Year 1 Semester 1. **(B)**  |
 | Default study plan    | Refers to a student’s current active study plan - the one that he/she is following and contains the most updated enrolled modules  |
  
 ***
