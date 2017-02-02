@@ -121,25 +121,27 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 3.1. Be immediately directed to their starting study plan, if they are newly signed up users, chosen during initial setup.    
 3.2. Have their starting study plan set as the default study plan if they are newly signed up users.    
 3.3. Be directed to their default study plan, if they are return users, immediately when they login.    
-3.4. Add modules to any semester in their study plan.    
+3.4. Add modules to any semester in their study plan.     
 3.5. Delete modules in any semester in their study plan.    
 3.6. Shift one module from one semester to another in their study plan.    
 3.7. Bulk shift all the modules in one semester to another semester within a study plan.    
     
 *The system should be able to:*    
 3.8. Prevent students from adding unavailable modules into any semester of a study plan so it is clear that the module is an invalid entry into the study plan.    
-3.9. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.    
-3.10. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(B)**    
+3.9. Prevent students from adding precluded modules so that it is clear to them that they cannot take that module anymore. (e.g. A student who completed CS1010 cannot add CS1010J or CS1010E to their study plan)        
+3.10. Prevent students from adding identical modules so that it is clear to them that they cannot take that module anymore. (e.g. A student cannot add CS1010 if they already have it in their study plan)      
+3.11. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.    
+3.12. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(NOTE: RECONSIDER)**    
     
 #### User Dashboard | Advanced functions    
 *Students should be able to:*    
-3.11. Mark any study plan to be their default study plan.    
-3.12. Add/delete/rearrange modules which are not available in the current semester in past semesters of choice. **(B)**    
-3.13. Prompted by the system to add any prerequisite module when they attempt to add a module with unfulfilled prerequisites. **(B)**    
-3.14. Add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.    
-3.15. Toggle a module active/inactive in their study plan so they can add "temporary" modules they wish to consider. (e.g. placing CS1020 and CS2020 in the same semester but toggle one of them inactive) **(W)**   
-3.16. Drag and drop modules to move them between semester module lists **(W)**   
-3.17. Select multiple modules to drag and drop   
+3.13. Mark any study plan to be their default study plan.    
+3.14. Add/delete/rearrange modules not available in the current semester in past semesters of choice.         
+3.15. Be prompted by the system to add any prerequisite module, in any semester of their choice, when they attempt to add a module with unfulfilled prerequisites. (e.g. If a student selects CS2010 without completing CS1020, then the system should prompt the student to add CS1020 into study plan.)      
+3.16. Add a module to their wishlist so that even if that module cannot be added to their current study plan in the current semester, it can help them decide whether or not to add that module into another study plan in the future.    
+3.17. Toggle a module active/inactive in their study plan so they can add "temporary" modules they wish to consider. (e.g. placing CS1020 and CS2020 in the same semester but toggle one of them inactive).         
+3.18. Drag and drop modules to move them between semester module lists.        
+3.19. Select multiple modules to batch drag and drop.    
     
 #### 4. User Dashboard | Viewing module details    
 *Students should be able to:*    
