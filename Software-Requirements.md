@@ -1,9 +1,10 @@
 # Table Of Contents
+**General**    
 [Project Goal](#project-goal)       
 [Requirements Gathering Process](#requirements-gathering-process)       
 [Glossary](#glossary)       
 
-*Functional Requirements*      
+**Functional Requirements**      
 1. [For New Users](#1-for-new-users)       
 2. [Initial Setup](#2-initial-setup-of-required-user-information-before-using-nus-oracle)      
 3. [User Dashboard - Basic and Advanced functions](#3-user-dashboard--basic-functions)        
@@ -15,7 +16,7 @@
 9. [Imports and Shares](#imports-and-shares)       
 10. [System Administrators](#system-administrators)       
 
-*Non-Functional Requirements*    
+**Non-Functional Requirements**    
 1. [Usability](#usability)    
 2. [Validity](#validity)    
 3. [Reliability](#reliability)   
