@@ -127,11 +127,11 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 3.7. Bulk shift all the modules in one semester to another semester within a study plan.    
     
 *The system should be able to:*    
-3.8. Prevent students from adding unavailable modules into any semester of a study plan so it is clear that the module is an invalid entry into the study plan.    
-3.9. Prevent students from adding precluded modules so that it is clear to them that they cannot take that module anymore. (e.g. A student who completed CS1010 cannot add CS1010J or CS1010E to their study plan)        
-3.10. Prevent students from adding identical modules so that it is clear to them that they cannot take that module anymore. (e.g. A student cannot add CS1010 if they already have it in their study plan)      
-3.11. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.    
-3.12. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(NOTE: RECONSIDER)**    
+3.8. Allow for at least 6 semesters of a student's candidature in NUS SoC (CS) in the study plan.     
+3.9. Prevent students from adding unavailable modules into any semester of a study plan so it is clear that the module is an invalid entry into the study plan.    
+3.10. Prevent students from adding precluded modules so that it is clear to them that they cannot take that module anymore. (e.g. A student who completed CS1010 cannot add CS1010J or CS1010E to their study plan)        
+3.11. Prevent students from adding identical modules so that it is clear to them that they cannot take that module anymore. (e.g. A student cannot add CS1010 if they already have it in their study plan)        
+3.12. Prompt user to shift any module that does not fulfil the requirements given in the current semester of the study plan to the earliest semester available. **(NOTE: RECONSIDER)**     
     
 #### User Dashboard | Advanced functions    
 *Students should be able to:*    
