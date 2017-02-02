@@ -83,26 +83,24 @@ You will find the summarized list of requirements we have for NUS Oracle down be
     
     
 ### 2. Initial Setup of required user information before using NUS Oracle    
-*Students should be able to:*    
+*All JC and Poly students should be able to:*    
 2.1. Select their current academic cohort.    
-2.2. Select whether they are from Polytechnic or JC.   
----- i. Skip selection if it does not apply to them (e.g. international students).    
-2.3. Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**    
+2.2. Select whether they are from Polytechnic or JC.       
+2.3. Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort.          
 ---- i. Skip selection if it does not apply to them (e.g. freshmen can choose not to select a focus area).    
     
-For JC Students:    
+*JC Students should be able to:*    
 2.4. Select at least 1 JC subject from a list of all JC subjects (e.g. H2 Physics, H2 Math) which represents all the subjects that they completed during their A-levels.    
 2.5. View the NUS modules that they are exempted from based on selected JC subjects before confirmation.    
      
-For Poly Students:    
+*Poly Students should be able to:*    
 2.6. Select an NUS module from a list of all NUS modules which represents all the modules they are exempted from as part of their Polytechnic diploma.     
 ---- i. Skip selection if it does not apply to them (e.g. some poly students might not be exempted from any NUS modules).       
 2.7. View the NUS modules that they are exempted from based on selected NUS modules before confirmation.     
-    
 2.8. Select a starting study plan template from a list which includes:    
 ---- i. A blank plan where the students can start from scratch.    
 ---- ii. A partially filled plan with only CS core modules.    
----- iii. Suggested study plans for the various focus area tracks provided by UG Office website.    
+---- iii. Any of the suggested study plans for the various focus area tracks provided by UG Office website.    
     
 *System should be able to do the following:*    
 2.9. Give a warning if the student:          
@@ -112,7 +110,7 @@ For Poly Students:
 2.11. If student is from JC, convert NUS modules with special cases (e.g. PC1221 and MA1301) as specified by the module administrator to UEs. This is done by reducing the number of MCs for the requirements of those modules and adding the corresponding number of MCs to UE modules. (e.g. for PC1221, reduce number of MCs required to complete Math & Sciences by 4 and add 4 to the number of MCS for the UE requirement)       
      
 #### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:    
-2.12.  Select whether they are a JC, Polytechnic or an international student **(B)**    
+2.12.  Select whether they are a JC, Polytechnic or an international student.       
 2.13.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list.         
 2.14. If international student, change exempted modules to either UEs or lower MCs based on the university requirements as specified by module coordinator.       
      
