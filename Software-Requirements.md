@@ -29,7 +29,7 @@
 
 # Requirements Gathering Process
 These requirements were created through many rounds of discussion, user surveys and user interviews.
-User interviews were conducted on an approximately equal proportion of Year 1, 2, 3 and 4 students and sought to understand their pain points whenever they had to plan their modules. Each of us from RainbowHead Studios spent 10 minutes conversing with our interviewees to understand how they usually plan their modules and what we can do to make that process less painful. 
+User interviews were conducted on an approximately equal proportion of Year 1, 2, 3 and 4 students and sought to understand their pain points whenever they had to plan their modules. Each of us from RainbowHead Studios spent 10 minutes conversing with our interviewees to understand how they usually plan their modules and what we can do to make that process less painful.
 
 You will find the summarized list of requirements we have for NUS Oracle down below. We're open for any sort of feedback, so please feel free to send us a comment or message for any suggestions! Thank you!
 
@@ -89,31 +89,33 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 ---- i. Skip selection if it does not apply to them (e.g. international students).    
 2.3. Select from 0 to 3 focus areas from a list of focus areas based on their academic cohort. **(B)**    
 ---- i. Skip selection if it does not apply to them (e.g. freshmen can choose not to select a focus area).    
-2.4 Select at least 1 JC subject from a list of all JC subjects (e.g. H2 Physics, H2 Math) which represents all the subjects that they completed during their A-levels.    
-2.5 View the NUS modules that they are exempted from based on their selected JC subjects.    
-2.6 Poly...    
-{How should we handle Poly students? 3 UEs, 1 breadth, 1 GEM exemptions...but what about new batch?}    
     
-2.7. Select a starting study plan template from a list which includes:    
+For JC Students:    
+2.4. Select at least 1 JC subject from a list of all JC subjects (e.g. H2 Physics, H2 Math) which represents all the subjects that they completed during their A-levels.    
+2.5. View the NUS modules that they are exempted from based on selected JC subjects before confirmation.    
+     
+For Poly Students:    
+2.6. Select an NUS module from a list of all NUS modules which represents all the modules they are exempted from as part of their Polytechnic diploma.     
+---- i. Skip selection if it does not apply to them (e.g. some poly students might not be exempted from any NUS modules).       
+2.7. View the NUS modules that they are exempted from based on selected NUS modules before confirmation.     
+    
+2.8. Select a starting study plan template from a list which includes:    
 ---- i. A blank plan where the students can start from scratch.    
 ---- ii. A partially filled plan with only CS core modules.    
 ---- iii. Suggested study plans for the various focus area tracks provided by UG Office website.    
     
 *System should be able to do the following:*    
-2.8 Give a warning if they:    
+2.9. Give a warning if the student:          
 ---- i. Did not input their academic cohort.    
 ---- ii. Did not input whether they were from JC or Poly.    
-2.9. If student is from JC, convert relevant NUS modules (e.g. PC1221, MA1301) to UEs.    
-    
-*[Unsure]*    
-2.10 If they are from Polytechnic, the system automatically places exempted modules into the exempted list based on the current academic cohort's requirements **(B)**    
-2.11.  If student is from Poly, change exempted modules and increase the number of MCs they currently have.    
-    
+2.10. Add a student's exempted modules MCs to the total number of MCs they have earned in NUS.     
+2.11. If student is from JC, convert NUS modules with special cases (e.g. PC1221 and MA1301) as specified by the module administrator to UEs. This is done by reducing the number of MCs for the requirements of those modules and adding the corresponding number of MCs to UE modules. (e.g. for PC1221, reduce number of MCs required to complete Math & Sciences by 4 and add 4 to the number of MCS for the UE requirement)       
+     
 #### [Not required in MVP. Low Priority.] Student's selection of modules taken before/exempted based on their previous study:    
 2.12.  Select whether they are a JC, Polytechnic or an international student **(B)**    
-2.13.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list **(B)**    
-2.14. If international student, change exempted modules to either UEs or lower MCs based on the university requirements.    
-    
+2.13.  If they are international students, students can select from a list of all NUS modules to be placed into the exempted list.         
+2.14. If international student, change exempted modules to either UEs or lower MCs based on the university requirements as specified by module coordinator.       
+     
     
 ###  User Dashboard    
 #### 3. User Dashboard | Basic functions    
@@ -160,13 +162,13 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 5.5. View popular modules that other students in the same focus area chose in the list of recommended modules. **(B)**    
 5.6. Add a recommended module to any semester on their current active study plan.    
     
-*The system should be able to:*    
+*The system should be able to:*     
 5.7. Ensure precluded modules are not recommended.    
 5.8. Ensure modules that are already taken by a student are not recommended.    
 5.9. Ensure list of recommended modules will not exceed 8 items to avoid visual clutter.    
 5.10. Identify modules which are prerequisites of other modules based on university requirements.    
 5.11. Identify modules which are a part of a particular focus area based on CS focus area requirements.    
-5.12. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen by them.    
+5.12. Identify modules popular amongst students from a particular focus area by counting the number of times those modules were chosen by them.      
 5.13. Indicate modules that have prerequisite modules which are still uncompleted by the student on the study plan.    
     
 #### 6. User Dashboard | Graduation requirements    
