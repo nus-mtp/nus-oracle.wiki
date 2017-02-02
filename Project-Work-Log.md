@@ -1,7 +1,7 @@
 # Week 1 (9 Jan - 13 Jan):
-**Agenda of Meeting on Mon, 9 Jan | Attendees: Everybody**
-1. Discussion of project selection
-2. Discussion of technology stack and platform for chosen project
+**Agenda of Meeting on Mon, 9 Jan | Attendees: Everybody**    
+1. Discussion of project selection    
+2. Discussion of technology stack and platform for chosen project    
 
 ## Adrian Chan Ee Ray
 * Brainstorm ideas for CS study planner
