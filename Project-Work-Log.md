@@ -80,6 +80,7 @@
 * Refined functional/non-functional requirements and edited the GitHub Wiki
 * Sought user interviewees for survey
 * Researched using GraphQL on Meteor/Apollo stack
+* Prepared documents for validating Meteor + MongoDB + ReactJS framework architecture with Prof
 * Added everyone's entry in the GitHub work log
 
 ## See Wenhan
@@ -90,14 +91,29 @@
 
 # Week 4 (30 Jan - 3 Feb)
 ## Adrian Chan Ee Ray
+* [Special: Sick and on MC for 30 Jan, Monday meeting]     
+* Sought user interviewees for survey      
 
 ## Antonius Satrio Triatmoko
+* Refined E-R diagram    
+* Added database design schema based on needs from functional requirements     
+* Designed graduation requirements/prerequisites/preclusions implementation and data structure     
 
 ## Brandon Swee Yee
+* Added functional/non-functional requirements      
+* Added basic Meteor project and first "Hello World!" deployment on Heroku     
+* Designed graduation requirements/prerequisites/preclusions implementation and data structure     
 
 ## Natasha Koh Sze Sze
+* Added functional/non-functional requirements    
+* Refined functional/non-functional requirements and edited the GitHub Wiki     
+* Added everyone's entry in the GitHub work log     
+* Designed graduation requirements/prerequisites/preclusions implementation and data structure      
 
 ## See Wenhan
+* Added functional/non-functional requirements     
+* Refined functional/non-functional requirements and edited the GitHub Wiki     
+* Designed graduation requirements/prerequisites/preclusions implementation and data structure     
 
 # Week 5 (6 Feb - 10 Feb)
 ## Adrian Chan Ee Ray
