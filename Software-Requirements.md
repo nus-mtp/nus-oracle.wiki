@@ -181,7 +181,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 6.5. See how many MCs are left to complete their University Requirements. **(B)**    
 6.6. See how many MCs are left to complete their Focus Area(s) Requirements. **(B)**    
 6.7. See how many MCs are left to complete their UEs. **(B)**    
-6.8. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirement that are not yet completed. **(B)**    
+6.8. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirements. **(B)**    
 6.9. See which year and month they will they graduate in given the current study plan. **(B)**    
 6.10. Be notified with a warning if they exceeded 60 MCs for Level-1000 modules in their current study plan.    
     
