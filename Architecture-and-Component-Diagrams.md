@@ -11,7 +11,7 @@ Our application uses Meteor + ReactJS framework which has a Minimongo client-sid
 
 ### Logic Controller Component
 
-### Basic Features Component
+### Module Searcher Component
 
 ### Module Validity Checker Component
 
@@ -19,7 +19,15 @@ Our application uses Meteor + ReactJS framework which has a Minimongo client-sid
 
 ### Recommendation Component
 
-### Database Controller Component
+### Database Handler Component
 
-### Admin Parser Component
+### Admin Data Controller Component
+
+### Admin Data Parser Component
+
+### External API adaptor Component
+
+### Database conversion Component
+
+### Planner export Component
 
