@@ -102,7 +102,8 @@
 ## Brandon Swee Yee
 * Added functional/non-functional requirements      
 * Added basic Meteor project and first "Hello World!" deployment on Heroku     
-* Designed graduation requirements/prerequisites/preclusions implementation and data structure     
+* Designed graduation requirements/prerequisites/preclusions implementation and data structure  
+* Completed first draft of Architecture and Component diagrams   
 
 ## Natasha Koh Sze Sze
 * Added functional/non-functional requirements    
