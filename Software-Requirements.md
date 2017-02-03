@@ -13,8 +13,8 @@
 6. [User Dashboard - Graduation Requirements](#6-user-dashboard--graduation-requirements)      
 7. [Study Plan Dashboard - Management of all Study Plans](#7-study-plan-dashboard--management-of-all-study-plans)      
 8. [Study Plan Dashboard - Viewing Study Plans](#8-study-plan-dashboard--viewing-study-plans)      
-9. [Imports and Shares](#imports-and-shares)      
-10. [System Administrators](#system-administrators)      
+9. [Imports and Shares](#9-imports-and-shares)      
+10. [System Administrators](#10-system-administrators)      
             
 **Non-Functional Requirements**      
 1. [Usability](#usability)      
