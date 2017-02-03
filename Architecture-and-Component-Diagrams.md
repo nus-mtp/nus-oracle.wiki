@@ -7,7 +7,7 @@ Our application uses Meteor + ReactJS framework which has a Minimongo client-sid
 * The components with no fill refer to the UI templates written in React Javascript.  
 * The red components refer to components that utilize Meteor Javascript functions.  
 * The blue components represent our business-side application logic that is independent of the Meteor framework written in  pure Javascript.  
-* The black components represent our external logic that might need to be written in a different coding language.  
+* The black components represent our external logic that may be written in a coding language besides Javascript.  
 
 ***
 # Component Diagrams
