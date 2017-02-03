@@ -139,7 +139,7 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 4.2. View whether a module is not offered anymore in any particular semester.      
 4.3. Select an option to display reasons why the module is indicated invalid. (e.g. if the selected module is not offered in the current semester.)      
       
-*The system should be able to: *      
+*The system should be able to:*      
 4.4. Count how many students are planning to take a module based on the number of students who selected it in their default study plan.      
 4.5. Indicate invalid modules clearly with a font/color styling distinct from all other text in the study plan.      
 4.6. Indicate toggled modules clearly with a font/color styling distinct from all other text      
@@ -205,13 +205,13 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 9.3. Download their study plan as PDF format onto their computer for offline-use.      
       
 ### 10. System Administrators      
-*System administrators* are NUS School of Computing officials who ensure that NUS Oracle's graduation requirement and modules mounting plan are correct and up-to-date.      
+**System administrators** are NUS School of Computing officials who ensure that NUS Oracle's graduation requirement and modules mounting plan are correct and up-to-date.      
       
-*Required files in this section refer to:*      
-* CS Graduation Criteria.      
-* CS Mounting Plan for the current and next academic year.      
+**Required files in this section refer to:**       
+- CS Graduation Criteria.      
+- CS Mounting Plan for the current and next academic year.      
       
-*System administrators should be able to:*      
+*System administrators should be able to:*       
 10.1. Log into NUS Oracle.      
 10.2. Download each of the required files from NUS Oracle.      
 10.3. Upload a each of the required files onto NUS Oracle.      
@@ -221,13 +221,11 @@ so that NUS Oracle will have up-to-date graduation and module information.
 10.6. View the time a file was uploaded.      
 10.7. Sign out of NUS Oracle.      
       
-*The system should be able to:*      
-**Required files refers to: graduation criteria, module information and mounting plan files**      
+*The system should be able to:*         
 10.6. Provide system administrators with a system admin account.      
 10.7. Allow system administrators to log in using the given system admin account.      
 10.8. Allow system administrators to download sample required files with pre-made fields when they first log in.      
 10.9. Allow upload of each of the individual required files to NUS Oracle.      
-      
 10.10. Provide a set of README instructions for editing the required files so that anyone without prior knowledge can still contribute easily.      
 ***      
       
