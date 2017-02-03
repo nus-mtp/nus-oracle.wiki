@@ -8,25 +8,37 @@ Our application uses Meteor + ReactJS framework which has a Minimongo client-sid
 ***
 # Component Diagrams
 ### Profile Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Profile_Component.png|alt=Profile Component]]
 
-### Logic Controller Component
+### Student Logic Controller Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Student_Logic_Controller_Component.png|alt=Student Logic Controller Component]]
 
 ### Module Searcher Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Module_Searcher_Component.png|alt=Module Searcher Component]]
 
 ### Module Validity Checker Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Module_Validity_Checker_Component.png|alt=Module Validity Checker Component]]
 
 ### Grad Checker Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Grad_Checker_Component.png|alt=Grad Checker Component]]
 
 ### Recommendation Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Recommendation_Component.png|alt=Recommendation Component]]
 
 ### Database Handler Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Database_Handler_Component.png|alt=Database Handler Component]]
 
 ### Admin Data Controller Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Admin_Data_Controller_Component.png|alt=Admin Data Controller Component]]
 
 ### Admin Data Parser Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Admin_Data_Parser_Component.png|alt=Admin Data Parser Component]]
 
 ### External API adaptor Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/External_API_Adaptor_Component.png|alt=External API Adaptor Component]]
 
 ### Database conversion Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Database_Conversion_Component.png|alt=Database Conversion Component]]
 
 ### Planner export Component
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Planner_Export_Component.png|alt=Planner Export Component]]
