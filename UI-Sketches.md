@@ -1,7 +1,6 @@
 # UI Sketches
 
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_01.jpg|alt=UI Sketch 01]]
-[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_02.jpg|alt=UI Sketch 02]]
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_03.jpg|alt=UI Sketch 03]]
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_04.jpg|alt=UI Sketch 04]]
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_05.jpg|alt=UI Sketch 05]]
