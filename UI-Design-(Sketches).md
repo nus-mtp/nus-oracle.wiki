@@ -1,5 +1,3 @@
-# UI Design
-
 ## Login and Initial Setup UI
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_03.jpg|alt=UI Sketch 03]]
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/UI%20sketch_V_Page_04.jpg|alt=UI Sketch 04]]
