@@ -92,31 +92,41 @@
 # Week 4 (30 Jan - 3 Feb)
 ## Adrian Chan Ee Ray
 * [Special: Sick and on MC for 30 Jan, Monday meeting]     
+* Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 and priortized them.      
+* Confirmed and refined abuser stories and put them on GitHub Wiki        
 * Sought user interviewees for survey      
 
 ## Antonius Satrio Triatmoko
-* Refined E-R diagram    
+* Confirmed and Refined E-R diagram and put them on GitHub Wiki    
 * Added database design schema based on needs from functional requirements     
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure     
+* Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 and priortized them.      
+* Debugged Meteor installation for team     
 
 ## Brandon Swee Yee
 * Added functional/non-functional requirements      
 * Added basic Meteor project and first "Hello World!" deployment on Heroku     
+* Added Travis continuous integration into GitHub repo     
+* Debugged Meteor installation for team     
+* Prepared google slides that explained how to set up Meteor dependencies and Heroku for the team          
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure  
-* Completed first draft of Architecture and Component diagrams   
+* Designed, confirmed and refined Architecture and Component diagrams and put them on GitHub Wiki     
 
 ## Natasha Koh Sze Sze
 * Added functional/non-functional requirements    
-* Refined functional/non-functional requirements and edited the GitHub Wiki     
-* Added everyone's entry in the GitHub work log     
+* Confirmed and Refined functional/non-functional requirements and edited the GitHub Wiki     
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure      
+* Confirmed and refined Architecture and Component diagrams      
+* Added everyone's entry in the GitHub work log     
 
 ## See Wenhan
 * Added functional/non-functional requirements     
 * Refined functional/non-functional requirements and edited the GitHub Wiki     
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure     
+* Reviewed all Meteor + ReactJS Tutorials given in Week 2 in preparation for Week 5 Code Sprint for UI      
+* Designed, confirmed and refined UI design sketches and put them on GitHub Wiki       
 
-# Week 5 (6 Feb - 10 Feb)
+# Week 5 (6 Feb - 10 Feb) CODE SPRINT 1
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
