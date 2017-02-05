@@ -92,7 +92,8 @@
 # Week 4 (30 Jan - 3 Feb)
 ## Adrian Chan Ee Ray
 * [Special: Sick and on MC for 30 Jan, Monday meeting]     
-* Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 and priortized them.      
+* Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 
+* Priortized functional requirements and broke them down into smaller tasks on GitHub.      
 * Confirmed and refined abuser stories and put them on GitHub Wiki        
 * Sought user interviewees for survey      
 
@@ -101,6 +102,7 @@
 * Added database design schema based on needs from functional requirements     
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure     
 * Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 and priortized them.      
+* Priortized functional requirements and broke them down into smaller tasks on GitHub.      
 * Debugged Meteor installation for team     
 
 ## Brandon Swee Yee
@@ -118,6 +120,8 @@
 * Designed graduation requirements/prerequisites/preclusions implementation and data structure      
 * Confirmed and refined Architecture and Component diagrams      
 * Added everyone's entry in the GitHub work log     
+* Prepared google slides that explained GitHub Branching and ReactJS naming caveats
+* Added sample ReactJS component code and set up stylesheets for UI components on GitHub
 
 ## See Wenhan
 * Added functional/non-functional requirements     
