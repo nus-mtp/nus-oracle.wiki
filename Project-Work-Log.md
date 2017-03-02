@@ -136,6 +136,61 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
+* Closed issue 12
+* Closed issue 13
+* Closed issue 14
+* Closed issue 15
+ 
+## Natasha Koh Sze Sze
+
+## See Wenhan
+
+# Week 6 (13 Feb - 17 Feb) CODE SPRINT 2
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+* Closed issue 57
+* Closed issue 60
+* Closed issue 61
+* Closed issue 62
+* Closed issue 63
+* Closed issue 68
+
+## Natasha Koh Sze Sze
+
+# Week 6.5 (20 Feb - 24 Feb) CODE SPRINT 3
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+* Closed issue 87
+* Closed issue 88
+* Closed issue 90
+* Closed issue 86
+* Closed issue 63
+* Closed issue 59
+* Closed issue 108
+* Closed issue 116
+* Closed issue 101
+* Closed issue 10
+* Closed issue 6
+
+## Natasha Koh Sze Sze
+
+## See Wenhan
+
+# Week 7 (27 Feb - 5 Mar) CODE SPRINT 4
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+* Closed issue 97
+* Closed issue 91
+* Closed issue 134
 
 ## Natasha Koh Sze Sze
 
