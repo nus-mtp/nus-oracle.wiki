@@ -142,8 +142,11 @@
 * Closed issue 15
  
 ## Natasha Koh Sze Sze
+* [Set up required React classes] Closed issue 38
+* [Static version of Study Plan dashboard] Closed issues 2, 39, 41
+* [Simple CRUD with fixtures] Closed issue 16
 
-## See Wenhan
+##  See Wenhan
 
 # Week 6 (13 Feb - 17 Feb) CODE SPRINT 2
 ## Adrian Chan Ee Ray
@@ -159,8 +162,13 @@
 * Closed issue 68
 
 ## Natasha Koh Sze Sze
+* [CRUD Modules] Closed issues 94
+* [CRUD Academic Row] Close issues 95, 98
+* [Search Bar for adding modules] Closed issue 92, 99
 
-# Week 6.5 (20 Feb - 24 Feb) CODE SPRINT 3
+## See Wenhan
+
+# Week 6.5 (20 Feb - 24 Feb) CODE SPRINT 3 [RECESS WEEK]
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
@@ -179,6 +187,10 @@
 * Closed issue 6
 
 ## Natasha Koh Sze Sze
+* [Fixed bug to search bar] Closed issue 100, 130
+* [CRUD Academic Row] Close issues 126, 134 (bugfix)
+* [CRUD Study Plan] Close issues 127, 128, 131, 132 (bugfix) , 148
+* [Set up User Account Setup flow from login onwards] Close issues 117, 118 
 
 ## See Wenhan
 
@@ -193,5 +205,25 @@
 * Closed issue 134
 
 ## Natasha Koh Sze Sze
+* [CRUD Study Plan - dropdown > edit study plan name] Closed issues 163, 164, 167, 168
+* [Major refactor of Study Plan React component] Closed issues 165, 166
+* [ADDED Login, Sign Up and Forget Password components] Closed issues 172, 173, 174, 175, 176
+
+## See Wenhan
+
+# Week 7 (6 Mar - 10 Mar) CODE SPRINT 5
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+* Closed issue 97
+* Closed issue 91
+* Closed issue 134
+
+## Natasha Koh Sze Sze
+* [REVAMP Module search bar to handle >5000 async queries] Closed issues 185
+* [Bugfix for study plan dropdown] Closed issues 183, 188
+* [Enhancement - warn users when they are about to delete study plan] Closed issues 104, 184
 
 ## See Wenhan
