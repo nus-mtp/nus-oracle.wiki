@@ -211,7 +211,7 @@
 
 ## See Wenhan
 
-# Week 7 (6 Mar - 10 Mar) CODE SPRINT 5
+# Week 8 (6 Mar - 10 Mar) CODE SPRINT 5
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
