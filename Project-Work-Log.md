@@ -121,7 +121,7 @@
 * Confirmed and refined Architecture and Component diagrams      
 * Added everyone's entry in the GitHub work log     
 * Prepared google slides that explained GitHub Branching and ReactJS naming caveats
-* Added sample ReactJS component code and set up stylesheets for UI components on GitHub
+* Added sample ReactJS component code and set up stylesheets for UI components on GitHub referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/05f6e6a381452bd184d093a4a2e8ba26662b6e57)
 
 ## See Wenhan
 * Added functional/non-functional requirements     
@@ -142,9 +142,9 @@
 * Closed issue 15
  
 ## Natasha Koh Sze Sze
-* [Set up required React classes] Closed issue 38
-* [Static version of Study Plan dashboard] Closed issues 2, 39, 41
-* [Simple CRUD with fixtures] Closed issue 16
+* [Set up required React classes] Closed issue 38, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
+* [Static version of Study Plan dashboard] Closed issues 2, 39, 41, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
+* [Simple CRUD with fixtures] Closed issue 16, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
 
 ##  See Wenhan
 
@@ -162,9 +162,9 @@
 * Closed issue 68
 
 ## Natasha Koh Sze Sze
-* [CRUD Modules] Closed issues 94
-* [CRUD Academic Row] Close issues 95, 98
-* [Search Bar for adding modules] Closed issue 92, 99
+* [CRUD Modules] Closed issues 94, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
+* [CRUD Academic Row] Close issues 95, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f)
+* [Search Bar for adding modules] Closed issue 92, 98, 99, referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da) and [commit-98/99](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29)
 
 ## See Wenhan
 
@@ -187,10 +187,10 @@
 * Closed issue 6
 
 ## Natasha Koh Sze Sze
-* [Fixed bug to search bar] Closed issue 100, 130
-* [CRUD Academic Row] Close issues 126, 134 (bugfix)
-* [CRUD Study Plan] Close issues 127, 128, 131, 132 (bugfix) , 148
-* [Set up User Account Setup flow from login onwards] Close issues 117, 118 
+* [Fixed bug to search bar] Closed issues 100, 130, referenced by [commit-100](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b) and [commit-130](https://github.com/nus-mtp/nus-oracle/commit/2eb31c6f210c157b3357c96dbbd14721de0db7b9)
+* [CRUD Academic Row] Close issues 126, 134 (bugfix), referenced by [commit-126](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f) and [commit-134](https://github.com/nus-mtp/nus-oracle/commit/6efc9a465189cf301ba673d19d149d62f600739f)
+* [CRUD Study Plan] Close issues 127, 128, 131, 132 (bugfix) , 148, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/bf4d7927172ddf67f1387320656c341367aff73f) 
+* [Set up User Account Setup flow from login onwards] Close issues 117, 118, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a)
 
 ## See Wenhan
 
@@ -205,9 +205,9 @@
 * Closed issue 134
 
 ## Natasha Koh Sze Sze
-* [CRUD Study Plan - dropdown > edit study plan name] Closed issues 163, 164, 167, 168
-* [Major refactor of Study Plan React component] Closed issues 165, 166
-* [ADDED Login, Sign Up and Forget Password components] Closed issues 172, 173, 174, 175, 176
+* [CRUD Study Plan - dropdown > edit study plan name] Closed issues 163, 164, 167, 168, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/b20686c3baf25d89999d88276776f678e2d8b625)
+* [Major refactor of Study Plan React component] Closed issues 165, 166, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/55115022bdc5b521a01bafea63b9ff3a86784b10)
+* [ADDED Login, Sign Up and Forget Password components] Closed issues 172, 173, 174, 175, 176, referenced by [commit-173 ](https://github.com/nus-mtp/nus-oracle/commit/6839b652295a8f326a39d32e3b81297d1342dd89), [commit-173](https://github.com/nus-mtp/nus-oracle/commit/ec1df4476592542a15ef079774e526961ed4e4ab), [commit-174](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a), [commit-175](https://github.com/nus-mtp/nus-oracle/commit/5e518faaa6f3059572c3021c01e37247f426b738)
 
 ## See Wenhan
 
@@ -222,8 +222,8 @@
 * Closed issue 134
 
 ## Natasha Koh Sze Sze
-* [REVAMP Module search bar to handle >5000 async queries] Closed issues 185
-* [Bugfix for study plan dropdown] Closed issues 183, 188
-* [Enhancement - warn users when they are about to delete study plan] Closed issues 104, 184
+* [REVAMP Module search bar to handle >5000 async queries] Closed issue 185, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/26a6f3ba247ea3a2a9e10775646df2b0e9083d35)
+* [Bugfix for study plan dropdown] Closed issues 183, 188, referenced by [commit-183](https://github.com/nus-mtp/nus-oracle/commit/0c4b74287aeeb34f34f0c6f96457a8e487421a12), [commit-188](https://github.com/nus-mtp/nus-oracle/commit/a390dca6e547f97748d317ecac86bbd1746cb060)
+* [Enhancement - warn users when they are about to delete study plan] Closed issues 104, 184 referenced by [commit-104](https://github.com/nus-mtp/nus-oracle/commit/4d1a6b9dd3b598d92fb8b00d98e3c2f2ff05fe43), [commit-184](https://github.com/nus-mtp/nus-oracle/commit/0aed3dede131bcc88078add3fb36679ef90a8d4e)
 
 ## See Wenhan
