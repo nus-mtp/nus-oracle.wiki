@@ -136,10 +136,10 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
-* Closed issue 12
-* Closed issue 13
-* Closed issue 14
-* Closed issue 15
+* [Specify when they plan to take the module] Closed issue 12, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Add module (of any name) to study plan] Closed issue 13, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Delete module (of any name) from study plan] Closed issue 14, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Edit module from study plan] Closed issue 15, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
  
 ## Natasha Koh Sze Sze
 * [Set up required React classes] Closed issue 38, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
@@ -154,12 +154,8 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
-* Closed issue 57
-* Closed issue 60
-* Closed issue 61
-* Closed issue 62
-* Closed issue 63
-* Closed issue 68
+* Closed issue 60, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/5d7a953175ed454ba7b49d76614d1c07b3737003)
+* Closed issue 61, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
 
 ## Natasha Koh Sze Sze
 * [CRUD Modules] Closed issues 94, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
@@ -174,17 +170,14 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
-* Closed issue 87
-* Closed issue 88
-* Closed issue 90
-* Closed issue 86
-* Closed issue 63
-* Closed issue 59
-* Closed issue 108
-* Closed issue 116
-* Closed issue 101
-* Closed issue 10
-* Closed issue 6
+* Closed issue 59, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/41b9eafcc24645ae91d702832eb53072532579ee)
+* Closed issue 63, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/323f8c99bd807757034ff35e09e37f4c60af09bf)
+* Closed issue 86, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/91bb8ef2e455110a19ec1cc4659967e6b7c50849)
+* Closed issue 87, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/ee6300065600fa1c048e2af3cde4b3a354aa209f)
+* Closed issue 88, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/536cbf3939abdb37be7c770b1717a176960e8409)
+* Closed issue 90, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/962aa4387d25cbb772156f9be6d1119b206d940f)
+* Closed issue 101, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1a08048b59f9d499c7e1d57b343e64ff874d54cd)
+* Closed issue 116, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1a1e2e4b8696e2144a4fa1c8099b146ff388a1dc)
 
 ## Natasha Koh Sze Sze
 * [Fixed bug to search bar] Closed issues 100, 130, referenced by [commit-100](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b) and [commit-130](https://github.com/nus-mtp/nus-oracle/commit/2eb31c6f210c157b3357c96dbbd14721de0db7b9)
@@ -200,9 +193,9 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
-* Closed issue 97
-* Closed issue 91
-* Closed issue 134
+* Closed issue 97, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/01c28115d2b1bb9133239848344d78c43af834f5)
+* Closed issue 91, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/fafb7155f00e0d4d12658a976296f436f424994a)
+* Closed issue 134, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
 
 ## Natasha Koh Sze Sze
 * [CRUD Study Plan - dropdown > edit study plan name] Closed issues 163, 164, 167, 168, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/b20686c3baf25d89999d88276776f678e2d8b625)
@@ -217,9 +210,9 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
-* Closed issue 97
-* Closed issue 91
-* Closed issue 134
+* Closed issue 154, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
+* Closed issue 161, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/6397ac4cf20fc573b8406d6d320a643f543951a8)
+* Closed issue 169, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9ef5cb48e054ca96ba605fabd7660d8c8a4224bf)
 
 ## Natasha Koh Sze Sze
 * [REVAMP Module search bar to handle >5000 async queries] Closed issue 185, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/26a6f3ba247ea3a2a9e10775646df2b0e9083d35)
