@@ -217,6 +217,21 @@
 ## Natasha Koh Sze Sze
 * [REVAMP Module search bar to handle >5000 async queries] Closed issue 185, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/26a6f3ba247ea3a2a9e10775646df2b0e9083d35)
 * [Bugfix for study plan dropdown] Closed issues 183, 188, referenced by [commit-183](https://github.com/nus-mtp/nus-oracle/commit/0c4b74287aeeb34f34f0c6f96457a8e487421a12), [commit-188](https://github.com/nus-mtp/nus-oracle/commit/a390dca6e547f97748d317ecac86bbd1746cb060)
-* [Enhancement - warn users when they are about to delete study plan] Closed issues 104, 184 referenced by [commit-104](https://github.com/nus-mtp/nus-oracle/commit/4d1a6b9dd3b598d92fb8b00d98e3c2f2ff05fe43), [commit-184](https://github.com/nus-mtp/nus-oracle/commit/0aed3dede131bcc88078add3fb36679ef90a8d4e)
+* [Enhancement - warn users when they are about to delete study plan] Closed issues 104, 184 referenced by[commit-184](https://github.com/nus-mtp/nus-oracle/commit/0aed3dede131bcc88078add3fb36679ef90a8d4e)
+* [Various UI tweaks enough for user testing] Closed issues 104, 212, 213, 214 referenced by [commit-104](https://github.com/nus-mtp/nus-oracle/commit/4d1a6b9dd3b598d92fb8b00d98e3c2f2ff05fe43), [commit-212](https://github.com/nus-mtp/nus-oracle/commit/112c087fb14d50d722397503c0ad5b7e3e0f8a9c), [commit-213](https://github.com/nus-mtp/nus-oracle/commit/b0c6d04986dc79ed55f96b9f086ddd0aa8909b27), [commit-214](https://github.com/nus-mtp/nus-oracle/commit/5709732d92a48c68cac0d4baa700da4bf64091cf)
+* [Made add/delete acad year buttons not so conspicuous] Closed issues 218, 219, referenced by [commit-218](https://github.com/nus-mtp/nus-oracle/commit/687b983cb7e94b2d7c431729072e947c1d3cb85e), [commit-219](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae)
+
+## See Wenhan
+
+# Week 9 (13 Mar - 17 Mar) CODE SPRINT 6
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+
+## Natasha Koh Sze Sze
+* [Added search logic and UI style for both module code and name] Closed issues 103, 203, referenced by [commit-103](https://github.com/nus-mtp/nus-oracle/commit/250e41697e5db18a945e07e6ede4e41768e7146f), [commit-203](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae)
+* [Added simple search logic unit test] Closed issue 204, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/26b4bc54c9eba4968f48af336248556733cb8434)
 
 ## See Wenhan
