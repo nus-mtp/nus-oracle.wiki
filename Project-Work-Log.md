@@ -142,9 +142,9 @@
 * [Edit module from study plan] Closed issue 15, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
  
 ## Natasha Koh Sze Sze
-* [Set up required React classes] Closed issue 38, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
-* [Static version of Study Plan dashboard] Closed issues 2, 39, 41, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
-* [Simple CRUD with fixtures] Closed issue 16, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
+* [Set up required React classes] Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
+* [Static version of Study Plan dashboard] Closed issues [2](https://github.com/nus-mtp/nus-oracle/issues/2), [39](https://github.com/nus-mtp/nus-oracle/issues/39), [41](https://github.com/nus-mtp/nus-oracle/issues/41), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
+* [Simple CRUD with fixtures] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
 
 ##  See Wenhan
 
