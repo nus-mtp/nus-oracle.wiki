@@ -134,6 +134,8 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+*[Prepare NUS Module Database and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
+*[Prepare Student Profile database and basic method] Closed issue 10, referenced by this [commit]
 
 ## Brandon Swee Yee
 * [Specify when they plan to take the module] Closed issue 12, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
@@ -152,6 +154,8 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+*[Set Up server side DB and populate it with sample module data] closed issue 67, referenced by commit [a12c640](https://github.com/nus-mtp/nus-oracle/commit/a12c6404413665947829109f3cde9ad2603c924f)
+*Script to connect to the MLAB database is not reflected in the script and as of week 9 is done from local machine 
 
 ## Brandon Swee Yee
 * Closed issue 60, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/5d7a953175ed454ba7b49d76614d1c07b3737003)
