@@ -134,8 +134,8 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
-* [Prepare NUS Module Database and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
-* [Prepare Student Profile database and basic method] Closed issue 10, referenced by this [commit]
+* [Prepare NUS Module Collection and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
+* [Prepare Student Profile database Collection and basic method] Closed issue 10, referenced by this [commit]
 
 ## Brandon Swee Yee
 * [Specify when they plan to take the module] Closed issue 12, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
@@ -172,6 +172,11 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+* [Set Up Academic Cohort Collection and its Schema] closed issue 111, referenced by commit [09f9a93](https://github.com/nus-mtp/nus-oracle/commit/09f9a93871da80c12f6464202f6c2f63b761245d)
+* [Set up Module Fulfilment Collection for mapping of module for Graduation Reqirement] closed issue 149, referenced by commit[78870bf](https://github.com/nus-mtp/nus-oracle/commit/78870bf10a47720dcd1c32895d347b6ec5760018)
+* [Set Up Graduation Requirement Collection and its Schema] referenced by commit[8450690](https://github.com/nus-mtp/nus-oracle/commit/8450690d1a32d7d982113fb3e742c713587da487)
+* [Set up Focus Area Collection and its Schema] referenced by commit[5167ad4](https://github.com/nus-mtp/nus-oracle/commit/5167ad41ec60b30ef55780c13bb462a7f0713fde)
+* [Set up Previous Education Collection and its Schema] referenced by commit[656fc0c](https://github.com/nus-mtp/nus-oracle/commit/656fc0ce107bef42e13af05de9804d9d8d7797e5)
 
 ## Brandon Swee Yee
 * Closed issue 59, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/41b9eafcc24645ae91d702832eb53072532579ee)
@@ -195,6 +200,7 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+* Mainly add methods and update schemas for some db collections as reflected in this commit: [730a4a7](https://github.com/nus-mtp/nus-oracle/commit/730a4a742c61317909b9f3639f1cf1347bf8be35),[fd17514](https://github.com/nus-mtp/nus-oracle/commit/fd175141848d6de0f3937ab15f9dc80583d49d45)
 
 ## Brandon Swee Yee
 * Closed issue 97, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/01c28115d2b1bb9133239848344d78c43af834f5)
@@ -212,6 +218,8 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+* Import Module information parsed and checked by Adrian from NUSMOD to the server side via mongoimport
+* Started Compiling information from NUS SOC website for specific academic cohort's graduation requirement and focus areas
 
 ## Brandon Swee Yee
 * Closed issue 154, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
@@ -231,6 +239,9 @@
 ## Adrian Chan Ee Ray
 
 ## Antonius Satrio Triatmoko
+* Finished compiling information for 4 separate academic cohort graduation requirement and focus area in json Files, currently not available in the master. 
+* [ Added parser to check information and its format adherence to schema ]
+* Set up new Mongo DB for natasha's branch to allow her to do quick test to solve latency issue for module search. 
 
 ## Brandon Swee Yee
 
