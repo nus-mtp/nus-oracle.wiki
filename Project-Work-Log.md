@@ -22,9 +22,10 @@
 
 # Week 2 (16 Jan - 20 Jan):
 ## Adrian Chan Ee Ray
-* Discussed about functional/non-functional requirements
+* Added functional/non-functional requirements
 * Prepared questions to ask Prof for first meeting
 * Designed user survey questions
+* Set up survey structure for interview
 * Sought user interviewees for survey
 
 ## Antonius Satrio Triatmoko
