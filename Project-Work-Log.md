@@ -143,10 +143,12 @@
 * [Prepare Student Profile database Collection and basic method] Closed issue 10, referenced by this [commit]
 
 ## Brandon Swee Yee
-* [Specify when they plan to take the module] Closed issue 12, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
-* [Add module (of any name) to study plan] Closed issue 13, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
-* [Delete module (of any name) from study plan] Closed issue 14, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
-* [Edit module from study plan] Closed issue 15, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Specify when they plan to take the module] Closed issue [12], referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Add module (of any name) to study plan] Closed issue [13], referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Delete module (of any name) from study plan] Closed issue [14], referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Edit module from study plan] Closed issue [15], referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
+* [Allow users to modify focus area of a planner] Closed issue 60, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/5d7a953175ed454ba7b49d76614d1c07b3737003)
+* [Allow users to modify planner name] Closed issue 61, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
  
 ## Natasha Koh Sze Sze
 * [Set up required React classes] Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
@@ -169,8 +171,9 @@
 * Script to connect to the MLAB database is not reflected in the script and as of week 9 is done from local machine 
 
 ## Brandon Swee Yee
-* Closed issue 60, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/5d7a953175ed454ba7b49d76614d1c07b3737003)
-* Closed issue 61, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
+* [Implement simple regex searching with moduleCode] Closed issue 63, referenced by commits [ADD simple search by module code by regex] (https://github.com/nus-mtp/nus-oracle/commit/323f8c99bd807757034ff35e09e37f4c60af09bf), [ADD test cases for searching] (https://github.com/nus-mtp/nus-oracle/commit/61c8781ee3117fcdb68911dd205b3af8a4570f5f)
+* [Constrain Planner JavaScript object to a simple schema] Closed issue 59, referenced by this commit [ADD schema for planner] (https://github.com/nus-mtp/nus-oracle/commit/41b9eafcc24645ae91d702832eb53072532579ee)
+* Integrated UI with logic functionality, referenced by this commits [CHANGE where AcadYrSection is defined into TabbedContainers] (https://github.com/nus-mtp/nus-oracle/commit/21154d9e236da3c83513b5d94c90713ba7848a60), [ADD pass plannerID information into AcadYrRow from AcadYrSection] ( https://github.com/nus-mtp/nus-oracle/commit/87358a7ac772751479292ae8388b0dc550107a32), [ADD into AcadYrRow the modules of every semester] (https://github.com/nus-mtp/nus-oracle/commit/1fec069fffe98050d15ce26b8c688d0d805b2924), [ADD acadYrRow now shows only modules which are available in the student's planner](https://github.com/nus-mtp/nus-oracle/commit/2a1d9b7684d13a82603b4d0c99adda7b85f687de)
 
 ## Natasha Koh Sze Sze
 * [Add module functionality with autosuggest typeahead search bar] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) where I edited the stylings for adding a module, referenced by commits [added functioning module search bar](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f), [created event handler for adding](https://github.com/nus-mtp/nus-oracle/commit/f676fa577295d2066716feda009937a3919ac523), [added stylings and event handlers for highlighting a selected dropdown option](https://github.com/nus-mtp/nus-oracle/commit/390cd9b7e0818e54aa3911052ccb01d99a046c4e), [stylings for every dropdown option in search bar](https://github.com/nus-mtp/nus-oracle/commit/5bb8cb193ff38c397cc1b122033d6041dd4899d5)
@@ -196,14 +199,14 @@
 * [Set up Previous Education Collection and its Schema] referenced by commit[656fc0c](https://github.com/nus-mtp/nus-oracle/commit/656fc0ce107bef42e13af05de9804d9d8d7797e5)
 
 ## Brandon Swee Yee
-* Closed issue 59, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/41b9eafcc24645ae91d702832eb53072532579ee)
-* Closed issue 63, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/323f8c99bd807757034ff35e09e37f4c60af09bf)
-* Closed issue 86, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/91bb8ef2e455110a19ec1cc4659967e6b7c50849)
-* Closed issue 87, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/ee6300065600fa1c048e2af3cde4b3a354aa209f)
-* Closed issue 88, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/536cbf3939abdb37be7c770b1717a176960e8409)
-* Closed issue 90, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/962aa4387d25cbb772156f9be6d1119b206d940f)
-* Closed issue 101, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1a08048b59f9d499c7e1d57b343e64ff874d54cd)
-* Closed issue 116, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1a1e2e4b8696e2144a4fa1c8099b146ff388a1dc)
+* [Make SemModuleCard reactive] Closed issue 86, referenced by this commits [ADD reactive component for SemModulesCard](https://github.com/nus-mtp/nus-oracle/commit/91bb8ef2e455110a19ec1cc4659967e6b7c50849)
+* [Integrate searching with database] Closed issue 87, referenced by this commit [CHANGE searcher to return results from searched database](https://github.com/nus-mtp/nus-oracle/commit/ee6300065600fa1c048e2af3cde4b3a354aa209f)
+* [Make tests cases to run on fixtures] Closed issue 88, referenced by this commit [FIX populateModuleFixture to insert module objects correctly] (https://github.com/nus-mtp/nus-oracle/commit/536cbf3939abdb37be7c770b1717a176960e8409)
+* [Make AcadYrSection reactive] Closed issue 90, referenced by this commit [ADD reactive tab switching for AcadYrSection] (https://github.com/nus-mtp/nus-oracle/commit/962aa4387d25cbb772156f9be6d1119b206d940f)
+* [Make sure only legitimate modules can be added into planner] Closed issue 101, referenced by this [ADD check for module existence during insertion](https://github.com/nus-mtp/nus-oracle/commit/1a08048b59f9d499c7e1d57b343e64ff874d54cd)
+* [Fix local client tests for client side] Closed issue 116, referenced by this [CHANGE console test driver from phantomjs to selenium chromeDriver](https://github.com/nus-mtp/nus-oracle/commit/1a1e2e4b8696e2144a4fa1c8099b146ff388a1dc)
+* Partial completion of meteor methods implementation referenced by this commits [ADD meteor methods for module methods] (https://github.com/nus-mtp/nus-oracle/commit/dc019aef886bd3b5d297e3f8f863954cb068a061), [ADD test cases for meteor-methods in crud-controller/semester] (https://github.com/nus-mtp/nus-oracle/commit/2222ac94e64ee40325973ec4bf9ee9e988666220), [ADD meteor methods without test cases] (https://github.com/nus-mtp/nus-oracle/commit/2b19c22a9b64a42b9c437a8ea35a93cdb650fb6a)
+* Refactored code, referenced by this commits [REFACTOR planner test and semester test and module test into different test files] (https://github.com/nus-mtp/nus-oracle/commit/f0edb4fcc7d21c0c638de11a49834c24080ba4d4), [REFACTOR module test cases to include pre-inserted data] (https://github.com/nus-mtp/nus-oracle/commit/a4aeb08efa794dc8bbd08c24e13c4ecb819a4c0e), [REFACTOR out semester crud from planner crud and created new module crud] (https://github.com/nus-mtp/nus-oracle/commit/b5d9d2ce96d33287a73a2a0473f535ef2a2a9be6), [REFACTOR all unused accounts files in project and moved accounts files to api folder] (https://github.com/nus-mtp/nus-oracle/commit/4f10d5d68ddc45d93babfe585ae53024a99a8d6c), [REFACTOR planner, methods and module by adding more descriptive comments] (https://github.com/nus-mtp/nus-oracle/commit/a28ff13c52011a3e953c09d576c87aa661b9ea63)
 
 ## Natasha Koh Sze Sze
 * [Fixed bug on Search Bar where options aren't highlighted when user hovers] Closed issues [100](https://github.com/nus-mtp/nus-oracle/issues/100), [130](https://github.com/nus-mtp/nus-oracle/issues/130), referenced by [commit-100](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b) and [commit-130](https://github.com/nus-mtp/nus-oracle/commit/2eb31c6f210c157b3357c96dbbd14721de0db7b9)
@@ -224,9 +227,11 @@
 * Mainly add methods and update schemas for some db collections as reflected in this commit: [730a4a7](https://github.com/nus-mtp/nus-oracle/commit/730a4a742c61317909b9f3639f1cf1347bf8be35),[fd17514](https://github.com/nus-mtp/nus-oracle/commit/fd175141848d6de0f3937ab15f9dc80583d49d45)
 
 ## Brandon Swee Yee
-* Closed issue 97, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/01c28115d2b1bb9133239848344d78c43af834f5)
-* Closed issue 91, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/fafb7155f00e0d4d12658a976296f436f424994a)
-* Closed issue 134, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
+* [Swap user id to be called from accounts once it has been integrated] Closed issue 97, referenced by this commit [REMOVE studentID as an input parameter when getting plannerIDs](https://github.com/nus-mtp/nus-oracle/commit/01c28115d2b1bb9133239848344d78c43af834f5)
+* [Ensure modules can still be displayed without autopublish] Closed issue 91, referenced by this commit [ADD ability for only 1 student to log in](https://github.com/nus-mtp/nus-oracle/commit/fafb7155f00e0d4d12658a976296f436f424994a)
+* [[BUG] Make the initial Acad Year the user's Acad cohort or it'll render NaN] Closed issue 134, referenced by this commit [FIX academic year displaying wrongly in planner](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
+* Integrated Accounts with Student Dashboard, referenced by this commits [ADD user now enters setup page after registering for account] (https://github.com/nus-mtp/nus-oracle/commit/e533b875adf364e064e9a0cf8987a95a2bc115ff), [ADD student document added when sign in completes] (https://github.com/nus-mtp/nus-oracle/commit/6dfee211ebb61133d16f95c5f4f73f4d434b4886), [ADD integration from create accounts to planner!] (https://github.com/nus-mtp/nus-oracle/commit/31c8a18372e1e4c74a12053f6f9e7e3f471c69d7)
+* Basic setup for Grad Checker logic, referenced by this commits [ADD initial skeleton of grad-checker logic] (https://github.com/nus-mtp/nus-oracle/commit/44c7bafdeec4e57322707cabc8f798a4922f3447), [ADD fixtures for module requirement] (https://github.com/nus-mtp/nus-oracle/commit/a6a04414973c122e7a747a5a0aeb624fe87bdbfd), [ADD gradRequirementFixtures] (https://github.com/nus-mtp/nus-oracle/commit/9ef5cb48e054ca96ba605fabd7660d8c8a4224bf), [ADD fixtures for focus area] (https://github.com/nus-mtp/nus-oracle/commit/418537c412d5977b07c42c4642c19e95f4a0e205), [ADD fixtures for modulefulfilment] (https://github.com/nus-mtp/nus-oracle/commit/925076612748cd54299ee12221762e6a163fb4e8), [ADD test case for getGradRequirementModules] (https://github.com/nus-mtp/nus-oracle/commit/40ecb52e69bac17f33e30e93f0ae1f79946189a7) 
 
 ## Natasha Koh Sze Sze
 #### Work done for the UI for Account Setup pages (Login, Signup, Forget Password) can be found in pull request [180](https://github.com/nus-mtp/nus-oracle/pull/180). The logic integration for User Accounts Login, Signup, and Forget Password was done by Adrian Chan, and I was only in-charge of the UI. Here's a breakdown summary of my contributons from pull request 180:
@@ -254,9 +259,10 @@
 * Started Compiling information from NUS SOC website for specific academic cohort's graduation requirement and focus areas
 
 ## Brandon Swee Yee
-* Closed issue 154, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
-* Closed issue 161, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/6397ac4cf20fc573b8406d6d320a643f543951a8)
-* Closed issue 169, referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9ef5cb48e054ca96ba605fabd7660d8c8a4224bf)
+* [Academic year indication on planner is always 1 more than indicated] Closed issue 154, referenced by commit [FIX academic year displaying wrongly in planner](https://github.com/nus-mtp/nus-oracle/commit/253219fc246d7dc3a4c09373b7e046964afe340f)
+* [Remove studentID parameter from exempted and waived module method calls ] Closed issue 161, referenced by commit [FIX issue with adding exempted and waived modules](https://github.com/nus-mtp/nus-oracle/commit/6397ac4cf20fc573b8406d6d320a643f543951a8)
+* [Create fixtures for populating graduation requirement Collection] Closed issue 169, referenced by commit [ADD gradRequirementFixtures](https://github.com/nus-mtp/nus-oracle/commit/9ef5cb48e054ca96ba605fabd7660d8c8a4224bf)
+* Continued to setup grad checker logic as reference by this commit [ADD find foundation modules that meet graduation requirement] (https://github.com/nus-mtp/nus-oracle/commit/1441c15b4bcd596316ea64fa69d71b655858732b), [ADD test cases for foundation modules test] (https://github.com/nus-mtp/nus-oracle/commit/04cf391a16bf5119bc00ce90159ab81c4d4c5206), [ADD methods and test cases for findITProfessionalism in grad checker] (https://github.com/nus-mtp/nus-oracle/commit/fcbc78655d5070ee01eb1be800cb53ff5a8e52ed), [ADD findMathSciRequirementModules without test cases] (https://github.com/nus-mtp/nus-oracle/commit/012ff2025c3b7ae3d87bd2f28d19c38fe157648e), [ADD team project findTeamProjectRequirement method] (https://github.com/nus-mtp/nus-oracle/commit/58a936d9437e6e7e6e93764039b73ad382c5a23d), [ADD findGradRequirements for math and science] (https://github.com/nus-mtp/nus-oracle/commit/9da506e631305e3f0b73e6ad77fc4d634490525e), [ADD academic year 16/17 gradcheckerController] (https://github.com/nus-mtp/nus-oracle/commit/5d0c835ca58a5be31fd5595be59d1ffbc990460c)
 
 ## Natasha Koh Sze Sze
 * [REVAMP Module search bar to handle >5000 async queries] Closed issue [185](https://github.com/nus-mtp/nus-oracle/issues/185), referenced by a few commits: [static UI component](https://github.com/nus-mtp/nus-oracle/pull/189/commits/48a152a9e223f6d7e28da6fa4d9b902a1b236482), [added CSS styles from library](https://github.com/nus-mtp/nus-oracle/pull/189/commits/31e149366e3771aa8d17f353ef261329b4beb52c), [improvement of clickability on search bar](https://github.com/nus-mtp/nus-oracle/pull/189/commits/e3cda870583fb438adf9036685d011bd7a7858e8), [loaded >7000 modules real data](https://github.com/nus-mtp/nus-oracle/pull/189/commits/2eb31c6f210c157b3357c96dbbd14721de0db7b9). You may also view the full code at imports/ui/components/study_plan/SemModulesCard.jsx of the master branch.
