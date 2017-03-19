@@ -288,7 +288,11 @@
 * Set up new Mongo DB for natasha's branch to allow her to do quick test to solve latency issue for module search. 
 
 ## Brandon Swee Yee
+* [Create methods for AY-1617 computer science grad checker] Closed issue 170, referenced by commit
+* [Modify the format of graduation checker to fit UI] Closed issue 238, referenced by commit
+* [Create handler for UI to retrieve fixed graduation requirements] Closed issue 157, referenced by commit
 * Continued to add logic for AY16/17 graduation checker, as referenced by commits [ADD findIndustrialExperience and findULR requirements](https://github.com/nus-mtp/nus-oracle/commit/f10cad316c08a18d8ccdecf1622322f2fcc7af8a), [ADD fixtures for academic cohort](https://github.com/nus-mtp/nus-oracle/commit/3211a362981dcd4a40b324e5ad29faf0a72a9c4a)
+* Added special semester functionality, referenced by commit [ADD Special Sem](https://github.com/nus-mtp/nus-oracle/commit/3b1924d2512acc59d64f841d56ea77a0d98af177)
 
 ## Natasha Koh Sze Sze
 * [Special: Family bereavement, hence less work completed for this week's milestone]
