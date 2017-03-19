@@ -136,7 +136,7 @@
 # Week 5 (6 Feb - 10 Feb) CODE SPRINT 1
 ## Adrian Chan Ee Ray
 * Remanaged Team's initial issues to specific milestones
-* [Set up basic component, Student is able to register a valid account and log into the website, Sign out from NUS Oracle] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7), [17](https://github.com/nus-mtp/nus-oracle/issues/17), [24](https://github.com/nus-mtp/nus-oracle/issues/24), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/488d3a53861c89dec552bdf76efcdb2dc126bdb5)
+* [Set up basic component, Student is able to register a valid account and log into the website] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7), [17](https://github.com/nus-mtp/nus-oracle/issues/17), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/488d3a53861c89dec552bdf76efcdb2dc126bdb5)
 
 ## Antonius Satrio Triatmoko
 * [Prepare NUS Module Collection and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
@@ -157,6 +157,12 @@
 
 # Week 6 (13 Feb - 17 Feb) CODE SPRINT 2
 ## Adrian Chan Ee Ray
+* [ Send email verification] Closed issue [70](https://github.com/nus-mtp/nus-oracle/issues/70), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/ed14412fa898ce62e61ee3d983618d6d2bf17b06)
+* [ Set up Login page with username and password] Closed issue [4](https://github.com/nus-mtp/nus-oracle/issues/4), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/92441e32da86f8ffec808942e64190bf7bf0f8cd)
+* [ Expand log in option] Closed issue [71](https://github.com/nus-mtp/nus-oracle/issues/71), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cfe3f848ca4d37c4d3af0cfe397537d8f9432f8c)
+* [ Sign out from NUS Oracle] Closed issue [24](https://github.com/nus-mtp/nus-oracle/issues/24), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f06d3144c2961b1feb921a8d76bc2e9784004610)
+* [ Prompt Student view to recover password if they made more than 5 guesses] Closed issue [25](https://github.com/nus-mtp/nus-oracle/issues/25), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cfe3f848ca4d37c4d3af0cfe397537d8f9432f8c)
+* [ Ensure Email is valid] Closed issue [78](https://github.com/nus-mtp/nus-oracle/issues/78), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/7d9683bb01d9d72a8105a470f77b12f158973fc2)
 
 ## Antonius Satrio Triatmoko
 * [Set Up server side DB and populate it with sample module data] closed issue 67, referenced by commit [a12c640](https://github.com/nus-mtp/nus-oracle/commit/a12c6404413665947829109f3cde9ad2603c924f)
@@ -177,6 +183,10 @@
 
 # Week 6.5 (20 Feb - 24 Feb) CODE SPRINT 3 [RECESS WEEK]
 ## Adrian Chan Ee Ray
+* Learn and set up Flowrouter system
+* Brainstorm on Graduation Checker with team
+* [Set up of routers] Closed issue [117](https://github.com/nus-mtp/nus-oracle/issues/117),[118](https://github.com/nus-mtp/nus-oracle/issues/118), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d607cd0e964b6c67f72dbc6e38a4e5e1fb3b26cd)
+* [Set up component for acad set up, Readjusted login and registration pages] Closed issue [257](https://github.com/nus-mtp/nus-oracle/issues/257), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/6ae0b47214b563ca39cb1ebc603a10f940902919) and [commit](https://github.com/nus-mtp/nus-oracle/commit/9df181066e2bd36b49ceba086d40ff386692cbcd) and [commit](https://github.com/nus-mtp/nus-oracle/commit/d8aa16d0d2b74441f5d24a4ce11fba711701782f)
 
 ## Antonius Satrio Triatmoko
 * [Set Up Academic Cohort Collection and its Schema] closed issue 111, referenced by commit [09f9a93](https://github.com/nus-mtp/nus-oracle/commit/09f9a93871da80c12f6464202f6c2f63b761245d)
@@ -206,6 +216,9 @@
 
 # Week 7 (27 Feb - 5 Mar) CODE SPRINT 4
 ## Adrian Chan Ee Ray
+* Studied Tio's existing database system
+* Researched on NUSMods' existing database
+* [ Set up json parser from NUSMods' database] Closed issue [258](https://github.com/nus-mtp/nus-oracle/issues/258), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/3da1e6b573cea6082232e626a468795058612668)
 
 ## Antonius Satrio Triatmoko
 * Mainly add methods and update schemas for some db collections as reflected in this commit: [730a4a7](https://github.com/nus-mtp/nus-oracle/commit/730a4a742c61317909b9f3639f1cf1347bf8be35),[fd17514](https://github.com/nus-mtp/nus-oracle/commit/fd175141848d6de0f3937ab15f9dc80583d49d45)
@@ -231,6 +244,10 @@
 
 # Week 8 (6 Mar - 10 Mar) CODE SPRINT 5
 ## Adrian Chan Ee Ray
+* Studied Tio's existing database system
+* Researched on NUSMods' existing database
+* [Allow email to be sent online] Closed issue [76](https://github.com/nus-mtp/nus-oracle/issues/76), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/7450c076e6a9bf11ac8097a914dc946f4318a9d5)
+* [Appending routes at the back of url will direct to page even without being logged in] Closed issue [153](https://github.com/nus-mtp/nus-oracle/issues/153), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/fd27cc561a8ede764cb82544fb2b5cfcffeba1c9)
 
 ## Antonius Satrio Triatmoko
 * Import Module information parsed and checked by Adrian from NUSMOD to the server side via mongoimport
@@ -252,6 +269,12 @@
 
 # Week 9 (13 Mar - 17 Mar) CODE SPRINT 6
 ## Adrian Chan Ee Ray
+* Studied Tio's existing database system
+* Researched on NUSMods' existing database
+* [Allow email to be sent online] Closed issue [76](https://github.com/nus-mtp/nus-oracle/issues/76), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/7450c076e6a9bf11ac8097a914dc946f4318a9d5)
+* [Allow account database to be loaded for verification] Closed issue [259](https://github.com/nus-mtp/nus-oracle/issues/259), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/5975ba6bcac3dc246ab1e8d8e0689b29a945f71d)
+* [Prepare for account locking when users have forgotten password] Closed issue [260](https://github.com/nus-mtp/nus-oracle/issues/260), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e2f96112e848a7463e8336747bc25fbfce25eb36)
+
 
 ## Antonius Satrio Triatmoko
 * Finished compiling information for 4 separate academic cohort graduation requirement and focus area in json Files, currently not available in the master. 
