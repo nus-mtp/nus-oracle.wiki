@@ -150,7 +150,7 @@
 ## Natasha Koh Sze Sze
 * [Set up required React classes] Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
 * [Static version of Study Plan dashboard] Closed issues [2](https://github.com/nus-mtp/nus-oracle/issues/2), [39](https://github.com/nus-mtp/nus-oracle/issues/39), [41](https://github.com/nus-mtp/nus-oracle/issues/41), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
-* [Search Bar to add modules] Closed issue [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98) referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da), and [commit-98]([commit-98](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29)
+* [Bare minimum search bar to add modules] Closed issue [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98) referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da), and [commit-98]([commit-98](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29), with the original search bar in its bare minimum form in [this commit](https://github.com/nus-mtp/nus-oracle/commit/fe76824fc34336d2b3954e9fb2dfaaa8630c3ab8).
 
 ##  See Wenhan
 
@@ -166,8 +166,11 @@
 * Closed issue 61, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
 
 ## Natasha Koh Sze Sze
-* [Add module functionality] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) where I edited the stylings for adding a module, referenced by [commit-16](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
+* [Add module functionality with autosuggest typeahead search bar] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) where I edited the stylings for adding a module, referenced by commits [added functioning module search bar](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f), [created event handler for adding](https://github.com/nus-mtp/nus-oracle/commit/f676fa577295d2066716feda009937a3919ac523), [added stylings and event handlers for highlighting a selected dropdown option](https://github.com/nus-mtp/nus-oracle/commit/390cd9b7e0818e54aa3911052ccb01d99a046c4e), [stylings for every dropdown option in search bar](https://github.com/nus-mtp/nus-oracle/commit/5bb8cb193ff38c397cc1b122033d6041dd4899d5)
 * [Delete module functionality] Closed issue [94](https://github.com/nus-mtp/nus-oracle/issues/94), referenced by [commit-94](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
+* [Made a reusable Icon Button component to use for future buttons with icons] Referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/74d8c00c21f7821695b51ec341c80dfeb2f18956)
+* [Bug Fixes] Referenced by commits: [Shallow copy & mutated props not allowed in React](https://github.com/nus-mtp/nus-oracle/commit/6fbd2d6b192115b428b1f35163c65ff73630482a), [Clean up comments](https://github.com/nus-mtp/nus-oracle/commit/a743e216e22fbe6cb7e375fec8c179182bca87e1), [Search Bar Bugs](https://github.com/nus-mtp/nus-oracle/commit/f74b898833791b3bacfa970ad8189fb83f0920e9), 
+* [Refactored common React components and added in-code documentation for others to reuse them easily] Referenced by commits [Added class descriptions and proptypes explanations](https://github.com/nus-mtp/nus-oracle/commit/cd48488d6c3379d3b456f1caa76c96962d68fe7c)
 
 ## See Wenhan
 
