@@ -146,7 +146,7 @@
 ## Natasha Koh Sze Sze
 * [Set up required React classes] Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
 * [Static version of Study Plan dashboard] Closed issues [2](https://github.com/nus-mtp/nus-oracle/issues/2), [39](https://github.com/nus-mtp/nus-oracle/issues/39), [41](https://github.com/nus-mtp/nus-oracle/issues/41), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
-* [Simple CRUD with fixtures] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
+* [Search Bar to add modules] Closed issue [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98) referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da), and [commit-98]([commit-98/99](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29)
 
 ##  See Wenhan
 
@@ -162,9 +162,11 @@
 * Closed issue 61, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
 
 ## Natasha Koh Sze Sze
-* [CRUD Modules] Closed issues [94](https://github.com/nus-mtp/nus-oracle/issues/94), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
-* [CRUD Academic Row] Close issues [95](https://github.com/nus-mtp/nus-oracle/issues/95), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f)
-* [Search Bar for adding modules] Closed issue [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98), [99](https://github.com/nus-mtp/nus-oracle/issues/99), referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da) and [commit-98/99](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29)
+* [Completed Add module functionality] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) where I edited the stylings for adding a module, referenced by [commit-16](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
+* [Completed Delete module functionality] Closed issue [94](https://github.com/nus-mtp/nus-oracle/issues/94), referenced by [commit-94](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
+* [Completed Add new Academic Row functionality] Closed issue [95](https://github.com/nus-mtp/nus-oracle/issues/95), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f)
+* [Completed Add and Delete Academic Row functionality] Closed issue [95](https://github.com/nus-mtp/nus-oracle/issues/95), referenced by these commits where [reusable button for adding/deleting was done](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f), [integrated add and delete acad yr buttons with logic](https://github.com/nus-mtp/nus-oracle/pull/125/commits/6efc9a465189cf301ba673d19d149d62f600739f)
+* [Fix bug on Search Bar where options aren't highlighted when user hovers] Closed issues [99](https://github.com/nus-mtp/nus-oracle/issues/99), [100](https://github.com/nus-mtp/nus-oracle/issues/100), referenced by [commit-99](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b)
 
 ## See Wenhan
 
