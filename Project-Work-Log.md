@@ -96,7 +96,9 @@
 * Translated functional requirements into tasks/issues to prepare for code sprint in Week 5 
 * Priortized functional requirements and broke them down into smaller tasks on GitHub.      
 * Confirmed and refined abuser stories and put them on GitHub Wiki        
-* Sought user interviewees for survey      
+* Sought user interviewees for survey    
+* Attempted to set up Meteor with laptop's incompatability
+* Set up Vagrant with Prof on team's system to attempt Meteor compatibility  
 
 ## Antonius Satrio Triatmoko
 * Confirmed and Refined E-R diagram and put them on GitHub Wiki    
@@ -133,8 +135,6 @@
 
 # Week 5 (6 Feb - 10 Feb) CODE SPRINT 1
 ## Adrian Chan Ee Ray
-* Attempted to set up Meteor with laptop's incompatability
-* Set up Vagrant with Prof on team's system to attempt Meteor compatibility
 * Remanaged Team's initial issues to specific milestones
 
 ## Antonius Satrio Triatmoko
