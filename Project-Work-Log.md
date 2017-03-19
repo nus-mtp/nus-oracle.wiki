@@ -288,7 +288,7 @@
 ## Antonius Satrio Triatmoko
 * Finished compiling information for 4 separate academic cohort graduation requirement and focus area in json Files, currently not available in the master. 
 * Helped Adrian closed issue 259 as reflected in his [commit](https://github.com/nus-mtp/nus-oracle/commit/5975ba6bcac3dc246ab1e8d8e0689b29a945f71d)  
-* [ Added parser to check information and its format adherence to schema ] decided to do the data insertion and checking in the server site to make use of the established schema. To Follow up with this issue [178](https://github.com/nus-mtp/nus-oracle/issues/178)
+* [ Added parser to check information and its format adherence to schema ] decided to do the data insertion and checking in the server site to make use of the established schema. To Follow up with this issue [178](https://github.com/nus-mtp/nus-oracle/issues/178) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/4e995cf76e20624001f532bfae4131653b2edc84)
 * Set up new Mongo DB for natasha's branch to allow her to do quick test to solve latency issue for module search. In reference to issue [241](https://github.com/nus-mtp/nus-oracle/issues/241) and [251](https://github.com/nus-mtp/nus-oracle/issues/251)
 
 ## Brandon Swee Yee
