@@ -133,6 +133,8 @@
 
 # Week 5 (6 Feb - 10 Feb) CODE SPRINT 1
 ## Adrian Chan Ee Ray
+* Attempted to set up Meteor with laptop's incompatability
+* Set up Vagrant with Prof on team's system to attempt Meteor compatibility
 
 ## Antonius Satrio Triatmoko
 * [Prepare NUS Module Collection and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
