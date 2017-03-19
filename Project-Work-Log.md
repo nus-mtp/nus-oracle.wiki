@@ -136,6 +136,7 @@
 # Week 5 (6 Feb - 10 Feb) CODE SPRINT 1
 ## Adrian Chan Ee Ray
 * Remanaged Team's initial issues to specific milestones
+* [Set up basic component, Student is able to register a valid account and log into the website, Sign out from NUS Oracle] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7), [17](https://github.com/nus-mtp/nus-oracle/issues/17), [24](https://github.com/nus-mtp/nus-oracle/issues/24), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
 
 ## Antonius Satrio Triatmoko
 * [Prepare NUS Module Collection and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
