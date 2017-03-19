@@ -139,8 +139,9 @@
 * [Set up basic component, Student is able to register a valid account and log into the website] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7), [17](https://github.com/nus-mtp/nus-oracle/issues/17), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/488d3a53861c89dec552bdf76efcdb2dc126bdb5)
 
 ## Antonius Satrio Triatmoko
-* [Prepare NUS Module Collection and basic method] Closed issue 9, referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
-* [Prepare Student Profile database Collection and basic method] Closed issue 10, referenced by this [commit]
+* Environment Set Up
+* [Prepare NUS Module Collection and basic method] Closed issue [9](https://github.com/nus-mtp/nus-oracle/issues/9), referenced by commit [a57accd](https://github.com/nus-mtp/nus-oracle/commit/a57accdcb8fbe7315123c029808b6f2b05dd46ff) and commit [c12258d](https://github.com/nus-mtp/nus-oracle/commit/c12258df707bf2d3d9eb61c828ab2780ff31ad25)
+
 
 ## Brandon Swee Yee
 * [Specify when they plan to take the module] Closed issue [12], referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/648a6e284186d79ff20a36c83df1f77985b9f29c)
@@ -167,8 +168,9 @@
 * [ Ensure Email is valid] Closed issue [78](https://github.com/nus-mtp/nus-oracle/issues/78), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/7d9683bb01d9d72a8105a470f77b12f158973fc2)
 
 ## Antonius Satrio Triatmoko
-* [Set Up server side DB and populate it with sample module data] closed issue 67, referenced by commit [a12c640](https://github.com/nus-mtp/nus-oracle/commit/a12c6404413665947829109f3cde9ad2603c924f)
+* [Set Up server side DB and populate it with sample module data] closed issue [67](https://github.com/nus-mtp/nus-oracle/issues/67), referenced by commit [a12c640](https://github.com/nus-mtp/nus-oracle/commit/a12c6404413665947829109f3cde9ad2603c924f)
 * Script to connect to the MLAB database is not reflected in the script and as of week 9 is done from local machine 
+* [Prepare Student Profile database Collection and basic method] Closed issue [10](https://github.com/nus-mtp/nus-oracle/issues/10), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/34071191a528ae9931c3aff62cca33c1512de058)
 
 ## Brandon Swee Yee
 * [Implement simple regex searching with moduleCode] Closed issue 63, referenced by commits [ADD simple search by module code by regex](https://github.com/nus-mtp/nus-oracle/commit/323f8c99bd807757034ff35e09e37f4c60af09bf), [ADD test cases for searching](https://github.com/nus-mtp/nus-oracle/commit/61c8781ee3117fcdb68911dd205b3af8a4570f5f)
@@ -192,11 +194,11 @@
 * [Set up component for acad set up, Readjusted login and registration pages] Closed issue [257](https://github.com/nus-mtp/nus-oracle/issues/257), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/6ae0b47214b563ca39cb1ebc603a10f940902919) and [commit](https://github.com/nus-mtp/nus-oracle/commit/9df181066e2bd36b49ceba086d40ff386692cbcd) and [commit](https://github.com/nus-mtp/nus-oracle/commit/d8aa16d0d2b74441f5d24a4ce11fba711701782f)
 
 ## Antonius Satrio Triatmoko
-* [Set Up Academic Cohort Collection and its Schema] closed issue 111, referenced by commit [09f9a93](https://github.com/nus-mtp/nus-oracle/commit/09f9a93871da80c12f6464202f6c2f63b761245d)
-* [Set up Module Fulfilment Collection for mapping of module for Graduation Reqirement] closed issue 149, referenced by commit[78870bf](https://github.com/nus-mtp/nus-oracle/commit/78870bf10a47720dcd1c32895d347b6ec5760018)
-* [Set Up Graduation Requirement Collection and its Schema] referenced by commit[8450690](https://github.com/nus-mtp/nus-oracle/commit/8450690d1a32d7d982113fb3e742c713587da487)
-* [Set up Focus Area Collection and its Schema] referenced by commit[5167ad4](https://github.com/nus-mtp/nus-oracle/commit/5167ad41ec60b30ef55780c13bb462a7f0713fde)
-* [Set up Previous Education Collection and its Schema] referenced by commit[656fc0c](https://github.com/nus-mtp/nus-oracle/commit/656fc0ce107bef42e13af05de9804d9d8d7797e5)
+* [Set Up Academic Cohort Collection and its Schema] closed issue [111](https://github.com/nus-mtp/nus-oracle/issues/111), referenced by commit [09f9a93](https://github.com/nus-mtp/nus-oracle/commit/09f9a93871da80c12f6464202f6c2f63b761245d)
+* [Set up Module Fulfilment Collection for mapping of module for Graduation Reqirement] closed issue [149](https://github.com/nus-mtp/nus-oracle/issues/149), referenced by commit [78870bf](https://github.com/nus-mtp/nus-oracle/commit/78870bf10a47720dcd1c32895d347b6ec5760018) 
+* [Set Up Graduation Requirement Collection and its Schema] referenced by commit [8450690](https://github.com/nus-mtp/nus-oracle/commit/8450690d1a32d7d982113fb3e742c713587da487)
+* [Set up Focus Area Collection and its Schema] referenced by commit [5167ad4](https://github.com/nus-mtp/nus-oracle/commit/5167ad41ec60b30ef55780c13bb462a7f0713fde)
+* [Set up Previous Education Collection and its Schema] referenced by commit [656fc0c](https://github.com/nus-mtp/nus-oracle/commit/656fc0ce107bef42e13af05de9804d9d8d7797e5)
 
 ## Brandon Swee Yee
 * [Make SemModuleCard reactive] Closed issue 86, referenced by this commits [ADD reactive component for SemModulesCard](https://github.com/nus-mtp/nus-oracle/commit/91bb8ef2e455110a19ec1cc4659967e6b7c50849)
@@ -285,7 +287,7 @@
 ## Antonius Satrio Triatmoko
 * Finished compiling information for 4 separate academic cohort graduation requirement and focus area in json Files, currently not available in the master. 
 * Helped Adrian closed issue 259 as reflected in his [commit](https://github.com/nus-mtp/nus-oracle/commit/5975ba6bcac3dc246ab1e8d8e0689b29a945f71d)  
-* [ Added parser to check information and its format adherence to schema ] decided to do the data insertion and checking in the server site to make use of the established schema. To Follow up with this issue[178](https://github.com/nus-mtp/nus-oracle/issues/178)
+* [ Added parser to check information and its format adherence to schema ] decided to do the data insertion and checking in the server site to make use of the established schema. To Follow up with this issue [178](https://github.com/nus-mtp/nus-oracle/issues/178)
 * Set up new Mongo DB for natasha's branch to allow her to do quick test to solve latency issue for module search. In reference to issue [241](https://github.com/nus-mtp/nus-oracle/issues/241) and [251](https://github.com/nus-mtp/nus-oracle/issues/251)
 
 ## Brandon Swee Yee
