@@ -159,7 +159,8 @@
 ##  See Wenhan
 * Learning ReactJS with online tutorials and examples from Natasha
 * Understanding how to import styled HTML components into React and add interactivity with Javascript
-* Set up Sidebar React classes 
+* Set up Sidebar React classes
+* Closed issue [2](https://github.com/nus-mtp/nus-oracle/issues/2)
 
 # Week 6 (13 Feb - 17 Feb) CODE SPRINT 2
 ## Adrian Chan Ee Ray
@@ -188,8 +189,8 @@
 * [Refactored common React components and added in-code documentation for others to reuse them easily] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/cd48488d6c3379d3b456f1caa76c96962d68fe7c)
 
 ## See Wenhan
-* [Created sidebar component and added necessary tabs initially planned] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9db421ede328c313ef140af3252832e55e3b494b)
-* [Refactored code to enable better flow in file organisation] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/6e5ee6d872732594ed030f68471362899bab43cd)
+* [Created sidebar component and added necessary tabs initially planned] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9db421ede328c313ef140af3252832e55e3b494b)
+* [Refactored code to enable better flow in file organisation] Closed issue [5](https://github.com/nus-mtp/nus-oracle/issues/5) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/6e5ee6d872732594ed030f68471362899bab43cd)
 * [Implemented sidebar menu selection using react props and states] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b27a0a47f5f01c0ad8e25689538ecdf07cd8972d)
 * [Implemented skeleton for nested dropdown to be used for Degree Requirements check] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/c57bcb2281a49d874f4ee08debc4d78d71365f1a)
 * [Refactored degree requirement as a panel in the sidebar] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/558965a543d20fec34e54a9671aa5f186e53a13f)
@@ -226,7 +227,8 @@
 * [Major refactor of Study Plan React component] Closed issues [165](https://github.com/nus-mtp/nus-oracle/issues/165), [166](https://github.com/nus-mtp/nus-oracle/issues/166), referenced by this commit history in [pull request 167](https://github.com/nus-mtp/nus-oracle/pull/167) and [commit](https://github.com/nus-mtp/nus-oracle/commit/55115022bdc5b521a01bafea63b9ff3a86784b10)
 
 ## See Wenhan
-* [Fixed relative layout bugs that obstructs the planner] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/f1ea04942f6f4e0e73754771db9e5f5db95b21fa)
+* [Fixed relative layout bugs that obstructs the planner] Closed issue [72](https://github.com/nus-mtp/nus-oracle/issues/72) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/f1ea04942f6f4e0e73754771db9e5f5db95b21fa)
+* Closed issue [100](https://github.com/nus-mtp/nus-oracle/issues/100) (fixed the problem on Natasha's computer)
 
 # Week 7 (27 Feb - 5 Mar) CODE SPRINT 4
 ## Adrian Chan Ee Ray
@@ -257,13 +259,13 @@
 * [Stylings for User Account components] Referenced by commits [Styled NUS Oracle Login page](https://github.com/nus-mtp/nus-oracle/pull/180/commits/ffdf3e7421297156cd2c4b995a64c18a5efb0e6a), [Modal window popup text styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/bb04ec0bd0b42394ffbcedd62fe536cd3a6f9ce7), [Modal window popup button styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/f292724710719148fe25ae447b4ba1904e2281a9)
 
 ## See Wenhan
- * [Implemented a static sidebar panel for user profile] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b07d2d7d15d57729d8abbd7295565b0d10b1b401)
- * [Added a log out button in profile panel] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b00c1234bcf1a5c13200886ac67927897ff163b5)
+ * [Implemented a static sidebar panel for user profile] Closed issue [139](https://github.com/nus-mtp/nus-oracle/issues/139) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b07d2d7d15d57729d8abbd7295565b0d10b1b401)
+ * [Added a log out button in profile panel] Closed issue [158](https://github.com/nus-mtp/nus-oracle/issues/158) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b00c1234bcf1a5c13200886ac67927897ff163b5)
  * [Prototyped Exempted and Waived module list in profile panel] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/5c8cd214e4b09c2eb3d54fdd17c8ce63199acd1f)
  * [Enabled Exempted and Waived module list to display modules retrieved using logic calls (yet to be provided with)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/5c097fe3fef2112a63bc0ead1972a0895b13a90c)
  * [Refactored all styles into a LESS file to promote consistency in styles] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/e0eae059013b1c51765ea101f8854dc835068333)
  * [Fixed bug with display of navigation menu popups] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/27cbfe5f4e126b7809dd60650c579ecfdb6dfaa7)
- * [Implemented a editable list item for editable fields in sidebar] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3496cff24e4bbb227d007152ad9b4b23c45d7377)
+ * [Implemented a editable list item for editable fields in sidebar] Closed issue [140](https://github.com/nus-mtp/nus-oracle/issues/140) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3496cff24e4bbb227d007152ad9b4b23c45d7377)
  * [Implemented logic calls to retrieve/modify student info] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/31d321190195dd08a616ba662bfdd6537e7a71b5)
 
 # Week 8 (6 Mar - 10 Mar) CODE SPRINT 5
@@ -293,7 +295,7 @@
 
 ## See Wenhan
  * [Added function calls for editing profile panel (temporary)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/35698e3f6089dd98194238a547c3a69e70014313)
- * [Moved login button to main nav bar] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/aea3a405cbfd5d109e84bd20c415785bee66e3bb)
+ * [Moved login button to main nav bar] Closed issue [177](https://github.com/nus-mtp/nus-oracle/issues/177) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/aea3a405cbfd5d109e84bd20c415785bee66e3bb)
  * [Changed editable fields in profile panel to dropdown menus to improve behavior of editable list item] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/)
  * [Fix bug where side panel disappears when resizing window] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/c78695218fe3d07a77721481e3d8cc89fb302202)
  * [Updated module search bar for exempted and waived module list] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/f2957e1b07fb86620bb17d3005a9b5f7215794e2)
@@ -302,7 +304,7 @@
  * [Styled graduation requirements list] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3e02bbffea781acc17a487a1fa44efa3ae4282af)
  * [Implemented container object to subscribe to DB and update degree requirements based on modules in planner] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/0fd4e68b6fb83025aa77df89a8b080d1791dc1bd)
  * [Fixed minor UI issues] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/d6cc42f0c5564884299ce79e6124af560e73c346) [commit](https://github.com/nus-mtp/nus-oracle/commit/17f9d5e08f3d34c0e47ab14771979cbd62056006) [commit](https://github.com/nus-mtp/nus-oracle/commit/eec19d0676975326195206fe513b9a452a3c03c4)
- * [Added react tool tip component to exempted and waived modules to provide explanation] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/2dbd109f4cb8d7f10f55ee05462eb6f7be390503)
+ * [Added react tool tip component to exempted and waived modules to provide explanation] Closed issue [211](https://github.com/nus-mtp/nus-oracle/issues/211) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/2dbd109f4cb8d7f10f55ee05462eb6f7be390503)
  * [Refactored SidebarMenu and imported logic calls for degree requirements verifier by bubbling up planner ID from separate component StudyPlan] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/dd278c76a5163cdb089d17fba0f532b49db70a31) [commit](https://github.com/nus-mtp/nus-oracle/commit/88fa97ca1448e0f57813a864c6d6b31bd88caa87)
 
 
@@ -339,3 +341,4 @@
  * [Implemented a Criteria object in logic for an alternate solution to degree requirements checker] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/31dfad50a795d0931fb180bc8368d19e9a0a1e0b)
  * [Implemented methods to make logic calls to compute degree requirements] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b00272c35572a53785deea7ed2c9358248ece56c)
  * [Temporary fixes to bugs for merging with Master from Dev branch] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/a032668e67e4569b1d608835fff0ea8ece4705f2)
+* [Added better explanation for Waived and Exempted modules] Closed issue [235](https://github.com/nus-mtp/nus-oracle/issues/235)
