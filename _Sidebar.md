@@ -5,7 +5,9 @@
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
 * [Database Design E-R Diagram][database]
-* [UI Design (Sketches)][ui]
+* UI Report
+  * [UI Design (Sketches)][ui]
+  * [Preliminary User Survey][prelim-survey]
 * [Work Log][work-log]
 
 
@@ -17,3 +19,4 @@
 [database]: https://github.com/nus-mtp/nus-oracle/wiki/ER-Diagram
 [ui]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Sketches)
 [work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
+[prelim-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Survey
