@@ -8,8 +8,8 @@
 * UI Report
   * [UI Design (Sketches)][ui]
   * [Preliminary User Survey][prelim-survey]
+  * [Nielsen's 10 Heuristics][nielsen-survey]
 * [Work Log][work-log]
-
 
 [home]: https://github.com/nus-mtp/nus-oracle/wiki
 [getting-started]: https://github.com/nus-mtp/nus-oracle/wiki/getting-started
@@ -20,3 +20,4 @@
 [ui]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Sketches)
 [work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
 [prelim-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Survey
+[nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
