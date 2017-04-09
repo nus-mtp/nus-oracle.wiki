@@ -1,5 +1,5 @@
 ### Navigate the Wiki
-* [Project Home][home]
+* [Home][home]
 * [Getting Started][getting-started]
 * [Software Requirements][requirements]
   * [Abuser Stories][abuser]
@@ -9,7 +9,7 @@
 * [Work Log][work-log]
 
 
-[home]: https://github.com/nus-mtp/nus-oracle/nus-oracle/wiki
+[home]: https://github.com/nus-mtp/nus-oracle/wiki
 [getting-started]: https://github.com/nus-mtp/nus-oracle/wiki/getting-started
 [requirements]: https://github.com/nus-mtp/nus-oracle/wiki/software-requirements
 [abuser]: https://github.com/nus-mtp/nus-oracle/wiki/Abuser-Stories
