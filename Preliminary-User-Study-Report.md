@@ -1,11 +1,14 @@
 # Introduction
-In the initial phase of our project, we conducted a survey on to the students on NUS students. 
+In the initial phase of our project, we conducted a survey on to the students on NUS students. We conducted an offline survey for users as we believe that our obtained results will be more in depth. Collected results 
+
 ## Objective
 * To identify the main pain points of students while planning modules
 * To discover existing solutions and ideas for solving the problem of planning modules.
 * To conduct market validation with the youths of NUS to see if our solution was appropriate for them
+* To comprehend the direction, features and requirements our team needs to have
 
-# Demographics
+# Demographic of survey
+18 students were surveyed
 ## Year
 ## Major
 ## Computer Science Focus
