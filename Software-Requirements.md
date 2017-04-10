@@ -9,12 +9,9 @@
 2. [Initial Setup](#2-initial-setup-of-required-user-information-before-using-nus-oracle)      
 3. [User Dashboard - Basic and Advanced functions](#3-user-dashboard--basic-functions)      
 4. [User Dashboard - Display of module details in planner](#4-user-dashboard--display-of-modules-in-planner)      
-5. [User Dashboard - Recommended Modules](#5-user-dashboard--recommended-modules)      
-6. [User Dashboard - Graduation Requirements](#6-user-dashboard--graduation-requirements)      
-7. [Study Plan Dashboard - Management of all Study Plans](#7-study-plan-dashboard--management-of-all-study-plans)      
-8. [Study Plan Dashboard - Viewing Study Plans](#8-study-plan-dashboard--viewing-study-plans)      
-9. [Imports and Shares](#9-imports-and-shares)      
-10. [System Administrators](#10-system-administrators)      
+5. [User Dashboard - Graduation Requirements](#5-user-dashboard--graduation-requirements)      
+6. [Study Plan Dashboard - Management of all Study Plans](#6-study-plan-dashboard--management-of-all-study-plans)      
+7. [Study Plan Dashboard - Viewing Study Plans](#7-study-plan-dashboard--viewing-study-plans)      
             
 **Non-Functional Requirements**      
 1. [Usability](#usability)      
@@ -112,35 +109,35 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 4.1. View module details of any selected module, e.g. description, number of MCs, prerequisites, preclusions.      
 4.2. View whether a module is not offered anymore in any particular semester (terms offered).      
             
-#### 6. User Dashboard | Graduation requirements      
+#### 5. User Dashboard | Graduation requirements      
 *Students should be able to:*      
-6.1. See the total number of MCs they have accumulated from any study plan.       
-6.2. See the total number of MCs that they still require to graduate in any study plan.      
-6.3. See what requirements are left to complete their Core Requirements.       
-6.4. See what requirements are left to complete their Science Requirements.       
-6.5. See what requirements are left to complete their University Requirements.       
-6.6. See what requirements are left to complete their Focus Area(s) Requirements.       
-6.7. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirements.       
+5.1. See the total number of MCs they have accumulated from any study plan.       
+5.2. See the total number of MCs that they still require to graduate in any study plan.      
+5.3. See what requirements are left to complete their Core Requirements.       
+5.4. See what requirements are left to complete their Science Requirements.       
+5.5. See what requirements are left to complete their University Requirements.       
+5.6. See what requirements are left to complete their Focus Area(s) Requirements.       
+5.7. Check from a single list, how many MCs they have not completed yet for their Core/Science/University/Focus Area(s)/UEs requirements.       
       
 *The system should be able to:*      
-6.8. Verify whether a study plan can allow the student to graduate successfully in real-time.      
+5.8. Verify whether a study plan can allow the student to graduate successfully in real-time.      
       
 #### User Dashboard | Technical Assistance      
-6.9. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle at nusoracle@gmail.com.       
+5.9. Students should be able to report any technical difficulty that they experience in using NUS Oracle via email to the current developers of NUS Oracle at nusoracle@gmail.com.       
       
 ### Study Plan Dashboard      
-#### 7. Study Plan Dashboard | Management of all Study Plans      
+#### 6. Study Plan Dashboard | Management of all Study Plans      
 *Students should be able to:*      
-7.1. Create a new blank study plan.      
-7.2. Duplicate a study plan by copying all of a selected study plan's modules over to the new study plan.      
-7.3. Delete a study plan.      
-7.4. Rename a study's plan title.      
+6.1. Create a new blank study plan.      
+6.2. Duplicate a study plan by copying all of a selected study plan's modules over to the new study plan.      
+6.3. Delete a study plan.      
+6.4. Rename a study's plan title.      
       
-#### 8. Study Plan Dashboard | Viewing Study Plans      
+#### 7. Study Plan Dashboard | Viewing Study Plans      
 *Students should be able to:*      
-8.1. View all the modules they have selected in their 4-year CS programme in a single study plan.      
-8.2. View all the study plans they have made.      
-8.3. Have a tabbed hierarchy system of study plans.      
+7.1. View all the modules they have selected in their 4-year CS programme in a single study plan.      
+7.2. View all the study plans they have made.      
+7.3. Have a tabbed hierarchy system of study plans.      
             
                
 ## Non-functional Requirements      
