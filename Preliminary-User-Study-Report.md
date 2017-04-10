@@ -15,13 +15,12 @@ In a span of 2 weeks, 18 students were surveyed.
 
 # Existing Solution
 ## Approach
-14 (77.8%) indicated that they keep track of their modules via Digital(Excel, Word), 2 remember their modules by memory and 2 has never keep tracked of their modules.
+* 14 (77.8%) indicated that they keep track of their modules via Digital(Excel, Word), 2 remember their modules by memory and 2 has never keep tracked of their modules.
+* Half of the students check their modules once every semester
+* Another half do not their modules ahead.
 ## Usage
 2.3
-## Future planning
-3.3
-## Frequency
-4
+
 
 ## Main Struggles
 1, 6, 9
