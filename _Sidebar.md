@@ -2,14 +2,15 @@
 * [Home][home]
 * [Getting Started][getting-started]
 * [Software Requirements][requirements]
+  * [Requirements Analysis (Preliminary User Survey)][prelim-survey]
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
 * [Database Design E-R Diagram][database]
 * UI Report
   * [UI Design (Sketches)][ui-sketches]
   * [UI Design (Screenshots)][ui-screenshots]
-  * [Preliminary User Survey][prelim-survey]
   * [Nielsen's 10 Heuristics][nielsen-survey]
+  * [System Usability Survey][sus]
 * [Work Log][work-log]
 
 [home]: https://github.com/nus-mtp/nus-oracle/wiki
@@ -23,3 +24,4 @@
 [work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
 [prelim-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Survey
 [nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
+[sus]: https://github.com/nus-mtp/nus-oracle/wiki/System-Usability-Scale-Survey
