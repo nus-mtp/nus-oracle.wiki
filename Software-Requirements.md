@@ -157,5 +157,4 @@ You will find the summarized list of requirements we have for NUS Oracle down be
 #### Security      
 * Student accounts should not be allowed administrative privileges to manipulate any part of the database.      
 * The system should not be vulnerable to data-embedded commands that force it to manipulate the database in unintended ways, e.g. database injection attacks.      
-* The system should ensure that all HTTP POST parameter values are validated against character whitelists to prevent database injection attacks.      
-* The system should save all students’ passwords in the database using a salted, 1-way encryption algorithm with SHA-256, so that no text-based representation of the passwords are ever stored.      
+* The system should save all students’ passwords in the database using a 128-bit salt, 1-way encryption algorithm with SHA-64, so that no text-based representation of the passwords are ever stored.      
