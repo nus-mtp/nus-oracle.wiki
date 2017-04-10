@@ -1,7 +1,7 @@
 ### Navigate the Wiki
 * [Home][home]
 * [Getting Started][getting-started]
-* [Initial User Study][user-study]
+* [Preliminary User Study][prelim-user-study]
 * [Software Requirements][requirements]
   * [Requirements Analysis (Preliminary User Survey)][prelim-survey]
   * [Abuser Stories][abuser]
@@ -16,7 +16,7 @@
 
 [home]: https://github.com/nus-mtp/nus-oracle/wiki
 [getting-started]: https://github.com/nus-mtp/nus-oracle/wiki/getting-started
-[user-study]: https://github.com/nus-mtp/nus-oracle/wiki/Initial-User-Study-Report
+[prelim-user-study]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Study-Report
 [requirements]: https://github.com/nus-mtp/nus-oracle/wiki/software-requirements
 [abuser]: https://github.com/nus-mtp/nus-oracle/wiki/Abuser-Stories
 [architecture]: https://github.com/nus-mtp/nus-oracle/wiki/Architecture-and-Component-Diagrams
