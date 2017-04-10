@@ -1,3 +1,3 @@
 ## Preliminary User Survey Report
 
-User suggestions, Some statistics, What UI features were done to address user suggestions
+User suggestions, Some statistics, How we incorporated them into our Functional/Non-functional requirements
