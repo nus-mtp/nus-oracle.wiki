@@ -5,19 +5,17 @@ In the initial phase of our project, we conducted a survey on to the students on
 * To identify the main pain points of students while planning modules
 * To discover existing solutions and ideas for solving the problem of planning modules.
 * To conduct market validation with the youths of NUS to see if our solution was appropriate for them
-* To comprehend the direction, features and requirements our team needs to have
+* To comprehend the direction, features and requirements our team needs to have.
 
 # Demographic of survey
-18 students were surveyed
-## Year
-## Major
-## Computer Science Focus
-### Specific Focus
-### When decided, how many focus
+In a span of 2 weeks, 18 students were surveyed. 
+* 8 Year 1s, 2 Year 2s, 4 Year 3s and 4 Year 4s.
+* 12 Students were not from Computer Science. The rationale for such is to listen to students of different disciplinaries and listen to their means of solving their graduation problem. 
+* Of the remaining 6, most of the students decide their focus in Year 2
 
 # Existing Solution
-## Existing approach
-2.1, 2.2
+## Approach
+14 (77.8%) indicated that they keep track of their modules via Digital(Excel, Word), 2 remember their modules by memory and 2 has never keep tracked of their modules.
 ## Usage
 2.3
 ## Future planning
