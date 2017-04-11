@@ -1,23 +1,20 @@
 # Table Of Contents           
-[Introduction](#introduction)      
-[Demographic of Survey](#demographic-of-survey)      
-[Glossary](#glossary)      
+[Introduction](#1-introduction)      
+[Demographic of Survey](#2-demographic-of-survey)         
       
 **Existing Solutions**      
-1. [Approach](#approach)      
-2. [Usage](#usage)      
-3. [Main Struggles](#3-user-dashboard--basic-functions)      
-4. [User Dashboard - Display of module details in planner](#4-user-dashboard--display-of-modules-in-planner)      
-5. [User Dashboard - Graduation Requirements](#5-user-dashboard--graduation-requirements)      
-6. [Study Plan Dashboard - Management of all Study Plans](#6-study-plan-dashboard--management-of-all-study-plans)      
-7. [Study Plan Dashboard - Viewing Study Plans](#7-study-plan-dashboard--viewing-study-plans)      
-            
-**Non-Functional Requirements**      
-1. [Usability](#usability)      
-2. [Validity](#validity)      
-3. [Reliability](#reliability)      
-4. [Performance](#performance)      
-5. [Security](#security)      
+1. [3.1 Approach](#31-approach)      
+2. [3.2 Usage](#32-usage)      
+3. [3.3 Main Struggles](#33-main-struggles)      
+4. [3.4 Sharing](#34-sharing)      
+
+**Value Adding**      
+1. [4.1 Knowledge of additional information](#41-knowledge-of-additional-information)      
+2. [4.2 Preference of modules](#42-preference-of-modules)      
+3. [4.3 Suggested features](#43-suggested-features)  
+
+[Evaluation](#5-evaluation)       
+[Reference](#6-reference)    
 
 # 1. Introduction
 In the initial phase of our project, we conducted a survey on to the students on NUS students. We conducted an offline survey for users as we believe that our obtained results will be more in depth. Collected results 
@@ -52,7 +49,6 @@ In a span of 2 weeks, 18 students were surveyed.
 * Most students(27.8%) agree that the main struggles are to decide on the modules to take
 * 22.2% of the students feel that deciphering the graduation criteria otherwise
 * Students taking special programs (exchange, NOC, accelerated programs) have problem planning modules
-## Module Exemption
 
 ## 3.4 Sharing
 * 50% of the students do not export their modules for sharing
