@@ -16,6 +16,10 @@ This component manages the user accounts in NUS Oracle. It handles validation of
 
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Profile_Component.png|alt=Profile Component]]
 
+### UI Student View Component
+This is UI's component hierarchy diagram. Our Student View component manages the entire front-end of NUS Oracle and we made it using the ReactJS library. If you are a seasoned ReactJS developer, you will be able to find this simple component hierarchy diagram useful for planning how to contribute to NUS Oracle's front-end development.
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/UI_Component_Hierarchy.png|alt=Student ]]
+
 ### Student Logic Controller Component
 This is the brain of NUS Oracle - it manages all the logical functions of NUS Oracle, as specified in the Functional Requirements. Basic CRUD functions are handled by Meteor functions, while all module searches, module validity, graduation checks and recommendations are powered by our student application logic that is independent of the Meteor framework.  
 
@@ -64,7 +68,7 @@ Any other information extracted from the use of third-party APIs will be handled
 ### Database conversion Component
 This component is reserved for us to handle exposing our database as a MySQL database with its own API so that other projects may connect with us.
 
-[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Database_Conversion_Component.png|alt=Database Conversion Component]]
+[[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/UI_Component_Hierarchy.png|alt=Database Conversion Component]]
 
 ### Planner export Component
 Students users of NUS Oracle may export their study plans as a JSON format. As written in our functional requirements, the exported JSON file may be loaded into NUS Oracle by other students so their study plans can be shared with each other.
