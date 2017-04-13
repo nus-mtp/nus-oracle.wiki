@@ -1,4 +1,4 @@
-# Getting Started
+# **How to Get Started**
 Whether you're someone interested in NUS Oracle's project or a wide-eyed developer who's looking for a way to contribute, here's a master page of all of the relevant links and pages you can dig through to find what you need!
 
 ## Project-related Information
