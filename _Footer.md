@@ -1,4 +1,4 @@
-Made with love from **Team RainbowHead Studios**:   
+Made with love from **Team Rainbowhead Studios**:   
 > [Adrian Chan Ee Ray](https://github.com/IamVacer)        
 > [Antonius Satrio Triatmoko](https://github.com/Satrio1610)        
 > [Brandon Swee Yee](https://github.com/bsweeyee)       
