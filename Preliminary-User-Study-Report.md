@@ -1,20 +1,20 @@
 # Table Of Contents           
-[Introduction](#1-introduction)      
-[Demographic of Survey](#2-demographic-of-survey)         
+[1. Introduction](#1-introduction)      
+[2. Demographic of Survey](#2-demographic-of-survey)         
       
 **Existing Solutions**      
-1. [3.1 Approach](#31-approach)      
-2. [3.2 Usage](#32-usage)      
-3. [3.3 Main Struggles](#33-main-struggles)      
-4. [3.4 Sharing](#34-sharing)      
+[3.1 Approach](#31-approach)      
+[3.2 Usage](#32-usage)      
+[3.3 Main Struggles](#33-main-struggles)      
+[3.4 Sharing](#34-sharing)      
 
 **Value Adding**      
-1. [4.1 Knowledge of additional information](#41-knowledge-of-additional-information)      
-2. [4.2 Preference of modules](#42-preference-of-modules)      
-3. [4.3 Suggested features](#43-suggested-features)  
+[4.1 Knowledge of additional information](#41-knowledge-of-additional-information)      
+[4.2 Preference of modules](#42-preference-of-modules)      
+[4.3 Suggested features](#43-suggested-features)  
 
-[Evaluation](#5-evaluation)       
-[Reference](#6-reference)    
+[5. Evaluation](#5-evaluation)       
+[6. Reference](#6-reference)    
 
 # 1. Introduction
 In the initial phase of our project, we conducted a survey on to the students on NUS students. We conducted an offline survey for users as we believe that our obtained results will be more in depth. Collected results 
@@ -85,3 +85,5 @@ Of the available options, majority of the students like the idea of
 * Module description and mounting plan is necessary
 
 # 6. Reference
+* A spreadsheet containing all user responses may be found at this [link](https://docs.google.com/spreadsheets/d/1MUotO4LvqBhCkw_6iRWY8Lhd9pr2jVCiZvODsRqQfiw/edit?usp=sharing), for your reference.
+
