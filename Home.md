@@ -14,3 +14,6 @@ Junior students may not be entirely familiar with the school's graduation requir
 
 We hope that students will find our web app useful and have more ease of mind in planning for their study at the NUS School of Computing.
 
+---
+Want to get involved in NUS Oracle? Head on over to the **Getting Started** page by clicking on the link in the sidebar!
+
