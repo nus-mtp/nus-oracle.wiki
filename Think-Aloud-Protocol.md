@@ -1,3 +1,7 @@
+# Table Of Contents  
+[Introduction](#1-introduction)      
+[Demographic of Survey](#2-demographic-of-survey)  
+
 # Introduction
 
 ## What is Think Aloud Protocol
@@ -13,7 +17,7 @@ Task:
 We approached five different Computer Science students from different years, gender and backgrounds.
 
 # Study
-## Male, Year Two from Junior College
+## User #1: 1Male, Year Two from Junior College
 * He mentioned a display issue on Safari, there was a misalignment.
 * Was not sure that he was supposed to register or just log in
 * Appreciates the straightforward interface, users know what they are supposed to do
@@ -33,7 +37,7 @@ We approached five different Computer Science students from different years, gen
 * Comment that mounting information should be arranged in the order of future
 * Suggest having more customisable layout for viewing module fulfilment
 
-## Male, Year Two from Junior College
+## User #2: Male, Year Two from Junior College
 * Not sure if he is registered yet (if the log in is an existing NUS account)
 * Not a fan of having such secure password access
 * Impressed with the verification access
@@ -56,7 +60,7 @@ We approached five different Computer Science students from different years, gen
 * In the graduation interface, nice to have a form of indication on the available sem to take.
 * Encouraging factor for us to take note of future modules database as well.
 
-## Male, Year Four from Polytechnic
+## User #3: Male, Year Four from Polytechnic
 * Assumed to be the account that’s similar to IVLE, did not know he needs to create new account
 * Confused “Create a new study plan” not so obvious as a title, assumed to be a clickable
 * Didn’t know sidebar is a separate scroll panel
@@ -69,7 +73,7 @@ We approached five different Computer Science students from different years, gen
 * Not sure what was profile picture, cs degree requirement icon for. Expect it to be clickable but no response.
 * UI not responsive enough (overflow text, can scroll left and right)
 
-## Female, Year Three from Polytechnic
+## User #4: Female, Year Three from Polytechnic
 * She has forget password, but was able to restore it.
 * Overwhelming options of suggested modules when first created
 * Decided to start from scratch, poly students have different plan
@@ -83,7 +87,7 @@ We approached five different Computer Science students from different years, gen
 * Expressed overall convenience
 
 
-## Male, Year Three from Junior College
+## User #5: Male, Year Three from Junior College
 * Had similar assumption that system is based on the similar NUSid database. Doesn’t feel safe logging in
 * Feel troublesome in creating an account
 * Suggested planner: Not sure if blue vs orange is || or &&
