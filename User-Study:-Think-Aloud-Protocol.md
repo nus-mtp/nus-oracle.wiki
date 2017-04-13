@@ -47,7 +47,13 @@ We approached five different Computer Science students from different years, gen
 * Happy with the clarity of waiver vs exemption
 * PC1221 is not able to taken by non-O level Physics students -> not able to graduate
 * 15/16 batch does not have "Asking Question" Genre of the ULR yet
-*
+* Not sure which of his modules taken has been linked to the graduation requirements
+* Logged out by accident, not able to get a confirmation
+* In registration, he suggested to have "@u.nus.edu" concatenated at the back add convenience in logging in.
+* Tried to click on the Big icons in the sidebar, but no response so far.
+* CS students would try to search for "Orbital" but was not able to add module
+* Like the graduation interface
+* 
 
 ## Male, Year Four from Polytechnic
 ### Experience
