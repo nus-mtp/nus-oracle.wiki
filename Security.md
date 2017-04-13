@@ -62,7 +62,13 @@ Meteor exposed the data through the publication-subscription method. According t
 
 If the subscription-publication method is not handled correctly, especially for subscription that accept input parameter, it is possible for the malicious user to abuse the subscription system. This is done by calling the subscription method call through the browser console and providing additional line in form of MongoDB additional query parameter that might result in exposure of more private information.
 
-Performing the same steps as mentioned in the SANS penetration testing, while it displays all of our publication name, we found out that to our best knowledge that noSQL injection through subscription is not possible. This is done by preventing any parameter input for our subscription call. 
+`Meteor.subscribe('list', {$gt: ''})`
+
+Shown above is sample injection through subscription from the SANS page, {$gt: ''} is MongoDB query tag that willfetch document that has value of an attribute greater than empty string. this might result in more information to be fetched than intended
+
+Performing the same steps as mentioned in the SANS penetration testing, while it displays all of our publication name, we found out that to our best knowledge that noSQL injection through subscription is not possible. This is done by preventing any parameter input for our subscription call,as seen below. 
+
+`Meteor.subscribe('list')`
 
 However, it is still possible that similar NoSQL injection still be done through our function call when user is using our app’s feature. Hence, we are still required to do more thorough input sanitizing by performing input type checking and more rigorous testing.  
 
