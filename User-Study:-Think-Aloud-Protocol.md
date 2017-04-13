@@ -14,7 +14,6 @@ We approached five different Computer Science students from different years, gen
 
 # Study
 ## Male, Year Two from Junior College
-### Experience
 * He mentioned a display issue on Safari, there was a misalignment.
 * Was not sure that he was supposed to register or just log in
 * Appreciates the straightforward interface, users know what they are supposed to do
@@ -22,13 +21,33 @@ We approached five different Computer Science students from different years, gen
 * Happy with the response
 * Got shocked with the redirecting system (rerouting) after users are logged in
 * Comments that "Untitled" study planner tab was not clear enough to be renamed
-* Was expecting
-
-### Evaluation
+* Was expecting the blank page to be the current year, not his first year.
+* Happy with the search tool, code and name
+* Took a long time to recall the past modules that he had taken
+* Confused after typing his module, not sure what to do after filling up his plan
+* He was not sure how to continue even after pressing the Requirements Tab
+* Comment that the alphabets of the module code could be bolded (**cs**1010)
+* Log out button not clear
+* Not able to see GER Options
+* Was hoping that modules details could be seen not just by hovering, but by clicking as well.
+* Comment that mounting information should be arranged in the order of future
+* Suggest having more customisable layout for viewing module fulfilment
 
 ## Male, Year Two from Junior College
-### Experience
-### Evaluation
+* Not sure if he is registered yet (if the log in is an existing NUS account)
+* Not a fan of having such secure password access
+* Impressed with the verification access
+* Confused with the term of Academic Cohort, prefers the use of matriculation year.
+* Accidentally pressed a wrong module plan, couldn't undo.
+* He was unable to recall the modules that he had taken
+* Appreciates that the unterface uses recall over recognition
+* Would like to have some means of error prevention, he typed CS2103, but wanted CS2103T as he typed too fast.
+* Arrangement of module code are not alphabetical, and Science II is behind Science I
+* Mentioned that CS3882 (NOC module) is not on system
+* Happy with the clarity of waiver vs exemption
+* PC1221 is not able to taken by non-O level Physics students -> not able to graduate
+* 15/16 batch does not have "Asking Question" Genre of the ULR yet
+*
 
 ## Male, Year Four from Polytechnic
 ### Experience
