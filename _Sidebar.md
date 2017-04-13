@@ -1,9 +1,8 @@
 ### Navigate the Wiki
 * [Home][home]
 * [Getting Started][getting-started]
-* [Preliminary User Study][prelim-user-study]
 * [Software Requirements][requirements]
-  * [Requirements Analysis (Preliminary User Survey)][prelim-survey]
+  * [Preliminary User Study][prelim-user-study]
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
 * [Database Design E-R Diagram][database]
