@@ -1,10 +1,16 @@
 # Welcome to the wiki of **NUS Oracle**!
-> A NUS Study Planner web application
+> A one-stop platform for all your CS study planning needs!
 
-### What we do
+### Who we are
 We're students from the NUS School of Computing working on our CS3283/4 Media Technology Project.   
-    
-We've built a web application that assists students in crafting their study plan for their 4-year candidature in our faculty. Our web application allows you to check if your study plan fits the CS graduation criteria. It also gives you up-to-date module prerequisites, preclusions, co-requisites and availability information of all NUS modules to better help you plan your schedule for a semester.
 
-Coming up with a 4-year study plan can be a gruelling process, especially for junior students who may not necessarily be familiar with the school's degree framework. So, we hope that students will find our web app useful and have more ease of mind in planning for their study at the NUS School of Computing.
+### What we are
+We've built a web application that assists students in crafting their study plan for their 4-year candidature in SoC. Our web application allows you to check if your study plan fits the CS graduation criteria. It also gives you up-to-date module prerequisites, preclusions, co-requisites and availability information of all NUS modules to better help you plan your semester!
+
+### Why NUS Oracle?
+Coming up with a 4-year study plan can be a gruelling process.
+
+Junior students may not be entirely familiar with the school's graduation requirements and senior students may want to try out different study plans to pursue different focus areas and interests. NUS Oracle follows you through your study planning process and lets you check graduation requirements, view interesting NUS modules and save all your study plans in one place. 
+
+We hope that students will find our web app useful and have more ease of mind in planning for their study at the NUS School of Computing.
 
