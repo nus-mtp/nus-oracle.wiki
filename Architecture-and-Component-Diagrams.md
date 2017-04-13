@@ -17,7 +17,7 @@ This component manages the user accounts in NUS Oracle. It handles validation of
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/Profile_Component.png|alt=Profile Component]]
 
 ### UI Student View Component
-This is UI's component hierarchy diagram. Our Student View component manages the entire front-end of NUS Oracle and we made it using the ReactJS library. If you are a seasoned ReactJS developer, you will be able to find this simple component hierarchy diagram useful for planning how to contribute to NUS Oracle's front-end development.
+This is UI's component hierarchy diagram. Our Student View component manages the entire front-end of NUS Oracle and we made it using the ReactJS library. If you are a seasoned ReactJS developer, you will be able to find this simple component hierarchy diagram useful for getting an understanding of how the React components were organized.
 
 [[https://github.com/nus-mtp/nus-oracle/blob/master/wiki/images/Architecture_component_diagrams/UI_Component_Hierarchy.png|alt=Student ]]
 
