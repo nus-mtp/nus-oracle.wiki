@@ -64,9 +64,9 @@ If the subscription-publication method is not handled correctly, especially for 
 
 `Meteor.subscribe('list', {$gt: ''})`
 
-Shown above is sample injection through subscription from the SANS page, `{$gt: ''}` is MongoDB query tag that willfetch document that has value of an attribute greater than empty string. this might result in more information to be fetched than intended
+Shown above is sample injection through subscription from the SANS page, `{$gt: ''}` is MongoDB query tag that will fetch document that has value of an attribute greater than empty string. this might result in more information to be fetched than intended
 
-Performing the same steps as mentioned in the SANS penetration testing, while it displays all of our publication name, we found out that to our best knowledge that noSQL injection through subscription is not possible. This is done by preventing any parameter input for our subscription call,as seen below. 
+To our best knowledge, noSQL injection through subscription is not possible in our application. This is done by preventing any parameter input for our subscription call, as seen below. 
 
 `Meteor.subscribe('list')`
 
