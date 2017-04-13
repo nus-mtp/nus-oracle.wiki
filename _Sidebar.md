@@ -6,23 +6,36 @@
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
 * [Database Design E-R Diagram][database]
-* UI Report
+* UI
   * [UI Design (Sketches)][ui-sketches]
   * [UI Design (Screenshots)][ui-screenshots]
+* Robustness
+  * [Load Testing Report][load-testing]
+  * [Security][security]
+* Usability
   * [Nielsen's 10 Heuristics][nielsen-survey]
   * [System Usability Survey][sus]
 * [Work Log][work-log]
 
 [home]: https://github.com/nus-mtp/nus-oracle/wiki
+
 [getting-started]: https://github.com/nus-mtp/nus-oracle/wiki/getting-started
-[prelim-user-study]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Study-Report
+
 [requirements]: https://github.com/nus-mtp/nus-oracle/wiki/software-requirements
+[prelim-user-study]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Study-Report
 [abuser]: https://github.com/nus-mtp/nus-oracle/wiki/Abuser-Stories
+
 [architecture]: https://github.com/nus-mtp/nus-oracle/wiki/Architecture-and-Component-Diagrams
+
 [database]: https://github.com/nus-mtp/nus-oracle/wiki/ER-Diagram
+
 [ui-sketches]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Sketches)
+
+[load-testing]: https://github.com/nus-mtp/nus-oracle/wiki/Load-Testing
+[security]: https://github.com/nus-mtp/nus-oracle/wiki/Security
+
 [ui-screenshots]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Screenshots)
-[work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
-[prelim-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Preliminary-User-Survey
 [nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
 [sus]: https://github.com/nus-mtp/nus-oracle/wiki/System-Usability-Scale-Survey
+
+[work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
