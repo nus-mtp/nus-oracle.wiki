@@ -15,6 +15,7 @@
 * Usability
   * [Nielsen's 10 Heuristics][nielsen-survey]
   * [System Usability Survey][sus]
+  * [Think Aloud Protocol][tap]
 * [Work Log][work-log]
 
 [home]: https://github.com/nus-mtp/nus-oracle/wiki
@@ -37,5 +38,6 @@
 [ui-screenshots]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Screenshots)
 [nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
 [sus]: https://github.com/nus-mtp/nus-oracle/wiki/System-Usability-Scale-Survey
+[tap]: https://github.com/nus-mtp/nus-oracle/wiki/Think-Aloud-Protocol
 
 [work-log]: https://github.com/nus-mtp/nus-oracle/wiki/Project-Work-Log
