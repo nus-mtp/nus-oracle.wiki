@@ -1,6 +1,20 @@
 # Table Of Contents  
-[Introduction](#1-introduction)      
-[Demographic of Survey](#2-demographic-of-survey)  
+[Introduction](#introduction)      
+
+**Study**  
+[User #1](#user-1-male-year-two-from-junior-college)   
+[User #2](#user-2-male-year-two-from-junior-college) 
+[User #3](#user-3-male-year-four-from-polytechnic) 
+[User #4](#user-4-female-year-three-from-polytechnic) 
+[User #5](#user-5-male-year-three-from-junior-college)   
+
+**Overall Evaluation**  
+[Security](#security)     
+[Setting up of module planner](#setting-up-of-module-planner)   
+[Prompt guide](#prompt-guide)   
+[UI bug](#ui-bug)   
+[Sidebar interactions with main dashboard](#sidebar-interactions-with-main-dashboard) 
+[Positive support](#positive-support)     
 
 # Introduction
 
@@ -17,7 +31,7 @@ Task:
 We approached five different Computer Science students from different years, gender and backgrounds.
 
 # Study
-## User #1: 1Male, Year Two from Junior College
+## User #1: Male, Year Two from Junior College
 * He mentioned a display issue on Safari, there was a misalignment.
 * Was not sure that he was supposed to register or just log in
 * Appreciates the straightforward interface, users know what they are supposed to do
@@ -105,7 +119,7 @@ Most users experience the struggle of setting up their user account because ther
 ## Prompt guide
 First-time users were unsure of what to do after setting up and are not able to see the features that are available, despite being available in the sidebar. Possible consideration to improve is to have integrated tutorials to guide users.
 
-## UI Bug
+## UI bug
 It seems that there are web platforms that are not able to fully capture our team's UI design, leading to overflow text, misalignments and scrolling issues. It is surprising to us as Meteor and React has been known for its responsive capabilities. Our team needs to pursue in further investigations.
 
 ## Sidebar interactions with main dashboard
