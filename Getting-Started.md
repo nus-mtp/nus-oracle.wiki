@@ -5,7 +5,10 @@ Whether you're someone interested in NUS Oracle's project or a wide-eyed develop
 Simply access the links on the right-hand sidebar to browse through the project's main sections.
 
 ## How to contribute
-Check out a full set of instructions about how to set up your development environment and install the necessary dependencies [here](https://github.com/nus-mtp/nus-oracle/blob/master/CONTRIBUTING.md).
+[`CONTRIBUTING.md`](https://github.com/nus-mtp/nus-oracle/blob/master/CONTRIBUTING.md) Check out a full set of instructions about how to set up your development environment [here](https://github.com/nus-mtp/nus-oracle/blob/master/CONTRIBUTING.md). We put in a set of instructions there to show you how to install the necessary dependencies as well, so if you're a developer, what're you waiting for!
+
+## Follow the latest changes!
+[`CHANGELOG.md`](https://github.com/nus-mtp/nus-oracle/blob/master/CHANGELOG.md) Check out a list of all the important features and fixes we've made throughout our code sprints [here](https://github.com/nus-mtp/nus-oracle/blob/master/CHANGELOG.md).
 
 ### Final Word
 Whether you're just a passer-by or a potential code contributor, we'd just like to thank you for taking time to check out NUS Oracle! We hope that you'll gain something from looking through NUS Oracle's documentation. 
