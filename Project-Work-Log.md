@@ -467,7 +467,9 @@
 * Refactored SearchBar to be used across ModulesCard components for better maintainability referenced by closed issues:
   * [277](https://github.com/nus-mtp/nus-oracle/issues/277) and [279](https://github.com/nus-mtp/nus-oracle/issues/279) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/fb9f4d33d9b9d1d98587b4dc1d743f9601d68eda)
   * [278](https://github.com/nus-mtp/nus-oracle/issues/278) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/42a9309f3a8799e413e0d389239cc825dcb90b59)
-* **Bugfixes** [inputting spaces in study plan name edits or form inputs throws error](https://github.com/nus-mtp/nus-oracle/issues/301) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/38c57452931aac9333aa269fe26ac5cf893b8070) and this [commit](https://github.com/nus-mtp/nus-oracle/commit/c2c0fa87a45f2fb51f16624fcb65a9fd9af88b2c), [study plan tab not selected when adding study plan](https://github.com/nus-mtp/nus-oracle/issues/293) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cc80633592315b6f7869b625d9ac69b131115934)
+* **Bugfixes** 
+  * [inputting spaces in study plan name edits or form inputs throws error](https://github.com/nus-mtp/nus-oracle/issues/301) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/38c57452931aac9333aa269fe26ac5cf893b8070) and this [commit](https://github.com/nus-mtp/nus-oracle/commit/c2c0fa87a45f2fb51f16624fcb65a9fd9af88b2c)
+  * [study plan tab not selected when adding study plan](https://github.com/nus-mtp/nus-oracle/issues/293) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cc80633592315b6f7869b625d9ac69b131115934)
 
 ## See Wenhan
 
@@ -488,6 +490,16 @@
   * [REFACTOR 15/16 and 14/15 of focus area inside grad checker](https://github.com/nus-mtp/nus-oracle/commit/7702cde8ad58c1c1b342dacc027e6f9957d65623)
 
 ## Natasha Koh Sze Sze
+* Added input validation for NUS Email and Passwords, referenced by closed issues:
+  * Component that displays list of input mistakes at issue [325](https://github.com/nus-mtp/nus-oracle/issues/325)
+  * NUS Email at this [commit](https://github.com/nus-mtp/nus-oracle/commit/a134db10108893fe9d95956ffce36e8af2bd915c)
+  * Password at issue [307](https://github.com/nus-mtp/nus-oracle/issues/307) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/f381f4c716b7c2757e8910a7d5b6e1f467a57271)
+* Refactored Login, Signup and ForgetPassword components to be more modular and maintainable, referenced by closed issue [324](https://github.com/nus-mtp/nus-oracle/issues/324) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/4a1d25e49fb494645687b16a358503d9f242fde5) 
+* **Bugfixes**
+  * [Terms not offered rendered with ugly gaps](https://github.com/nus-mtp/nus-oracle/issues/305) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/8da2cf022950b4e19ea464decd31908ee36a189e)
+  * [No. of MCs shown on Module info tooltip is incorrect](https://github.com/nus-mtp/nus-oracle/issues/320) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/7886e9f7e4f466fc2b17490c124b19f83504adaf)
+  * [Module info Tooltip doesn't go away when pressing delete on a module](https://github.com/nus-mtp/nus-oracle/issues/308) referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/8da2cf022950b4e19ea464decd31908ee36a189e)
+  * [When typing long strings, the search input box goes behind other elements](https://github.com/nus-mtp/nus-oracle/issues/323) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1c66fbd8c4b6039c3252ba21060976d58273724f)
 
 ## See Wenhan
 
@@ -506,6 +518,17 @@
   * [ADD new UE calculation into AY1415](https://github.com/nus-mtp/nus-oracle/commit/040d3bff3f7c5b75e39502af69f16113ee76da42)
 
 ## Natasha Koh Sze Sze
+* Added 'Add' study plan template component, continued from skeleton by Wenhan, referenced by closed issues:
+  * [335](https://github.com/nus-mtp/nus-oracle/issues/335) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/94c4c33052b3dd1d8aaa737db85026e7013837ff)
+  * [338](https://github.com/nus-mtp/nus-oracle/issues/338), this [commit](https://github.com/nus-mtp/nus-oracle/commit/1237866add4a1c4eed328b9a966d7aeab88cb637) and this [commit](https://github.com/nus-mtp/nus-oracle/commit/94c4c33052b3dd1d8aaa737db85026e7013837ff)
+* Added MCsCounter for graduation checker on the left sidebar, referenced by closed issues:
+  * [350](https://github.com/nus-mtp/nus-oracle/issues/350) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/e70cc046da32f278226ee1f936d8834f6c6aec48)
+* Added 'Duplicate' study plan functionality, referenced by closed issue:
+  * [348](https://github.com/nus-mtp/nus-oracle/issues/348) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/2a8abdc17c6c1025b28f1167613e9d249d2c8c39)
+* **Bug Fixes**
+  * [Tab selection problem from study plan template buttons](https://github.com/nus-mtp/nus-oracle/issues/345) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/eede5da7cc6de06202b967ebd923c8f992068c88)
+  * [Mixcase passwords weren't properly checked](https://github.com/nus-mtp/nus-oracle/issues/355) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/3a2f3aaef42bd2cd6a713fd5e61df83018fc47cc)
+  * [Made error messages clearer](https://github.com/nus-mtp/nus-oracle/issues/354) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/ccbfde51e2730aeda02a9db0966d8c14f94f71c5)
 
 ## See Wenhan
 
