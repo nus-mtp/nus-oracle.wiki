@@ -6,9 +6,9 @@
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
 * [Database Design E-R Diagram][database]
-* UI
-  * [UI Design (Sketches)][ui-sketches]
-  * [UI Design (Screenshots)][ui-screenshots]
+* UI Design
+  * [Sketches][ui-sketches]
+  * [Screenshots][ui-screenshots]
 * Efficiency & Robustness
   * [Load Testing][load-testing]
   * [Security][security]
@@ -31,11 +31,11 @@
 [database]: https://github.com/nus-mtp/nus-oracle/wiki/ER-Diagram
 
 [ui-sketches]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Sketches)
+[ui-screenshots]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Screenshots)
 
 [load-testing]: https://github.com/nus-mtp/nus-oracle/wiki/Load-Testing
 [security]: https://github.com/nus-mtp/nus-oracle/wiki/Security
 
-[ui-screenshots]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Screenshots)
 [nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
 [sus]: https://github.com/nus-mtp/nus-oracle/wiki/System-Usability-Scale-Survey
 [tap]: https://github.com/nus-mtp/nus-oracle/wiki/Think-Aloud-Protocol
