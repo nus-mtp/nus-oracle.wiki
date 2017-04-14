@@ -446,7 +446,7 @@
 
 ## Brandon Swee Yee
 * Started documentation of INSTALL.md and CONTRIBUTING.md
-* Update Architecture diagram
+* Updated Architecture diagram
 * Updated Performance report in wiki
 * Refactored the code as referenced in the following commits
   * [REFACTOR student logic controllers into a single location](https://github.com/nus-mtp/nus-oracle/commit/61c65474c3b7c6795e87107e328afab0b64d612a)
