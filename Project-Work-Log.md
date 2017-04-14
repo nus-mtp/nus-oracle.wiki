@@ -375,7 +375,7 @@
 * Continued to work on AY14/15 graduation checker in the following commits
   * Closed issue [267](https://github.com/nus-mtp/nus-oracle/issues/266) with commit [ADD ULR check for AY 14/15](https://github.com/nus-mtp/nus-oracle/commit/7290c7c919abe68ea6ba4a8243e89b2184b26ecd)
   * Closed issue [300](https://github.com/nus-mtp/nus-oracle/issues/300) with this commit [ADD fulfilment requirements to AY 1415 using a script](https://github.com/nus-mtp/nus-oracle/commit/2e24f25cde8ee1c9ddf3d467d907a7ed97a68be1)
-* Refactored code as referenced in this commit
+* Refactored code as referenced in the following commits
   * [REFACTOR AY1617 grad checker handler away from focus area ui conversion on check](https://github.com/nus-mtp/nus-oracle/commit/1ecb2563a65502baeb6bd361e3b43c3cb94e9c86)
   * [REFACTOR 15/16 and 14/15 of focus area inside grad checker](https://github.com/nus-mtp/nus-oracle/commit/7702cde8ad58c1c1b342dacc027e6f9957d65623)
 
@@ -410,6 +410,13 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
+* Started documentation of INSTALL.md and CONTRIBUTING.md
+* Update Architecture diagram
+* Refactored the code as referenced in the following commits
+  * [REFACTOR student logic controllers into a single location](https://github.com/nus-mtp/nus-oracle/commit/61c65474c3b7c6795e87107e328afab0b64d612a)
+  * [REFACTOR database conversion files](https://github.com/nus-mtp/nus-oracle/commit/156abb6bd513caf31e58b1004ab18b7e80486629)
+  * [REFACTOR relevant folders to profile](https://github.com/nus-mtp/nus-oracle/commit/14c65c6bd20873d1f93b80ea4dab15170f807c3e)
+  * [REFACTOR AcademicCohort to a consistent naming convention](https://github.com/nus-mtp/nus-oracle/commit/1ae2ee86a96540409fc53c71433b2a0587cc09ee)
 
 ## Natasha Koh Sze Sze
 
