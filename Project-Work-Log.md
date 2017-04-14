@@ -459,6 +459,15 @@
 * Closed issue [268](https://github.com/nus-mtp/nus-oracle/issues/268) as referenced in commit [ADD duplicate planner given planner ID](https://github.com/nus-mtp/nus-oracle/commit/f2dd678b2cbd2bb2610dd17d6cd3d001be8677a2)
 
 ## Natasha Koh Sze Sze
+* Added module information tooltip onHover on every module, referenced by closed issues:
+  * [141](https://github.com/nus-mtp/nus-oracle/issues/141) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/66d0e9d65cf9514204842d24126d947a50465770)
+  * [144](https://github.com/nus-mtp/nus-oracle/issues/144) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/3ddb312280c5b6be126796b26bd0a410fa266a30)
+* Refactored ModulesCard to be used in Sidebar as well as Study Plan dashboard for better maintainability referenced by closed issues:
+  * [289](https://github.com/nus-mtp/nus-oracle/issues/289) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/ec74d55529b43d33c39a6fa1889cd72ff83c3bba)
+* Refactored SearchBar to be used across ModulesCard components for better maintainability referenced by closed issues:
+  * [277](https://github.com/nus-mtp/nus-oracle/issues/277) and [279](https://github.com/nus-mtp/nus-oracle/issues/279) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/fb9f4d33d9b9d1d98587b4dc1d743f9601d68eda)
+  * [278](https://github.com/nus-mtp/nus-oracle/issues/278) referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/42a9309f3a8799e413e0d389239cc825dcb90b59)
+* **Bugfixes** [inputting spaces in study plan name edits or form inputs throws error](https://github.com/nus-mtp/nus-oracle/issues/301) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/38c57452931aac9333aa269fe26ac5cf893b8070) and this [commit](https://github.com/nus-mtp/nus-oracle/commit/c2c0fa87a45f2fb51f16624fcb65a9fd9af88b2c), [study plan tab not selected when adding study plan](https://github.com/nus-mtp/nus-oracle/issues/293) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cc80633592315b6f7869b625d9ac69b131115934)
 
 ## See Wenhan
 
