@@ -1,6 +1,5 @@
 **Change Log** lists down features that are implemented after every each week sprint and is **visible** from the web page. 
 
-## Pre CA 2 SPRINT
 ### Week 5
 * **Dashboard**
     - Static UI skeleton 
@@ -40,7 +39,9 @@
 * **Database** 
    - Added Meteor.Users collection from the meteor package. 
    - Connected Meteor.Users with Student Collection. Upon successful creation and set up, User will have their respective Student's document
-   - Added Academic Cohort Collection 
+   - Added Academic Cohort Collection and Schema.
+   - Added Focus Area Collection and Schema. 
+   - Added Modul Fulfilment Collection and Schema.
    - Populated Server side DB with sample Computer Science Module. 
 ### WEEK 8
 * **General** 
@@ -76,8 +77,61 @@
     - Updated waived and exempted module explanation. 
 * **DataBase** 
     - Populated the database with information about graduation requirement, focus area and module equivalence to prepare for graduation checker   
-## Post-CA 2 Sprint
+
 ### WEEK 10
+* **General**
+   - Fixed Bugs where pressing 'ESC' key caused an error to be displayed
+* **User Profile** 
+    - Update Password verification to strengthen User's password security. 
+* **Student Planner** 
+    - Hovering on Module now also displayed module information.
+    - Fixed Bug for dropdown caret appearing on top right hand corner.
+    - Changing User's Academic Cohort will update planner Academic Year. 
+* **Sidebar** 
+    - Profile Tab 
+        - Supported changing password from profile tab 
+    - **Graduation Checker** 
+        - Graduation Checker is live!
+        - Supported Checking for graduation of cohort 16/17 and 15/16
+* **Database** 
+   - Updated Focus Area schema to support graduation checker logic 
+   - Parsed ULR information for academic cohort from 15/16 onwards and stored it in the module equivalence collection
 ### WEEK 11
+* **Log-In Page** 
+    - Refined Email Verifier 
+    - Added warning for unsafe password. 
+* **Graduation Checker** 
+    - Fixed Bugs where some modules that are able to fulfill module listed under graduation checker is not recognized
+* **Student Planner** 
+    - Fixed bug where module MCs are displayed wrongly in the module information 
+    - Fixed bug where Term offered are displayed wrongly in the module information 
+    - Fixed bug where deleting module still display its information 
+    - Fixed bug where modules that is not offered at all will display empty terms 
+* **Database** 
+    - Parsed ULR information for Academic Cohort before 15/16 and stored it in the module equivalence collection
 ### WEEK 12
+* **General** 
+    - Implemented Loader for some process that makes awhile to complete
+    - Edited Comments on Alerts displayed on various user interaction
+* **User Profile** 
+    - Fixed bug where email verifier does not work as intended. Thanks Daphne!
+    - Updated alert when changing password fails to display reasons for failure.  
+* **Student Planner** 
+    - Added options to select Suggested Planners based on information provided by the Computer Science faculty. 
+    - Added functionality to duplicate Planner.
+    - Fixed Bug where Student Planner cannot scroll 
+    - Fixed Bug where semester is not shown on module cards
+    - Fixed Bug where Planner tabs are hidden when any UI dropdown element is partially hidden.
+* **Graduation Checker** 
+   - Fixed Bug where counting for module level 4000 and above does not take into account modules in other focus area.
+   - Updated Calculation for Unrestriced Electives
+* **Sidebar** 
+    - Profile Tab 
+        - Updated Waived/Exempted Module description
+        - Renamed heading to be more personalized. 
+    - Graduation Check Tab 
+        - Graduation Check Tab now display total MCs accumulated from the planner 
+* **DataBase** 
+    - Fixed bug when parsing information for the suggested planners do not immediately delete the previous version of suggested planners in the cohort. 
+    - Updated the module parser to manually added missing module from nusmod.
 ### WEEK 13
