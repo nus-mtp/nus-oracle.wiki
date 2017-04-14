@@ -120,7 +120,7 @@
     - Added options to select Suggested Planners based on information provided by the Computer Science faculty. 
     - Added functionality to duplicate Planner.
     - Fixed Bug where Student Planner cannot scroll 
-    - Fixed Bug where semester is not shown on module cards
+    - Fixed Bug where semester is not shown on module information
     - Fixed Bug where Planner tabs are hidden when any UI dropdown element is partially hidden.
 * **Graduation Checker** 
    - Fixed Bug where counting for module level 4000 and above does not take into account modules in other focus area.
@@ -129,9 +129,14 @@
     - Profile Tab 
         - Updated Waived/Exempted Module description
         - Renamed heading to be more personalized. 
-    - Graduation Check Tab 
+    - **Graduation Check Tab** 
         - Graduation Check Tab now display total MCs accumulated from the planner 
 * **DataBase** 
     - Fixed bug when parsing information for the suggested planners do not immediately delete the previous version of suggested planners in the cohort. 
     - Updated the module parser to manually added missing module from nusmod.
 ### WEEK 13
+* **Graduation Checker** 
+    - Fixed bug on graduation checker calculation 
+    - Fixed bug where some modules are not recognized to replace the modules listed on graduation requirement
+* **User Profile** 
+    - Update selection of the Academic Cohort to only display Academic Cohort supported by the application 
