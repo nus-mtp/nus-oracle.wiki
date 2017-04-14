@@ -350,6 +350,14 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
+* Fix various bugs in graduation checker as referenced in the following commits
+  * [FIX gradchecker focus area to follow a proper format]
+  * [FIX focus area calculation grad requirement for at least 4K modules](https://github.com/nus-mtp/nus-oracle/commit/bef19554c8c6dad55266f9e261737afbc95c301e)
+* Added graduation checker for AY15/16 and AY14/15 as referenced in the following commits
+  * Close issue [266](https://github.com/nus-mtp/nus-oracle/issues/266) with the commit [ADD an entire 15/16 graduation requirement check without testing](https://github.com/nus-mtp/nus-oracle/commit/0260167929c1bba670b39f82a80eb8765d905bb7)
+  * [ADD modified 14/15 graduation requirements](https://github.com/nus-mtp/nus-oracle/commit/270e0b13243c3dbd813ce49ff67d490e69654895)
+  * [ADD test cases for AY1415 grad requirements](https://github.com/nus-mtp/nus-oracle/commit/eead37939296fb01ee24d0b88e8ba235b35c7f71)
+* Closed issue [268](https://github.com/nus-mtp/nus-oracle/issues/268) as referenced in commit [ADD duplicate planner given planner ID](https://github.com/nus-mtp/nus-oracle/commit/f2dd678b2cbd2bb2610dd17d6cd3d001be8677a2)
 
 ## Natasha Koh Sze Sze
 
@@ -364,6 +372,12 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
+* Continued to work on AY14/15 graduation checker in the following commits
+  * Closed issue [267](https://github.com/nus-mtp/nus-oracle/issues/266) with commit [ADD ULR check for AY 14/15](https://github.com/nus-mtp/nus-oracle/commit/7290c7c919abe68ea6ba4a8243e89b2184b26ecd)
+  * Closed issue [300](https://github.com/nus-mtp/nus-oracle/issues/300) with this commit [ADD fulfilment requirements to AY 1415 using a script](https://github.com/nus-mtp/nus-oracle/commit/2e24f25cde8ee1c9ddf3d467d907a7ed97a68be1)
+* Refactored code as referenced in this commit
+  * [REFACTOR AY1617 grad checker handler away from focus area ui conversion on check](https://github.com/nus-mtp/nus-oracle/commit/1ecb2563a65502baeb6bd361e3b43c3cb94e9c86)
+  * [REFACTOR 15/16 and 14/15 of focus area inside grad checker](https://github.com/nus-mtp/nus-oracle/commit/7702cde8ad58c1c1b342dacc027e6f9957d65623)
 
 ## Natasha Koh Sze Sze
 
@@ -376,6 +390,12 @@
 ## Antonius Satrio Triatmoko
 
 ## Brandon Swee Yee
+* Prepared presentation script for presentation
+* Set up vagrant environment for contributors
+* Began to look into JMeter testing and setting up Blazemeter
+* Closed issue [265](https://github.com/nus-mtp/nus-oracle/issues/265) as referenced in the following commits
+  * [ADD proper UE checking for AY1516](https://github.com/nus-mtp/nus-oracle/commit/c1a2c7fc6db7ee518f5dbb1d1a973be01f8fc3ce)
+  * [ADD new UE calculation into AY1415](https://github.com/nus-mtp/nus-oracle/commit/040d3bff3f7c5b75e39502af69f16113ee76da42)
 
 ## Natasha Koh Sze Sze
 
