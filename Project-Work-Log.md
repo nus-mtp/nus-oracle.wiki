@@ -345,6 +345,7 @@
 
 # Week 10 (20 Mar - 24 Mar)
 ## Adrian Chan Ee Ray
+* [Implemented loader screens for several pages] Closed issue [280 , 281](https://github.com/nus-mtp/nus-oracle/issues/280), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d02dc7f5fb8b725dfcb57d593948793e380f39df)
 
 ## Antonius Satrio Triatmoko
 
@@ -356,6 +357,8 @@
 
 # Week 11 (27 Mar - 31 Mar)
 ## Adrian Chan Ee Ray
+* Planned, sourced NUS Oracle promotional content
+* [Fixed email bugs] Closed issue [316](https://github.com/nus-mtp/nus-oracle/issues/316), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f84ef2b8e4f8dcd2f3757763fd72c18709baedf7)
 
 ## Antonius Satrio Triatmoko
 
@@ -367,6 +370,7 @@
 
 # Week 12 (3 Apr - 7 Apr)
 ## Adrian Chan Ee Ray
+* Produced NUS Oracle promotional content
 
 ## Antonius Satrio Triatmoko
 
@@ -378,6 +382,9 @@
 
 # Week 13 (10 Apr - 14 Apr)
 ## Adrian Chan Ee Ray
+* Extended NUS Oracle promotional content for report submission
+* Completed Think Aloud Protocol User Evaluation
+* Documented preliminary user study
 
 ## Antonius Satrio Triatmoko
 
