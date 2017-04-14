@@ -102,6 +102,7 @@
 * **Log-In Page** 
     - Refined Email Verifier. 
     - Added warning for unsafe password. 
+    - Added support to press 'Enter' on log in page to log in instead of pressing the log-in button
 * **Graduation Checker** 
     - Fixed Bugs where some modules that are able to fulfill module listed under graduation checker is not recognized
 * **Student Planner** 
