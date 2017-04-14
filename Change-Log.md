@@ -1,3 +1,5 @@
+### This was a CHANGELOG done by Satrio1610, but this has since been moved to CHANGELOG.md in master branch by Natasha - 14 April, 9.33pm
+
 **Change Log** lists down features that are implemented after every each week sprint and is **visible** from the web page. 
 
 ### Week 5
