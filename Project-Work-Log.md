@@ -344,9 +344,45 @@
 * [Added better explanation for Waived and Exempted modules] Closed issue [235](https://github.com/nus-mtp/nus-oracle/issues/235)
 
 # Week 10 (20 Mar - 24 Mar)
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+
+## Natasha Koh Sze Sze
+
+## See Wenhan
 
 # Week 11 (27 Mar - 31 Mar)
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+
+## Natasha Koh Sze Sze
+
+## See Wenhan
 
 # Week 12 (3 Apr - 7 Apr)
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+
+## Natasha Koh Sze Sze
+
+## See Wenhan
 
 # Week 13 (10 Apr - 14 Apr)
+## Adrian Chan Ee Ray
+
+## Antonius Satrio Triatmoko
+
+## Brandon Swee Yee
+
+## Natasha Koh Sze Sze
+
+## See Wenhan
