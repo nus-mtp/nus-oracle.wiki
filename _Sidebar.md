@@ -10,7 +10,7 @@
   * [UI Design (Sketches)][ui-sketches]
   * [UI Design (Screenshots)][ui-screenshots]
 * Robustness
-  * [Load Testing Report][load-testing]
+  * [Load Testing][load-testing]
   * [Security][security]
 * Usability
   * [Nielsen's 10 Heuristics][nielsen-survey]
