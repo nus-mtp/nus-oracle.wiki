@@ -9,7 +9,7 @@
 * UI
   * [UI Design (Sketches)][ui-sketches]
   * [UI Design (Screenshots)][ui-screenshots]
-* Robustness
+* Efficiency & Robustness
   * [Load Testing][load-testing]
   * [Security][security]
 * Usability
