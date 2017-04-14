@@ -13,20 +13,20 @@
     - Side Bar planned tabs are set up. Users are able to navigate between tabs 
     - Provided Skeleton UI Component for Graduation Requirement Checker 
 * **Database**
-    - Server-side DB is set up. Application now can communicate with the database at the server side. 
+    - Server-side DB was set up. Application now could communicate with the database at the server side. 
     - Added Student Schema 
 ### WEEK 7
 * **Log In Page** 
     - New Log In Page for User to Log In and Sign up. Users will be led to log in page if not signed in.
 * **User Profile**
     - Application now required Users to sign up to use the complete features.
-    - Support check if User signed up with NUS email - Only email ending with '@u.nus.edu' can sign up for the application.
+    - Supportted check if User signed up with NUS email - Only email ending with '@u.nus.edu' can sign up for the application.
 * **First Time SetUp** 
     - Application required first time User to set up the following Data: Academic Year, Course Major, and Previous Education
 * **Student Planners**
-    - Support Addition and Deletion of Study Planner.
-    - Support Addition and Deletion of new Academic Row in Study Planner.
-    - Support Addition, Deletion and Searching of Module to Study Planner. 
+    - Supported Addition and Deletion of Study Planner.
+    - Supported Addition and Deletion of new Academic Row in Study Planner.
+    - Supported Addition, Deletion and Searching of Module to Study Planner. 
 * **DashBoard Sidebar**
     - Profile Tab
         - Profile Tab now display User's email
@@ -41,19 +41,19 @@
    - Added Meteor.Users collection from the meteor package. 
    - Connected Meteor.Users with Student Collection. Upon successful creation and set up, User will have their respective Student's document
    - Added Academic Cohort Collection 
-   - Populate Server side DB with sample Computer Science Module. 
+   - Populated Server side DB with sample Computer Science Module. 
 ### WEEK 8
 * **General** 
-   - Fix bug where user can be directed to the app page even though they are not logged in 
+   - Fixed bug where user can be directed to the app page even though they are not logged in 
 * **Student Planner**
-   - Add Warning when User wants to delete Study Plan
-   - Fix Bug where academic year planner always shows 1 year ahead than it should 
-   - Fix Bug where caret button still appears when editing study plan name
-   - Fix Bug where dropdown on study plan options is out-of-place
-   - Update the Addition and Deletion Academic Year button to be less conspicuous.
-   - Update 'Change' text on Study plan to 'Rename'
+   - Added Warning when User wants to delete Study Plan
+   - Fixed Bug where academic year planner always shows 1 year ahead than it should 
+   - Fixed Bug where caret button still appears when editing study plan name
+   - Fixed Bug where dropdown on study plan options is out-of-place
+   - Updated the Addition and Deletion Academic Year button to be less conspicuous.
+   - Updated 'Change' text on Study plan to 'Rename'
 * **Dashboard Sidebar**
-   - Fix Bug where side panel disappear when resizing windows 
+   - Fixed Bug where side panel disappear when resizing windows 
    - Added react tool tip component to exempted and waived modules to provide explanation
    - Removed Placeholder Tabs
    - Updated Module Searchbar for waived/exempted modules of users.
@@ -63,15 +63,15 @@
    - Module Collection Database used Module information from NUSMOD. Thanks Adrian!
 ### WEEK 9
 * **User Profile**
-    - Fix Bug where user profile cannot be verified when user is still signed in and want to go to the dashboard directly 
+    - Fixed Bug where user profile cannot be verified when user is still signed in and want to go to the dashboard directly 
     - Verification email to verify user will now be sent upon Sign Up.
-    - Add support for changing forgotten password in both front page and user's dashboard. 
+    - Added support for changing forgotten password in both front page and user's dashboard. 
 * **Student Planner** 
-    - Update module search bar logic to support searching by module name 
-    - Add Cancel Button in the pop up window when deleting planner
-    - Add text for addition of Academic Row button at the bottom
-    - Update Dropdown caret on planner tab to be always visible.
-    - Fix Bug where Swap and Rename icon are swapped. 
+    - Updated module search bar logic to support searching by module name 
+    - Added Cancel Button in the pop up window when deleting planner
+    - Added text for addition of Academic Row button at the bottom
+    - Updated Dropdown caret on planner tab to be always visible.
+    - Fixed Bug where Swap and Rename icon are swapped. 
 * **Sidebar** 
     - Updated waived and exempted module explanation. 
 * **DataBase** 
