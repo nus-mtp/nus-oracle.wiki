@@ -62,9 +62,10 @@
    - Styled Graduation Requirement List 
 * **Database**
    - Module Collection Database used Module information from NUSMOD. Thanks Adrian!
+
 ### WEEK 9
 * **User Profile**
-    - Fixed Bug where user profile cannot be verified when user is still signed in and want to go to the dashboard directly 
+    - Fixed Bug where user profile cannot be verified when user is still signed in and wanted to go to the dashboard directly 
     - Verification email to verify user will now be sent upon Sign Up.
     - Added support for changing forgotten password in both front page and user's dashboard. 
 * **Student Planner** 
@@ -96,9 +97,10 @@
 * **Database** 
    - Updated Focus Area schema to support graduation checker logic 
    - Parsed ULR information for academic cohort from 15/16 onwards and stored it in the module equivalence collection
+
 ### WEEK 11
 * **Log-In Page** 
-    - Refined Email Verifier 
+    - Refined Email Verifier. 
     - Added warning for unsafe password. 
 * **Graduation Checker** 
     - Fixed Bugs where some modules that are able to fulfill module listed under graduation checker is not recognized
@@ -109,9 +111,11 @@
     - Fixed bug where modules that is not offered at all will display empty terms 
 * **Database** 
     - Parsed ULR information for Academic Cohort before 15/16 and stored it in the module equivalence collection
+    - Parsed suggested planner for 15/16 cohort and 16/17 cohort based on information provided in the computer science page.
+
 ### WEEK 12
 * **General** 
-    - Implemented Loader for some process that makes awhile to complete
+    - Implemented Loader for some process that takes awhile to complete
     - Edited Comments on Alerts displayed on various user interaction
 * **User Profile** 
     - Fixed bug where email verifier does not work as intended. Thanks Daphne!
