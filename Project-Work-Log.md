@@ -562,16 +562,16 @@
   * [here](https://github.com/nus-mtp/nus-oracle/commit/794df7c2772f168a47e250cdabcff79ecc93caa1), [here](https://github.com/nus-mtp/nus-oracle/commit/794df7c2772f168a47e250cdabcff79ecc93caa1), [here](https://github.com/nus-mtp/nus-oracle/commit/6b647221e7e3dd3281107d15cbe2eb0e9e368b2c), [here](https://github.com/nus-mtp/nus-oracle/commit/b5d42347df8133dff6e5e16ac2d7f0f6dd87b6fd), [here](https://github.com/nus-mtp/nus-oracle/commit/5b17dffee0ad2c9fef46211c77a617c7fcecd6ec) and [here](https://github.com/nus-mtp/nus-oracle/commit/44af0d39c49545cef5201c7b358724d3ed130fec). 
   * These are very minor code changes, but a lot of time was spent researching on the bug fixes and issues in the React GitHub community.
 * UI Testing for maintainability in the future, referenced by commits:
-  * <Button> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/5e7c0ce8034fe6a94d643675276b1dcadfd2972d)
-  * <IconButton> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/c77f1a3bbe942ffc5a03d3650334d93785f225b0)
-  * <TranslucentOverlay> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/1bf434260b94f12ee809df15e5d06e560f0f671a)
-  * <DialogContainer> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/12c7b614f6e0086379350946cd1b792b43a096f1)
-  * <ModuleInfoTooltip> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/3cd425863bed85f8fccd8f337139eacc5873f90f)
-  * <FormInputErrorBox> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/654d22e9d80cf4ecb12ccdf392f9c541faf54cd4)
-  * <AcadYrRow> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/7e173f89a309a23b8f9ffb3d5afa39f16ef45e4f)
-  * <AddNewPlanner> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/b69cc487739af5b2626ad3bf87d11d489ba5d0ae)
-  * <Tab> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/bf53fafc53e1e72e979c85cdf80befbc92312139)
-  * <TabbedContainer> at this [commit](https://github.com/nus-mtp/nus-oracle/commit/3c55333ba7f1b12ddb74f67e45569d64cfb18852)
+  * `<Button>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/5e7c0ce8034fe6a94d643675276b1dcadfd2972d)
+  * `<IconButton>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/c77f1a3bbe942ffc5a03d3650334d93785f225b0)
+  * `<TranslucentOverlay>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/1bf434260b94f12ee809df15e5d06e560f0f671a)
+  * `<DialogContainer>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/12c7b614f6e0086379350946cd1b792b43a096f1)
+  * `<ModuleInfoTooltip>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/3cd425863bed85f8fccd8f337139eacc5873f90f)
+  * `<FormInputErrorBox>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/654d22e9d80cf4ecb12ccdf392f9c541faf54cd4)
+  * `<AcadYrRow>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/7e173f89a309a23b8f9ffb3d5afa39f16ef45e4f)
+  * `<AddNewPlanner>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/b69cc487739af5b2626ad3bf87d11d489ba5d0ae)
+  * `<Tab>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/bf53fafc53e1e72e979c85cdf80befbc92312139)
+  * `<TabbedContainer>` at this [commit](https://github.com/nus-mtp/nus-oracle/commit/3c55333ba7f1b12ddb74f67e45569d64cfb18852)
 * Documentation for missed out UI components
   * For study plan template button at this [commit](https://github.com/nus-mtp/nus-oracle/commit/99e0a51f9ce5f6d9a7d130c737c1b5f88f3777c6)
 
