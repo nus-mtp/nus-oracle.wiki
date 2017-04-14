@@ -345,7 +345,7 @@
 
 # Week 10 (20 Mar - 24 Mar)
 ## Adrian Chan Ee Ray
-* [Implemented loader screens for several pages] Closed issue [280 , 281](https://github.com/nus-mtp/nus-oracle/issues/280), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d02dc7f5fb8b725dfcb57d593948793e380f39df)
+* [Resolved account locking issues for security] Closed issue [260](https://github.com/nus-mtp/nus-oracle/issues/260), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f093c99903159567f72d688a09eef86059ad1690)
 
 ## Antonius Satrio Triatmoko
 
@@ -358,6 +358,7 @@
 # Week 11 (27 Mar - 31 Mar)
 ## Adrian Chan Ee Ray
 * Planned, sourced NUS Oracle promotional content
+* [Implemented loader screens for several pages] Closed issue [280 , 281](https://github.com/nus-mtp/nus-oracle/issues/280), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/d02dc7f5fb8b725dfcb57d593948793e380f39df)
 * [Fixed email bugs] Closed issue [316](https://github.com/nus-mtp/nus-oracle/issues/316), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f84ef2b8e4f8dcd2f3757763fd72c18709baedf7)
 
 ## Antonius Satrio Triatmoko
