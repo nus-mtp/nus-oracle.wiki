@@ -152,9 +152,13 @@
 * [Allow users to modify planner name] Closed issue [61](https://github.com/nus-mtp/nus-oracle/issues/61), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/4bd07e995ce99c590f0c839c3c71e12955d1a809)
  
 ## Natasha Koh Sze Sze
-* [Set up required React classes] Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
-* [Static version of Study Plan dashboard] Closed issues [2](https://github.com/nus-mtp/nus-oracle/issues/2), [39](https://github.com/nus-mtp/nus-oracle/issues/39), [41](https://github.com/nus-mtp/nus-oracle/issues/41), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
-* [Bare minimum search bar to add modules] Closed issue [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98) referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da), [commit-98](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29), and the original search bar in its bare minimum form in [this commit](https://github.com/nus-mtp/nus-oracle/commit/fe76824fc34336d2b3954e9fb2dfaaa8630c3ab8).
+* Set up required React classes
+    * Closed issue [38](https://github.com/nus-mtp/nus-oracle/issues/38), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0eb933ac4db55ace93be4d0c9064a5a682cccae2)
+* Static version of Study Plan dashboard 
+    * Closed issues [2](https://github.com/nus-mtp/nus-oracle/issues/2), [39](https://github.com/nus-mtp/nus-oracle/issues/39), [41](https://github.com/nus-mtp/nus-oracle/issues/41), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/e0095df30900fa12c5672d9a5f3b2ac2fefac457)
+* Bare minimum search bar to add modules
+    * Closed issues [92](https://github.com/nus-mtp/nus-oracle/issues/92), [98](https://github.com/nus-mtp/nus-oracle/issues/98) referenced by [commit-92](https://github.com/nus-mtp/nus-oracle/commit/4b206937f741dcc1778097ead822dbac900284da), [commit-98](https://github.com/nus-mtp/nus-oracle/commit/b1276dfaaa46363abf5ead4b9bcc0e86c506ee29)
+    * The original search bar in its bare minimum form was done in [this commit](https://github.com/nus-mtp/nus-oracle/commit/fe76824fc34336d2b3954e9fb2dfaaa8630c3ab8)
 
 ##  See Wenhan
 * Learning ReactJS with online tutorials and examples from Natasha
@@ -189,11 +193,21 @@
   * [ADD acadYrRow now shows only modules which are available in the student's planner](https://github.com/nus-mtp/nus-oracle/commit/2a1d9b7684d13a82603b4d0c99adda7b85f687de)
 
 ## Natasha Koh Sze Sze
-* [Add module functionality with autosuggest typeahead search bar] Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) where I edited the stylings for adding a module, referenced by commits [added functioning module search bar](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f), [created event handler for adding](https://github.com/nus-mtp/nus-oracle/commit/f676fa577295d2066716feda009937a3919ac523), [added stylings and event handlers for highlighting a selected dropdown option](https://github.com/nus-mtp/nus-oracle/commit/390cd9b7e0818e54aa3911052ccb01d99a046c4e), [stylings for every dropdown option in search bar](https://github.com/nus-mtp/nus-oracle/commit/5bb8cb193ff38c397cc1b122033d6041dd4899d5)
-* [Delete module functionality] Closed issue [94](https://github.com/nus-mtp/nus-oracle/issues/94), referenced by [commit-94](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
-* [Made a reusable Icon Button component to use for future buttons with icons] Referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/74d8c00c21f7821695b51ec341c80dfeb2f18956)
-* [Bug Fixes] Referenced by commits: [Shallow copy & mutated props not allowed in React](https://github.com/nus-mtp/nus-oracle/commit/6fbd2d6b192115b428b1f35163c65ff73630482a), [Clean up comments](https://github.com/nus-mtp/nus-oracle/commit/a743e216e22fbe6cb7e375fec8c179182bca87e1), [Search Bar add event handler Bugfix](https://github.com/nus-mtp/nus-oracle/commit/f74b898833791b3bacfa970ad8189fb83f0920e9), [Search Bar scroll Bugfix](https://github.com/nus-mtp/nus-oracle/commit/cba68afb71e44608879394dd4a1631ff9137f6a9)
-* [Refactored common React components and added in-code documentation for others to reuse them easily] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/cd48488d6c3379d3b456f1caa76c96962d68fe7c)
+* Added 'Add' module functionality with autosuggest typeahead search bar
+    * Closed issue [16](https://github.com/nus-mtp/nus-oracle/issues/16) referenced by commits: 
+    * [added functioning module search bar](https://github.com/nus-mtp/nus-oracle/commit/d89a54695b17387debf1577d2903952897c0525f)
+    * [created event handler for adding modules](https://github.com/nus-mtp/nus-oracle/commit/f676fa577295d2066716feda009937a3919ac523)
+    * [added stylings and event handlers for highlighting a selected dropdown option](https://github.com/nus-mtp/nus-oracle/commit/390cd9b7e0818e54aa3911052ccb01d99a046c4e)
+    * [stylings for every dropdown option in search bar](https://github.com/nus-mtp/nus-oracle/commit/5bb8cb193ff38c397cc1b122033d6041dd4899d5)
+* Added 'Delete' module functionality 
+    * Closed issue [94](https://github.com/nus-mtp/nus-oracle/issues/94), referenced by [commit-94](https://github.com/nus-mtp/nus-oracle/commit/f19d4a91532d33b532f93088df952f4d9a6f2a42)
+* Made a reusable Icon Button component to use for future buttons with icons, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/74d8c00c21f7821695b51ec341c80dfeb2f18956)
+* **Bug Fixes** Referenced by commits: 
+    * [Shallow copy & mutated props not allowed in React](https://github.com/nus-mtp/nus-oracle/commit/6fbd2d6b192115b428b1f35163c65ff73630482a)
+    * [Clean up comments](https://github.com/nus-mtp/nus-oracle/commit/a743e216e22fbe6cb7e375fec8c179182bca87e1)
+    * [Search Bar add event handler Bugfix](https://github.com/nus-mtp/nus-oracle/commit/f74b898833791b3bacfa970ad8189fb83f0920e9)
+    * [Search Bar scroll Bugfix](https://github.com/nus-mtp/nus-oracle/commit/cba68afb71e44608879394dd4a1631ff9137f6a9)
+* Refactored common React components and added in-code documentation for others to reuse them easily, referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cd48488d6c3379d3b456f1caa76c96962d68fe7c)
 
 ## See Wenhan
 * [Created sidebar component and added necessary tabs initially planned] Closed issue [7](https://github.com/nus-mtp/nus-oracle/issues/7) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9db421ede328c313ef140af3252832e55e3b494b)
@@ -235,11 +249,29 @@
   * [REFACTOR planner, methods and module by adding more descriptive comments](https://github.com/nus-mtp/nus-oracle/commit/a28ff13c52011a3e953c09d576c87aa661b9ea63)
 
 ## Natasha Koh Sze Sze
-* [Fixed bug on Search Bar where options aren't highlighted when user hovers] Closed issues [100](https://github.com/nus-mtp/nus-oracle/issues/100), [130](https://github.com/nus-mtp/nus-oracle/issues/130), referenced by [commit-100](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b) and [commit-130](https://github.com/nus-mtp/nus-oracle/commit/2eb31c6f210c157b3357c96dbbd14721de0db7b9)
-* [Add and Delete Academic Row functionality] Closed issues [95](https://github.com/nus-mtp/nus-oracle/issues/95), [126](https://github.com/nus-mtp/nus-oracle/issues/126), referenced by these commits where [reusable button for adding/deleting was done](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f), [integrated add and delete acad yr buttons with logic](https://github.com/nus-mtp/nus-oracle/pull/125/commits/6efc9a465189cf301ba673d19d149d62f600739f)
-* [Add and Delete Study Plan functionality] Closed issues [127](https://github.com/nus-mtp/nus-oracle/issues/127), [128](https://github.com/nus-mtp/nus-oracle/issues/128), [131](https://github.com/nus-mtp/nus-oracle/issues/131), [132](https://github.com/nus-mtp/nus-oracle/issues/132) (bugfix) and [148](https://github.com/nus-mtp/nus-oracle/issues/148), referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/bf4d7927172ddf67f1387320656c341367aff73f) 
-* [CRUD Study Plan - dropdown > edit study plan name] Closed issues [163](https://github.com/nus-mtp/nus-oracle/issues/163), [164](https://github.com/nus-mtp/nus-oracle/issues/164), [167](https://github.com/nus-mtp/nus-oracle/issues/167), [168](https://github.com/nus-mtp/nus-oracle/issues/168), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/b20686c3baf25d89999d88276776f678e2d8b625)
-* [Major refactor of Study Plan React component] Closed issues [165](https://github.com/nus-mtp/nus-oracle/issues/165), [166](https://github.com/nus-mtp/nus-oracle/issues/166), referenced by this commit history in [pull request 167](https://github.com/nus-mtp/nus-oracle/pull/167) and [commit](https://github.com/nus-mtp/nus-oracle/commit/55115022bdc5b521a01bafea63b9ff3a86784b10)
+* Fixed bug on Search Bar where options aren't highlighted when user hovers, closed issues: 
+    * [100](https://github.com/nus-mtp/nus-oracle/issues/100), referenced by [commit-100](https://github.com/nus-mtp/nus-oracle/commit/5f2ffd32293a3346047c3ccbd5bc45f51fd5259b)
+    * [130](https://github.com/nus-mtp/nus-oracle/issues/130), referenced by [commit-130](https://github.com/nus-mtp/nus-oracle/commit/2eb31c6f210c157b3357c96dbbd14721de0db7b9)
+* Added 'Add' and 'Delete' Academic Row functionality, closed issues:
+    * [95](https://github.com/nus-mtp/nus-oracle/issues/95), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f1adc8d43187f3950ede28c0bff2d4b37689ed6f) where reusable button for adding/deleting was done.
+    * [126](https://github.com/nus-mtp/nus-oracle/issues/126), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/pull/125/commits/6efc9a465189cf301ba673d19d149d62f600739f) where I integrated 'Add' and 'Delete' acad yr buttons with Logic controllers
+* Added 'Add' and 'Delete' Study Plan functionality, closed issues:
+    * [127](https://github.com/nus-mtp/nus-oracle/issues/127)
+    * [128](https://github.com/nus-mtp/nus-oracle/issues/128)
+    * [131](https://github.com/nus-mtp/nus-oracle/issues/131)
+    * [132](https://github.com/nus-mtp/nus-oracle/issues/132) (bugfix) and 
+    * [148](https://github.com/nus-mtp/nus-oracle/issues/148) 
+    * referenced by this [merge commit](https://github.com/nus-mtp/nus-oracle/commit/bf4d7927172ddf67f1387320656c341367aff73f) where the individual commits were made and squashed
+* Added 'Edit' functionality for Study Plans, i.e. dropdown UI to edit study plan name, closed issues:
+    * [163](https://github.com/nus-mtp/nus-oracle/issues/163)
+    * [164](https://github.com/nus-mtp/nus-oracle/issues/164)
+    * [167](https://github.com/nus-mtp/nus-oracle/issues/167)
+    * [168](https://github.com/nus-mtp/nus-oracle/issues/168)
+    * referenced by this [merge commit](https://github.com/nus-mtp/nus-oracle/commit/b20686c3baf25d89999d88276776f678e2d8b625)
+* Did major refactor of Study Plan React component, closed issues:
+    * [165](https://github.com/nus-mtp/nus-oracle/issues/165)
+    * [166](https://github.com/nus-mtp/nus-oracle/issues/166)
+    * referenced by [pull request 167](https://github.com/nus-mtp/nus-oracle/pull/167) and this [commit](https://github.com/nus-mtp/nus-oracle/commit/55115022bdc5b521a01bafea63b9ff3a86784b10)
 
 ## See Wenhan
 * [Fixed relative layout bugs that obstructs the planner] Closed issue [72](https://github.com/nus-mtp/nus-oracle/issues/72) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/f1ea04942f6f4e0e73754771db9e5f5db95b21fa)
@@ -272,15 +304,25 @@
 
 ## Natasha Koh Sze Sze
 #### Work done for the UI for Account Setup pages (Login, Signup, Forget Password) can be found in pull request [180](https://github.com/nus-mtp/nus-oracle/pull/180). The logic integration for User Accounts Login, Signup, and Forget Password was done by Adrian Chan, and I was only in-charge of the UI. Here's a breakdown summary of my contributons from pull request 180:
-* [ADDED Login, Sign Up and Forget Password components] Closed issues [172](https://github.com/nus-mtp/nus-oracle/issues/172), [173](https://github.com/nus-mtp/nus-oracle/issues/173), [174](https://github.com/nus-mtp/nus-oracle/issues/174), [175](https://github.com/nus-mtp/nus-oracle/issues/175), [176](https://github.com/nus-mtp/nus-oracle/issues/176), referenced by [commit-172](https://github.com/nus-mtp/nus-oracle/commit/6839b652295a8f326a39d32e3b81297d1342dd89), [commit-173](https://github.com/nus-mtp/nus-oracle/commit/ec1df4476592542a15ef079774e526961ed4e4ab), [commit-174](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a), [commit-175](https://github.com/nus-mtp/nus-oracle/commit/5e518faaa6f3059572c3021c01e37247f426b738), [commit-176](https://github.com/nus-mtp/nus-oracle/commit/0eb99e477a3c0e6687736049b45da8e17e08adf8).
-
-* [Set up User Account Setup flow from login onwards] Closed issues [117](https://github.com/nus-mtp/nus-oracle/issues/117), [118](https://github.com/nus-mtp/nus-oracle/issues/118), referenced by these commits [added AccountsManager component to control UI logic for all Login, Signup and Forget Password React components](https://github.com/nus-mtp/nus-oracle/pull/180/commits/ec1df4476592542a15ef079774e526961ed4e4ab), [added Modal window popup UI component for signup](https://github.com/nus-mtp/nus-oracle/pull/180/commits/53ea076ca41b8fc9eec24491db976d3fb39ace19), [UI for sign up](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a), [UI for forget password](https://github.com/nus-mtp/nus-oracle/pull/180/commits/0eb99e477a3c0e6687736049b45da8e17e08adf8)
-
-* [Refactored User Account Setup pages to be more reusable and maintainable] Referenced by commits [Set up common global website route paths](https://github.com/nus-mtp/nus-oracle/pull/180/commits/508716642361c941f0ab9ea9db174e52feed7a7f), [Set up common account success/failure message store](https://github.com/nus-mtp/nus-oracle/pull/180/commits/6839b652295a8f326a39d32e3b81297d1342dd89), [Remove unused dependencies and code](https://github.com/nus-mtp/nus-oracle/pull/180/commits/a6cb99ab33a2c5dadf607ae2a2341d875c70a4fb)
-
-* [Bugfixes for User Account components] Referenced by commits [Undefined messages in alert banner](https://github.com/nus-mtp/nus-oracle/pull/180/commits/a001989bc5324152004f057b5cbd3ba48e6aa442), [Wrong major file path dependencies](https://github.com/nus-mtp/nus-oracle/pull/180/commits/f88466f8dba194824e9fffaadba8d7f2214e0ec9)
-
-* [Stylings for User Account components] Referenced by commits [Styled NUS Oracle Login page](https://github.com/nus-mtp/nus-oracle/pull/180/commits/ffdf3e7421297156cd2c4b995a64c18a5efb0e6a), [Modal window popup text styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/bb04ec0bd0b42394ffbcedd62fe536cd3a6f9ce7), [Modal window popup button styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/f292724710719148fe25ae447b4ba1904e2281a9)
+* Added general Accounts component to handle UI logic for Login, SignUp and ForgetPassword components
+  * [172](https://github.com/nus-mtp/nus-oracle/issues/172), referenced by [commit-172](https://github.com/nus-mtp/nus-oracle/commit/6839b652295a8f326a39d32e3b81297d1342dd89) and [pull request](https://github.com/nus-mtp/nus-oracle/pull/180/commits/ec1df4476592542a15ef079774e526961ed4e4ab)
+  * [173](https://github.com/nus-mtp/nus-oracle/issues/173), referenced by [commit-173](https://github.com/nus-mtp/nus-oracle/commit/ec1df4476592542a15ef079774e526961ed4e4ab)
+* Added Login component
+  * [174](https://github.com/nus-mtp/nus-oracle/issues/174), referenced by [commit-174](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a)
+* Added SignUp component
+  * [175](https://github.com/nus-mtp/nus-oracle/issues/175), referenced by [commit-175](https://github.com/nus-mtp/nus-oracle/commit/5e518faaa6f3059572c3021c01e37247f426b738) and this [commit](https://github.com/nus-mtp/nus-oracle/pull/180/commits/53ea076ca41b8fc9eec24491db976d3fb39ace19)
+* Added ForgetPassword component
+  * [176](https://github.com/nus-mtp/nus-oracle/issues/176), referenced by [commit-176](https://github.com/nus-mtp/nus-oracle/commit/0eb99e477a3c0e6687736049b45da8e17e08adf8) and this [commit](https://github.com/nus-mtp/nus-oracle/pull/180/commits/0eb99e477a3c0e6687736049b45da8e17e08adf8)
+* Set up User Account Setup flow from user login onwards, closed issues: 
+  * Added [event handlers for sign up](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a)
+  * Added routes to account setup/study plan dashboard referenced by issues [117](https://github.com/nus-mtp/nus-oracle/issues/117) and [118](https://github.com/nus-mtp/nus-oracle/issues/118) in this [commit](https://github.com/nus-mtp/nus-oracle/commit/1efbd40a62304494cc036156f8250d0cca7c693a)
+* Refactored User Account Setup pages to be more reusable and maintainable, referenced by commits [Set up common global website route paths](https://github.com/nus-mtp/nus-oracle/pull/180/commits/508716642361c941f0ab9ea9db174e52feed7a7f)
+* Set up common account success/failure message store at this [pull request commit](https://github.com/nus-mtp/nus-oracle/pull/180/commits/6839b652295a8f326a39d32e3b81297d1342dd89)
+* **Bugfixes** for User Account components, referenced by commits [Undefined messages in alert banner](https://github.com/nus-mtp/nus-oracle/pull/180/commits/a001989bc5324152004f057b5cbd3ba48e6aa442), [Wrong major file path dependencies](https://github.com/nus-mtp/nus-oracle/pull/180/commits/f88466f8dba194824e9fffaadba8d7f2214e0ec9)
+* Added stylings for User Account components, referenced by commits: 
+  * [Styled NUS Oracle Login page](https://github.com/nus-mtp/nus-oracle/pull/180/commits/ffdf3e7421297156cd2c4b995a64c18a5efb0e6a)
+  * [Modal window popup text styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/bb04ec0bd0b42394ffbcedd62fe536cd3a6f9ce7)
+  * [Modal window popup button styles](https://github.com/nus-mtp/nus-oracle/pull/180/commits/f292724710719148fe25ae447b4ba1904e2281a9)
 
 ## See Wenhan
  * [Implemented a static sidebar panel for user profile] Closed issue [139](https://github.com/nus-mtp/nus-oracle/issues/139) Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b07d2d7d15d57729d8abbd7295565b0d10b1b401)
@@ -317,11 +359,26 @@
   * [ADD findGradRequirements for math and science](https://github.com/nus-mtp/nus-oracle/commit/9da506e631305e3f0b73e6ad77fc4d634490525e)
 
 ## Natasha Koh Sze Sze
-* [REVAMP Module search bar to handle >5000 async queries] Closed issue [185](https://github.com/nus-mtp/nus-oracle/issues/185), referenced by a few commits: [static UI component](https://github.com/nus-mtp/nus-oracle/pull/189/commits/48a152a9e223f6d7e28da6fa4d9b902a1b236482), [added CSS styles from library](https://github.com/nus-mtp/nus-oracle/pull/189/commits/31e149366e3771aa8d17f353ef261329b4beb52c), [improvement of clickability on search bar](https://github.com/nus-mtp/nus-oracle/pull/189/commits/e3cda870583fb438adf9036685d011bd7a7858e8), [loaded >7000 modules real data](https://github.com/nus-mtp/nus-oracle/pull/189/commits/2eb31c6f210c157b3357c96dbbd14721de0db7b9). You may also view the full code at imports/ui/components/study_plan/SemModulesCard.jsx of the master branch.
-* [Bugfix for study plan dropdown] Closed issues [183](https://github.com/nus-mtp/nus-oracle/issues/183), [188](https://github.com/nus-mtp/nus-oracle/issues/188), referenced by [commit-183](https://github.com/nus-mtp/nus-oracle/commit/0c4b74287aeeb34f34f0c6f96457a8e487421a12), [commit-188](https://github.com/nus-mtp/nus-oracle/commit/a390dca6e547f97748d317ecac86bbd1746cb060)
-* [Enhancement - warn users when they are about to delete study plan] Closed issues [184](https://github.com/nus-mtp/nus-oracle/issues/184) referenced by [commit-184](https://github.com/nus-mtp/nus-oracle/commit/0aed3dede131bcc88078add3fb36679ef90a8d4e)
-* [Various UI tweaks enough for user testing] Closed issues [104](https://github.com/nus-mtp/nus-oracle/issues/104), [212](https://github.com/nus-mtp/nus-oracle/issues/212), [213](https://github.com/nus-mtp/nus-oracle/issues/213), [214](https://github.com/nus-mtp/nus-oracle/issues/214) referenced by [commit-104](https://github.com/nus-mtp/nus-oracle/commit/4d1a6b9dd3b598d92fb8b00d98e3c2f2ff05fe43), [commit-212](https://github.com/nus-mtp/nus-oracle/commit/112c087fb14d50d722397503c0ad5b7e3e0f8a9c), [commit-213](https://github.com/nus-mtp/nus-oracle/commit/b0c6d04986dc79ed55f96b9f086ddd0aa8909b27), [commit-214](https://github.com/nus-mtp/nus-oracle/commit/5709732d92a48c68cac0d4baa700da4bf64091cf)
-* [Made add/delete acad year buttons not so conspicuous] Closed issues [218](https://github.com/nus-mtp/nus-oracle/issues/218), [219](https://github.com/nus-mtp/nus-oracle/issues/219), referenced by [commit-218](https://github.com/nus-mtp/nus-oracle/commit/687b983cb7e94b2d7c431729072e947c1d3cb85e), [commit-219](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae)
+* Revamped Module search bar to handle >7000 async queries , closed issues: 
+  * [185](https://github.com/nus-mtp/nus-oracle/issues/185), referenced by a few commits: 
+    * Static UI component at this [commit](https://github.com/nus-mtp/nus-oracle/pull/189/commits/48a152a9e223f6d7e28da6fa4d9b902a1b236482)
+    * Added CSS styles from library at this [commit](https://github.com/nus-mtp/nus-oracle/pull/189/commits/31e149366e3771aa8d17f353ef261329b4beb52c)
+    * Improvement of clickability on search bar at this [commit](https://github.com/nus-mtp/nus-oracle/pull/189/commits/e3cda870583fb438adf9036685d011bd7a7858e8)
+    * Loaded >7000 modules real data at this [commit](https://github.com/nus-mtp/nus-oracle/pull/189/commits/2eb31c6f210c157b3357c96dbbd14721de0db7b9). 
+    * You may also view the full code at `imports/ui/components/study_plan/SemModulesCard.jsx` of the `master` branch
+* **Bugfix** for study plan dropdown, closed issues: 
+  * [183](https://github.com/nus-mtp/nus-oracle/issues/183) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0c4b74287aeeb34f34f0c6f96457a8e487421a12)
+  * [188](https://github.com/nus-mtp/nus-oracle/issues/188), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/a390dca6e547f97748d317ecac86bbd1746cb060)
+* Enhancement - warn users when they are about to delete study plan, closed issues: 
+  * [184](https://github.com/nus-mtp/nus-oracle/issues/184) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/0aed3dede131bcc88078add3fb36679ef90a8d4e)
+* Various UI tweaks enough for user testing, closed issues:
+  * [104](https://github.com/nus-mtp/nus-oracle/issues/104), referenced by [commit-104](https://github.com/nus-mtp/nus-oracle/commit/4d1a6b9dd3b598d92fb8b00d98e3c2f2ff05fe43)
+  * [212](https://github.com/nus-mtp/nus-oracle/issues/212), referenced by [commit-212](https://github.com/nus-mtp/nus-oracle/commit/112c087fb14d50d722397503c0ad5b7e3e0f8a9c)
+  * [213](https://github.com/nus-mtp/nus-oracle/issues/213), referenced by [commit-213](https://github.com/nus-mtp/nus-oracle/commit/b0c6d04986dc79ed55f96b9f086ddd0aa8909b27)
+  * [214](https://github.com/nus-mtp/nus-oracle/issues/214), referenced by [commit-214](https://github.com/nus-mtp/nus-oracle/commit/5709732d92a48c68cac0d4baa700da4bf64091cf)
+* Made 'Add' and 'Delete' acad year buttons not so conspicuous, closed issues: 
+  * [218](https://github.com/nus-mtp/nus-oracle/issues/218), referenced by [commit-218](https://github.com/nus-mtp/nus-oracle/commit/687b983cb7e94b2d7c431729072e947c1d3cb85e)
+  * [219](https://github.com/nus-mtp/nus-oracle/issues/219), [commit-219](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae)
 
 ## See Wenhan
  * [Added function calls for editing profile panel (temporary)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/35698e3f6089dd98194238a547c3a69e70014313)
@@ -366,10 +423,17 @@
 
 ## Natasha Koh Sze Sze
 * [Special: Family bereavement, hence less work completed for this week's milestone]
-* [Added search logic and UI style for both module code and name] Closed issues [103](https://github.com/nus-mtp/nus-oracle/issues/103), [203](https://github.com/nus-mtp/nus-oracle/issues/203), referenced by [commit-103](https://github.com/nus-mtp/nus-oracle/commit/250e41697e5db18a945e07e6ede4e41768e7146f), [commit-203](https://github.com/nus-mtp/nus-oracle/commit/b57263b6ee24c8cd93ffd69a31f7cf1337ba855b)
-* [Added simple search logic unit test] Closed issue [204](https://github.com/nus-mtp/nus-oracle/issues/204), referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/26b4bc54c9eba4968f48af336248556733cb8434)
-* [Refactoring - Deleted similar components and made a single one accommodate both Sem and Special Sem UI cards] Closed issues [102](https://github.com/nus-mtp/nus-oracle/issues/102), [225](https://github.com/nus-mtp/nus-oracle/issues/225), [226](https://github.com/nus-mtp/nus-oracle/issues/226), referenced to [commit](https://github.com/nus-mtp/nus-oracle/commit/b08a9549c2511dce809f882c12b4e86a5f5e7e75).
-* [UI fixes based on 10 Nielsen Heuristics test our team did] Closed issues [196](https://github.com/nus-mtp/nus-oracle/issues/196), [203](https://github.com/nus-mtp/nus-oracle/issues/203), [243](https://github.com/nus-mtp/nus-oracle/issues/243), [246](https://github.com/nus-mtp/nus-oracle/issues/246), [247](https://github.com/nus-mtp/nus-oracle/issues/247), [248](https://github.com/nus-mtp/nus-oracle/issues/248), [249](https://github.com/nus-mtp/nus-oracle/issues/249), referenced by commits: [commit-196](https://github.com/nus-mtp/nus-oracle/commit/fa9116fcac9bd09a75a097f2a74381fa17cc920f), [commit-203](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae), [commit-243](https://github.com/nus-mtp/nus-oracle/commit/b62ffcc5536221efe4b5ec830350d98f6601fcd1), [commit-246](https://github.com/nus-mtp/nus-oracle/commit/d1e52feb930a89ed0be7cf5c45ca7166f310c32e), [commit-247](https://github.com/nus-mtp/nus-oracle/commit/725ca46fd1900a27e659a73db67d9d227d1def8f), [commit-248](https://github.com/nus-mtp/nus-oracle/commit/d74c54ef78ad193e5e4de9934f97f2b0fbcefe82), [commit-249](https://github.com/nus-mtp/nus-oracle/commit/0f70280b82e595975ad84d3b9092fbf27e5ef189).
+* Added search logic and UI style for both module code and name, closed issues: 
+  * [103](https://github.com/nus-mtp/nus-oracle/issues/103), referenced by [commit-103](https://github.com/nus-mtp/nus-oracle/commit/250e41697e5db18a945e07e6ede4e41768e7146f)
+  * [203](https://github.com/nus-mtp/nus-oracle/issues/203), referenced by [commit-203](https://github.com/nus-mtp/nus-oracle/commit/b57263b6ee24c8cd93ffd69a31f7cf1337ba855b)
+* Added simple search logic unit test, closed issue: 
+  * [204](https://github.com/nus-mtp/nus-oracle/issues/204), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/26b4bc54c9eba4968f48af336248556733cb8434)
+* Refactoring - Deleted similar components and made a single one accommodate both Sem and Special Sem UI cards, closed issues: 
+  * [102](https://github.com/nus-mtp/nus-oracle/issues/102)
+  * [225](https://github.com/nus-mtp/nus-oracle/issues/225)
+  * [226](https://github.com/nus-mtp/nus-oracle/issues/226)
+  * referenced to this [commit](https://github.com/nus-mtp/nus-oracle/commit/b08a9549c2511dce809f882c12b4e86a5f5e7e75)
+* UI fixes based on 10 Nielsen Heuristics test our team did, closed issues [196](https://github.com/nus-mtp/nus-oracle/issues/196), [203](https://github.com/nus-mtp/nus-oracle/issues/203), [243](https://github.com/nus-mtp/nus-oracle/issues/243), [246](https://github.com/nus-mtp/nus-oracle/issues/246), [247](https://github.com/nus-mtp/nus-oracle/issues/247), [248](https://github.com/nus-mtp/nus-oracle/issues/248), [249](https://github.com/nus-mtp/nus-oracle/issues/249), referenced by commits: [commit-196](https://github.com/nus-mtp/nus-oracle/commit/fa9116fcac9bd09a75a097f2a74381fa17cc920f), [commit-203](https://github.com/nus-mtp/nus-oracle/commit/0c56c6ba247279636a2b86b88704c33bbbd352ae), [commit-243](https://github.com/nus-mtp/nus-oracle/commit/b62ffcc5536221efe4b5ec830350d98f6601fcd1), [commit-246](https://github.com/nus-mtp/nus-oracle/commit/d1e52feb930a89ed0be7cf5c45ca7166f310c32e), [commit-247](https://github.com/nus-mtp/nus-oracle/commit/725ca46fd1900a27e659a73db67d9d227d1def8f), [commit-248](https://github.com/nus-mtp/nus-oracle/commit/d74c54ef78ad193e5e4de9934f97f2b0fbcefe82), [commit-249](https://github.com/nus-mtp/nus-oracle/commit/0f70280b82e595975ad84d3b9092fbf27e5ef189).
 
 ## See Wenhan
  * [Installed react dnd for implementation of drag and drop for modules in planner] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/24346851fc8821b4cda7d0ccab517c5f28577b6f)
