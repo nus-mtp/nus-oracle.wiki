@@ -43,7 +43,39 @@
    - Added Academic Cohort Collection 
    - Populate Server side DB with sample Computer Science Module. 
 ### WEEK 8
+* **General** 
+   - Fix bug where user can be directed to the app page even though they are not logged in 
+* **Student Planner**
+   - Add Warning when User wants to delete Study Plan
+   - Fix Bug where academic year planner always shows 1 year ahead than it should 
+   - Fix Bug where caret button still appears when editing study plan name
+   - Fix Bug where dropdown on study plan options is out-of-place
+   - Update the Addition and Deletion Academic Year button to be less conspicuous.
+   - Update 'Change' text on Study plan to 'Rename'
+* **Dashboard Sidebar**
+   - Fix Bug where side panel disappear when resizing windows 
+   - Added react tool tip component to exempted and waived modules to provide explanation
+   - Removed Placeholder Tabs
+   - Updated Module Searchbar for waived/exempted modules of users.
+   - Updated edit of User's Academic Cohort and previous education to Dropdown option (from originally editable fields)
+   - Styled Graduation Requirement List 
+* **Database**
+   - Module Collection Database used Module information from NUSMOD. Thanks Adrian!
 ### WEEK 9
+* **User Profile**
+    - Fix Bug where user profile cannot be verified when user is still signed in and want to go to the dashboard directly 
+    - Verification email to verify user will now be sent upon Sign Up.
+    - Add support for changing forgotten password in both front page and user's dashboard. 
+* **Student Planner** 
+    - Update module search bar logic to support searching by module name 
+    - Add Cancel Button in the pop up window when deleting planner
+    - Add text for addition of Academic Row button at the bottom
+    - Update Dropdown caret on planner tab to be always visible.
+    - Fix Bug where Swap and Rename icon are swapped. 
+* **Sidebar** 
+    - Updated waived and exempted module explanation. 
+* **DataBase** 
+    - Populated the database with information about graduation requirement, focus area and module equivalence to prepare for graduation checker   
 ## Post-CA 2 Sprint
 ### WEEK 10
 ### WEEK 11
