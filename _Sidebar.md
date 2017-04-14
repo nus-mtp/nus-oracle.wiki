@@ -1,7 +1,8 @@
 ### Navigate the Wiki
 * [Home][home]
 * [Getting Started][getting-started]
-* [Software Requirements][requirements]
+* Software Requirements
+  * [Functional & Non-Functional Requirements][requirements]
   * [Preliminary User Study][prelim-user-study]
   * [Abuser Stories][abuser]
 * [Architecture and Component Diagrams][architecture]
