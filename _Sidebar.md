@@ -34,7 +34,7 @@
 [ui-sketches]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Sketches)
 [ui-screenshots]: https://github.com/nus-mtp/nus-oracle/wiki/UI-Design-(Screenshots)
 
-[load-testing]: https://github.com/nus-mtp/nus-oracle/wiki/Load-Testing
+[performance]: https://github.com/nus-mtp/nus-oracle/wiki/Performance
 [security]: https://github.com/nus-mtp/nus-oracle/wiki/Security
 
 [nielsen-survey]: https://github.com/nus-mtp/nus-oracle/wiki/Nielsen's-10-Heuristics
