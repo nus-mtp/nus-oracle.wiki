@@ -5,8 +5,9 @@
   * [Functional & Non-Functional Requirements][requirements]
   * [Preliminary User Study][prelim-user-study]
   * [Abuser Stories][abuser]
-* [Architecture and Component Diagrams][architecture]
-* [Database Design E-R Diagram][database]
+* Architecture and Database Diagrams
+  * [Architecture and Component Diagrams][architecture]
+  * [Database Design E-R Diagram][database]
 * UI Design
   * [Sketches][ui-sketches]
   * [Screenshots][ui-screenshots]
