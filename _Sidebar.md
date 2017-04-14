@@ -11,7 +11,7 @@
   * [Sketches][ui-sketches]
   * [Screenshots][ui-screenshots]
 * Efficiency & Robustness
-  * [Load Testing][load-testing]
+  * [Performance][performace]
   * [Security][security]
 * Usability
   * [Nielsen's 10 Heuristics][nielsen-survey]
