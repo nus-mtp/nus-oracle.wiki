@@ -568,6 +568,11 @@
 * Documented preliminary user study
 
 ## Antonius Satrio Triatmoko
+* Updated E-R diagram 
+* Updated DataBase content 
+    * On Module Fulfilment, updated missing information or wrong information which causes certain modules to unable to replace modules listed on graduation requirement 
+* Documented Security Penetration Testing Report
+* Documented Application Change Log
 
 ## Brandon Swee Yee
 * Started documentation of INSTALL.md and CONTRIBUTING.md
