@@ -447,6 +447,10 @@
 * [Resolved account locking issues for security] Closed issue [260](https://github.com/nus-mtp/nus-oracle/issues/260), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f093c99903159567f72d688a09eef86059ad1690)
 
 ## Antonius Satrio Triatmoko
+* Closed issue [296](https://github.com/nus-mtp/nus-oracle/issues/296), referenced in commit [b53959](https://github.com/nus-mtp/nus-oracle/commit/b5395930120d77adef7b2eb45ee0a9b3764fe6df)
+* Scrape data for ULR for cohort 15/16 onwards, relevant to issue [300](https://github.com/nus-mtp/nus-oracle/issues/300),
+  referenced in commit [cc3fcd](https://github.com/nus-mtp/nus-oracle/commit/cc3fcd33d0cc5a25d0e9c486dec48fb0776cabb5)
+* Updated Focus Area Schema to follow requirement from Graduation Checker Logic, referenced in commit [d4c563](https://github.com/nus-mtp/nus-oracle/commit/d4c563986267bf8bd22f6dc606ba36299409e971)
 
 ## Brandon Swee Yee
 * Fix various bugs in graduation checker as referenced in the following commits
@@ -489,6 +493,9 @@
 * [Fixed email bugs] Closed issue [316](https://github.com/nus-mtp/nus-oracle/issues/316), referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/f84ef2b8e4f8dcd2f3757763fd72c18709baedf7)
 
 ## Antonius Satrio Triatmoko
+* Started on DataBase Parser to obtain information from our application to Team Lezzgo(deprecated in the end), as referenced in commit [c050ad](https://github.com/nus-mtp/nus-oracle/commit/c050ad0a0f2fd065a2f646f762e6bf98e832f094)
+* Completed writing information for Study planner template provided in CS Website for cohort 16/17 and 15/16
+* Completed parser to verify and load information of Study Planner Template to the DB to be used for planner template suggestion,closed issue[298](https://github.com/nus-mtp/nus-oracle/issues/298) referenced in commit [4694c5](https://github.com/nus-mtp/nus-oracle/commit/4694c583b44b79290d9c046b8b03f67724a08d70)
 
 ## Brandon Swee Yee
 * Continued to work on AY14/15 graduation checker in the following commits
@@ -529,7 +536,9 @@
 * Produced NUS Oracle promotional content
 
 ## Antonius Satrio Triatmoko
-
+* Finished Penetration Testing by OWASP ZAP 
+* Researched on Meteor NoSQL injection vulnerability 
+* Added method to obtained Suggested Planner template for Student according to their Academic Cohort from DataBase as reflected in commit [57db636](https://github.com/nus-mtp/nus-oracle/commit/57db636a433779d9de8bdab77ae7b0d94fda5b79)
 ## Brandon Swee Yee
 * Prepared presentation script for presentation
 * Set up vagrant environment for contributors
