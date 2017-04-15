@@ -472,6 +472,15 @@
   * [study plan tab not selected when adding study plan](https://github.com/nus-mtp/nus-oracle/issues/293) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/cc80633592315b6f7869b625d9ac69b131115934)
 
 ## See Wenhan
+ * [Moved change password field higher to be move visible within profile side panel] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9a7250727fe94c88137f1f2e571fb2fb7d4a348c)
+ * [Fix visibility of scrollbar in entire site] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9bd7f18a18c25195b8d9a14bed241d78285801d4)
+ * [Created a collapsable list renderer (nestable) for alternative grad checker 'Criteria'] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/993e515a722f90a81ea6b694c4f84dee20dc49e8)
+ * [Implemented the options modal and page for selecting blank or preexisting templates] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/bbcf563d50ef2c31015cb3ffc2fa26b0ab4bc7b8)
+ * [Fixed [BUG](https://github.com/nus-mtp/nus-oracle/issues/137) with tab index not resetting] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/e51370e1c1226e897337a4a518ef88da491f3061)
+ * [Added alternative implementation of graduation checker] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/1486a899d4cb634095c14c5f82d9b2d1514cb409)
+ * [Added placeholder title every time new study plan is added closed [#233](https://github.com/nus-mtp/nus-oracle/issues/233)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/b97e08cec30cb4efc757cbc6e8029f8aedde4d9a)
+ * [Modified width of tabs to allow for longer tab names] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/0c74f7c6a8159579122c9df9ed2909661ea222f6)
+ * [Fixed [BUG](https://github.com/nus-mtp/nus-oracle/issues/301) error thrown when window was being resized] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/dd8fdf1179d422e276d6f6facdc6e5dc5c34313b)
 
 # Week 11 (27 Mar - 31 Mar)
 ## Adrian Chan Ee Ray
@@ -502,6 +511,18 @@
   * [When typing long strings, the search input box goes behind other elements](https://github.com/nus-mtp/nus-oracle/issues/323) referenced by this [commit](https://github.com/nus-mtp/nus-oracle/commit/1c66fbd8c4b6039c3252ba21060976d58273724f)
 
 ## See Wenhan
+ * [Updated waived/exempted module description and closed [#282](https://github.com/nus-mtp/nus-oracle/issues/282)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/c402f7824bbd0add8a203e3bdb72ab331bae4740)
+ * [Installed react components for scrolling into view] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/fee25dd0017d451813a8752f098d20dd8b8b61bc)
+ * [Converted several style tags to separate ELSS stylesheet for consistency] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Made arrow appear only when tab is selected] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Fixed [BUG](https://github.com/nus-mtp/nus-oracle/issues/329) where tab selection does not switch to last tab on cancel add new planner] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Fixed [BUG](https://github.com/nus-mtp/nus-oracle/issues/304) tabs disappearing when closing the 'add planner' modal] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Fixed [BUG](https://github.com/nus-mtp/nus-oracle/issues/330) unexpected behaviour of delete modal] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Implemented scrollbar for when tabs exceed length of container] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Implemented right click to trigger dropdown menu] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Fixed styles for dropdown menu] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Made tab content scroll within container] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3be18b1d8ae9375a50874725eec9d82d53ff291a)
+ * [Refactored code (jsx and stylesheets)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/)
 
 # Week 12 (3 Apr - 7 Apr)
 ## Adrian Chan Ee Ray
@@ -531,6 +552,14 @@
   * [Made error messages clearer](https://github.com/nus-mtp/nus-oracle/issues/354) at this [commit](https://github.com/nus-mtp/nus-oracle/commit/ccbfde51e2730aeda02a9db0966d8c14f94f71c5)
 
 ## See Wenhan
+ * [Closed [#236](https://github.com/nus-mtp/nus-oracle/issues/236)] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/9263186f27821e6a0a2b138c069820066919eb26)
+ * [Add CSS styles to the sidebar] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3323b3fe3d029fcccc43f1eadf3a95c373227683)
+ * [Added CSS styles to match UI sketches] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/d5ff4203094e8d978deb3be0d5881fb1b82986a3)
+ * [Added CSS styles to sidebar menu and fixed styling issues] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/6dfd5c24c8246ff446db2090b504d5e5f6d586af)
+ * [Added CSS styles to login-page] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/3c52537f5f9c2e96f41c3d4fb9abb10dbbf11159)
+ * [Added logging in loader] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/f2217f32a70b01415c3d3003c07c384378b7bfaf)
+ * [Fixed behaviour of modals] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/8cdf5e04d97ccfa43b4f63ba1dd2c4e642a25a19)
+ * [Fixed bug where tabs hide when select dropdown is partially hidden] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/c56589d8abd06df04b050cb0cfa261e7b1cf5a05)
 
 # Week 13 (10 Apr - 14 Apr)
 ## Adrian Chan Ee Ray
@@ -576,3 +605,17 @@
   * For study plan template button at this [commit](https://github.com/nus-mtp/nus-oracle/commit/99e0a51f9ce5f6d9a7d130c737c1b5f88f3777c6)
 
 ## See Wenhan
+ * Design NUS Oracle STEPS poster
+ * [Added useful links side panel] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/68ba1ddf3cdf488bcfa5c1bc1315b6bfe623fec5)
+ * [Removed AY2012/2013 and AY2013/2014 from list selection of academic cohorts] Referenced by [commit](https://github.com/nus-mtp/nus-oracle/commit/7493771ae94b69e687d422c51417648d1eeedba5) and [commit](https://github.com/nus-mtp/nus-oracle/commit/266734e2beb542f3dede1daac9026c6a15c54cb1)
+ * Refactored the following components:
+ 	* `<ModalContainer />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/c29d3c51584109090abe22751477534662ad150b)
+ 	* `<Nestable />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/247df1b2aba5988ee72accdb7d00876d1d38df68)
+ 	* `<PanelListItem />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/abca531aa86674306e41eb601d4e544520a4ff7b)
+ 	* `<PanelHeader />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/02f88aaab046004a335f82535ab51c5de05a18a9)
+    
+ * Added UI testing for the following components:
+ 	* `<ModalContainer />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/c29d3c51584109090abe22751477534662ad150b)
+ 	* `<Nestable />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/bc6a4f60a64e0a7891fc940797d73b6d657ed6e5)
+ 	* `<PanelListItem />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/a503339102d2955cce01c78ddd2582013aa9f042)
+ 	* `<PanelHeader />` with this [commit](https://github.com/nus-mtp/nus-oracle/commit/46b96e2c6d153828fd580ab6986f19ba83b162cc)
