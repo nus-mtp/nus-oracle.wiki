@@ -495,7 +495,7 @@
 ## Antonius Satrio Triatmoko
 * Started on DataBase Parser to obtain information from our application to Team Lezzgo(deprecated in the end), as referenced in commit [c050ad](https://github.com/nus-mtp/nus-oracle/commit/c050ad0a0f2fd065a2f646f762e6bf98e832f094)
 * Completed writing information for Study planner template provided in CS Website for cohort 16/17 and 15/16
-* Completed parser to verify and load information of Study Planner Template to the DB to be used for planner template suggestion,closed issue[298](https://github.com/nus-mtp/nus-oracle/issues/298) referenced in commit [4694c5](https://github.com/nus-mtp/nus-oracle/commit/4694c583b44b79290d9c046b8b03f67724a08d70)
+* Completed parser to verify and load information of Study Planner Template to the DB to be used for planner template suggestion,closed issue [298](https://github.com/nus-mtp/nus-oracle/issues/298) and [297](https://github.com/nus-mtp/nus-oracle/issues/297), referenced in commit [4694c5](https://github.com/nus-mtp/nus-oracle/commit/4694c583b44b79290d9c046b8b03f67724a08d70)
 
 ## Brandon Swee Yee
 * Continued to work on AY14/15 graduation checker in the following commits
