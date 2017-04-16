@@ -1,6 +1,6 @@
 # Welcome to the wiki of **NUS Oracle**!
 > A one-stop platform for all your CS study planning needs!
-
+[![NUS Oracle Release Video](https://img.youtube.com/vi/zIPYl36ovZQ/0.jpg)](https://www.youtube.com/watch?v=zIPYl36ovZQ)
 ### Who we are
 We are Rainbowhead Studios! A team of 5 students from the NUS School of Computing working on CS3283/4 Media Technology Project.
 
